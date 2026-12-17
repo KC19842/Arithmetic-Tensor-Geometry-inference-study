@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 375">
+<title>Cold calibration, 21-bit fields, RTX 4060 Laptop GPU</title>
+<desc>Applying the width cutoff early saves about five milliseconds under a tight error budget only. Both seeds agree.</desc>
+<rect width="940" height="375" fill="#f5f8fa" rx="15"/>
+<g font-family="Arial,sans-serif" fill="#132f42">
+<text x="30" y="40" font-size="24" font-weight="bold">When does checking the bound first save work?</text>
+<text x="30" y="68" font-size="16">Empty timing table   ·   21-bit fields   ·   RTX 4060 Laptop GPU   ·   21 paired trials per seed</text>
+<g font-size="15" font-weight="bold">
+<text x="30" y="107">ERROR BUDGET</text><text x="177" y="107">SEED</text>
+<text x="265" y="107">MEDIAN WALL TIME (ms)</text>
+<text x="733" y="107" fill="#526c85">LATE</text><text x="825" y="107" fill="#006f60">EARLY</text></g>
+<text x="30" y="149" font-size="18" font-weight="bold">Tight</text>
+<text x="30" y="169" font-size="15">1/1024</text>
+<text x="177" y="144" font-size="16">18337</text>
+<rect x="265" y="129" width="422.97" height="8" rx="2" fill="#526c85"/>
+<text x="733" y="144" font-size="17" fill="#526c85">17.62</text>
+<rect x="265" y="139" width="297.06" height="8" rx="2" fill="#007e6b"/>
+<text x="825" y="144" font-size="17" fill="#007e6b">12.38</text>
+<text x="177" y="171" font-size="16">41047</text>
+<rect x="265" y="156" width="424.32" height="8" rx="2" fill="#526c85"/>
+<text x="733" y="171" font-size="17" fill="#526c85">17.68</text>
+<rect x="265" y="166" width="298.08" height="8" rx="2" fill="#007e6b"/>
+<text x="825" y="171" font-size="17" fill="#007e6b">12.42</text>
+<text x="30" y="216" font-size="18" font-weight="bold">Loose</text>
+<text x="30" y="236" font-size="15">1/128</text>
+<text x="177" y="211" font-size="16">18337</text>
+<rect x="265" y="196" width="421.16" height="8" rx="2" fill="#526c85"/>
+<text x="733" y="211" font-size="17" fill="#526c85">17.55</text>
+<rect x="265" y="206" width="420.65" height="8" rx="2" fill="#007e6b"/>
+<text x="825" y="211" font-size="17" fill="#007e6b">17.53</text>
+<text x="177" y="238" font-size="16">41047</text>
+<rect x="265" y="223" width="422.32" height="8" rx="2" fill="#526c85"/>
+<text x="733" y="238" font-size="17" fill="#526c85">17.60</text>
+<rect x="265" y="233" width="421.09" height="8" rx="2" fill="#007e6b"/>
+<text x="825" y="238" font-size="17" fill="#007e6b">17.55</text>
+<text x="30" y="283" font-size="18" font-weight="bold">Shared</text>
+<text x="30" y="303" font-size="15">Both</text>
+<text x="177" y="278" font-size="16">18337</text>
+<rect x="265" y="263" width="423.12" height="8" rx="2" fill="#526c85"/>
+<text x="733" y="278" font-size="17" fill="#526c85">17.63</text>
+<rect x="265" y="273" width="421.70" height="8" rx="2" fill="#007e6b"/>
+<text x="825" y="278" font-size="17" fill="#007e6b">17.57</text>
+<text x="177" y="305" font-size="16">41047</text>
+<rect x="265" y="290" width="423.61" height="8" rx="2" fill="#526c85"/>
+<text x="733" y="305" font-size="17" fill="#526c85">17.65</text>
+<rect x="265" y="300" width="422.47" height="8" rx="2" fill="#007e6b"/>
+<text x="825" y="305" font-size="17" fill="#007e6b">17.60</text>
+<text x="30" y="349" font-size="16">The same cutoff is applied after profiling (late) or before profiling (early). Both return the same width keys.</text>
+</g></svg>

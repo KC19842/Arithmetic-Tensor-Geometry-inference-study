@@ -1,0 +1,21 @@
+{
+  "start": "2026-12-17T11:06:37.501346+00:00",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.15.0+cu132",
+  "python": "3.15.3",
+  "cuda": "13.2",
+  "driver": "616.92",
+  "seeds": [
+    18337,
+    41047
+  ],
+  "threads": 1,
+  "rows": 32,
+  "cols": 8,
+  "q": 7,
+  "b": 1,
+  "rounds": 21,
+  "warmups": 3,
+  "protocol_sha256": "56c96d1e8445e3a1ef79e72066a5ffb1af70a7f9a9dd98608d447ef396d9f8c8",
+  "finish": "2026-12-17T11:08:09.842620+00:00"
+}

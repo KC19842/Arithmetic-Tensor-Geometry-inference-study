@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "timed_blocks": 2016,
+  "warmup_blocks": 288,
+  "tiles_including_warmups": 9792,
+  "probe_entries": 1112,
+  "nontrivial_wraps": 983
+}

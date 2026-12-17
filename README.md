@@ -1,6 +1,22 @@
 # Arithmetic tensor geometry for repeated inference
 
-**What does the mathematics add once ordinary optimizations receive the same opportunities?** This repository contains a controlled GPU experiment, a separate symbolic screening experiment and the raw observations behind both.
+**Can arithmetic tensor geometry (ATG) save GPU work after conventional optimizations?** A new bound reduced the time to build a GPU timing table in a specific synthetic test. We have yet to demonstrate a speedup in repeated neural inference.
+
+[Calibration study](calibration/README.md) · [Derivation](calibration/THEORY.md) · [Original inference results](RESULTS.md) · [Legacy version](https://github.com/KC19842/atg-inference-study/tree/legacy/v1-inference) · [Permanent v1 snapshot](https://github.com/KC19842/atg-inference-study/tree/f39deb72cd69c24c06befc5058064626f2ae44f6)
+
+## New experiment · 17 December 2026
+
+On one RTX 4060 Laptop GPU, testing a width bound before calibration reduced **nine profiles to five** for 21-bit fields at relative error 1/1024. Applying the same test afterward kept the same five width keys. The median wall times fell from **17.62 to 12.38 ms** and **17.68 to 12.42 ms** across two seeds. The paired late/early ratios were 1.421 [1.410, 1.431] and 1.424 [1.416, 1.426] with 95% bootstrap intervals.
+
+![Two seeds show shorter calibration under the tight tolerance and little change for the loose and shared panels](calibration/overview.svg)
+
+This exploratory test profiles synthetic INT8 tiles for a particular fixed-point retrieval problem. The savings come from skipping profiles. Both schedules use the same CUDA kernel. The looser budget and the shared timing table saved zero profiles. With timings already cached, checking the new bound added overhead compared with the previous screen.
+
+The new bound added zero exclusions on the original 2,448 settings. It ruled out another 2,533 candidates on an exploratory grid of 28,512 deliberately chosen settings. A surviving candidate still needs a feasible implementation.
+
+Run `python -B calibration/verify_release.py` from the repository root for an offline CPU replay. See the [width planner](calibration/plan.py), [raw observations](calibration/results/shapes/trials.csv), [all comparisons](calibration/results/shapes/comparisons.csv) and [offline charts](calibration/report.html). Download the HTML file to use its controls.
+
+## Original experiments
 
 | Experiment | Main finding | Evidence |
 |---|---|---|
@@ -10,7 +26,7 @@
 
 **Independent project.** This is AI-assisted exploratory research. Human peer review is open. The project is unaffiliated with the authors of the cited preprints. We welcome counterexamples and independent measurements through [GitHub issues](https://github.com/KC19842/atg-inference-study/issues).
 
-## The GPU result
+### Repeated neural inference
 
 Three frozen classifiers, five input streams, three batch sizes and twelve configurations were tested on one RTX 4060 Laptop GPU. Two seeds produced 259,200 timed batch requests. A clean repeat used the same machine. All arms preserved reference class predictions. The conventional package was about 4× faster than eager evaluation across this mix after setup. The mixed workload includes intentional repeated batches. Short runs can favor eager execution because graph search and capture cost time.
 
@@ -22,7 +38,7 @@ The line score minimizes the sum of logarithms of temporary sizes. A conventiona
 
 For the interactive charts, download or clone the repository and open results/dashboard.html locally. GitHub displays the HTML source.
 
-## The arithmetic result
+### Original arithmetic screening
 
 The [screening study](SCREENING.md) tests feasibility of a structured score table with two fixed input pairings, a fractional grid, a bounded numerical error and modular corrections. The earliest extra exclusion in the reserved panel occurs at 18 bits per field. A dense table would contain 2⁷² entries. These are symbolic decisions. They do not establish a GPU speedup or a bound on task accuracy. The cost of screening was measured separately on the CPU.
 

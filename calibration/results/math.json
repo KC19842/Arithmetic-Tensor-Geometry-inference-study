@@ -1,0 +1,105 @@
+{
+  "reference": {
+    "total": 1224,
+    "rank": 390,
+    "boundary": 0,
+    "feng": 218,
+    "prior": 415,
+    "square": 83,
+    "added": 0,
+    "beyond_clean": 0,
+    "added_over_coarse": 0
+  },
+  "reserved": {
+    "total": 1224,
+    "rank": 392,
+    "boundary": 0,
+    "feng": 254,
+    "prior": 430,
+    "square": 81,
+    "added": 0,
+    "beyond_clean": 0,
+    "added_over_coarse": 0
+  },
+  "extension": {
+    "total": 28512,
+    "rank": 6048,
+    "boundary": 152,
+    "feng": 3803,
+    "prior": 7984,
+    "square": 7960,
+    "added": 2533,
+    "beyond_clean": 2392,
+    "added_over_coarse": 1082
+  },
+  "per_epsilon": {
+    "1/1024": {
+      "total": 4752,
+      "rank": 1008,
+      "boundary": 24,
+      "feng": 740,
+      "prior": 1408,
+      "square": 1680,
+      "added": 524,
+      "beyond_clean": 524,
+      "added_over_coarse": 244
+    },
+    "1/128": {
+      "total": 4752,
+      "rank": 1008,
+      "boundary": 0,
+      "feng": 309,
+      "prior": 1088,
+      "square": 112,
+      "added": 0,
+      "beyond_clean": 0,
+      "added_over_coarse": 0
+    },
+    "1/2048": {
+      "total": 4752,
+      "rank": 1008,
+      "boundary": 48,
+      "feng": 797,
+      "prior": 1460,
+      "square": 2116,
+      "added": 800,
+      "beyond_clean": 776,
+      "added_over_coarse": 320
+    },
+    "1/256": {
+      "total": 4752,
+      "rank": 1008,
+      "boundary": 0,
+      "feng": 492,
+      "prior": 1207,
+      "square": 484,
+      "added": 44,
+      "beyond_clean": 44,
+      "added_over_coarse": 28
+    },
+    "1/4096": {
+      "total": 4752,
+      "rank": 1008,
+      "boundary": 72,
+      "feng": 826,
+      "prior": 1503,
+      "square": 2476,
+      "added": 977,
+      "beyond_clean": 860,
+      "added_over_coarse": 384
+    },
+    "1/512": {
+      "total": 4752,
+      "rank": 1008,
+      "boundary": 8,
+      "feng": 639,
+      "prior": 1318,
+      "square": 1092,
+      "added": 188,
+      "beyond_clean": 188,
+      "added_over_coarse": 106
+    }
+  },
+  "explicit_controls": 27,
+  "original_sha256": "b1757107fc923c29ac73cbb65dca8f2f22172897adf428d4ab8b25497f1f55d5"
+}

@@ -1,0 +1,12 @@
+{
+  "rows": 30960,
+  "passed": 8124,
+  "added": 2533,
+  "depths": {
+    "8": 7936,
+    "12": 176,
+    "16": 12
+  },
+  "gpu_extra_candidates": 19,
+  "identical_gpu_probe_hashes": true
+}
