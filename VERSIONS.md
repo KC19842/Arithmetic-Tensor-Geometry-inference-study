@@ -4,9 +4,10 @@ Each completed update has its own branch. The default branch tracks the latest v
 
 | Version | Study | Snapshot |
 |---|---|---|
-| V3 | [Structured retrieval](retrieval/README.md) | [Research branch](https://github.com/KC19842/atg-inference-study/tree/research/v3-structured-retrieval) |
-| V2 | [GPU calibration](calibration/README.md) | [Legacy branch](https://github.com/KC19842/atg-inference-study/tree/legacy/v2-calibration) · [Permanent commit](https://github.com/KC19842/atg-inference-study/tree/d0428410e146eaabc6dd124a58ade5364b7a722d) |
-| V1 | [Repeated inference](RESULTS.md) | [Legacy branch](https://github.com/KC19842/atg-inference-study/tree/legacy/v1-inference) · [Permanent commit](https://github.com/KC19842/atg-inference-study/tree/f39deb72cd69c24c06befc5058064626f2ae44f6) |
+| V4 | [Exact modular factors](majority/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/research/v4-majority-factors) |
+| V3 | [Structured retrieval](retrieval/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/research/v3-structured-retrieval) · [Legacy branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/legacy/v3-structured-retrieval) · [Permanent commit](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/11e5c2013df3317ae07cfd06d7088f62c4ac6867) |
+| V2 | [GPU calibration](calibration/README.md) | [Legacy branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/legacy/v2-calibration) · [Permanent commit](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/d0428410e146eaabc6dd124a58ade5364b7a722d) |
+| V1 | [Repeated inference](RESULTS.md) | [Legacy branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/legacy/v1-inference) · [Permanent commit](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/f39deb72cd69c24c06befc5058064626f2ae44f6) |
 
 ## Publishing a completed update
 

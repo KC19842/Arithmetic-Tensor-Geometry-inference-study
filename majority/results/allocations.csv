@@ -1,0 +1,4 @@
+n,scope,tested,best_total,lower_bound
+1,arbitrary,4,2,2
+3,arbitrary,256,16,16
+5,symmetric,64,132,128

@@ -1,0 +1,27 @@
+{
+  "start": "2026-12-17T12:09:54.627527+00:00",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.15.0+cu132",
+  "python": "3.15.3",
+  "numpy": "2.5.5",
+  "cuda": "13.2",
+  "driver": "616.92",
+  "seeds": [
+    52813,
+    92761
+  ],
+  "rounds": 21,
+  "warmups": 3,
+  "queries": 32768,
+  "source": {
+    "benchmark.py": "b8526efd07badd618a6bc5739fcba496ea4139a0440cce1191dff4352bf4e4c4",
+    "lookup.cu": "c6413aff20adf003ecd42b522b8e39ea06f143b3224e1e77731236791b50df67",
+    "factors.py": "22f2c841ce4edef9e05955bb10e491d27249b53ebcf747971888dfab61260736",
+    "cuda_bridge.py": "1e0226fc27c193bb9e6ec12f4fc18db46a0fae649750897e921a300e4ab50d70",
+    "PROTOCOL.md": "907d3e380f1d34c40faff8b0b760e3a3dd3ffcd773b86f35f2f834994cc1ca39",
+    "cases.py": "2a5ac120f8989d98f19b3846b9b65474a783ed68070079071b8227aeb647283e",
+    "audit.py": "6f57e9bce94bdf540779939f6f373379808544153256540b674b272d0d747660"
+  },
+  "finish": "2026-12-17T12:10:10.142676+00:00",
+  "peak_allocated": 496893952
+}

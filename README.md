@@ -1,8 +1,20 @@
 # Arithmetic tensor geometry for repeated inference
 
-**Can arithmetic tensor geometry (ATG) save GPU work after conventional optimizations?** A bound reduced GPU calibration work on a synthetic panel. On a working retrieval model, a simple collision count decided every candidate, leaving no extra work for ATG to remove.
+**Can arithmetic tensor geometry (ATG) save GPU work after conventional optimizations?** A bound reduced calibration work on one synthetic panel. We have yet to demonstrate an ATG-specific inference gain. Our latest study separates savings from modular arithmetic, factor representation and conventional GPU kernels.
 
-[Working model](retrieval/README.md) · [Calibration study](calibration/README.md) · [Original inference](RESULTS.md) · [Versions and legacy snapshots](VERSIONS.md)
+[V4 factor study](majority/README.md) · [Working model](retrieval/README.md) · [Calibration study](calibration/README.md) · [Original inference](RESULTS.md) · [Versions and legacy snapshots](VERSIONS.md)
+
+## V4 · Exact modular factors
+
+The new construction allows many active channels per pair. At 21 bits and modulus 128, each bank needs **26,500,051,729 logical channels** for the specified split. That is 41.49× fewer than the V3 exact construction. This is a mathematical comparison. The dense GPU measurements use smaller fields.
+
+On broad 7-bit parity inputs, reducing both banks from 1,156 to 576 channels gave **1.15–1.23×** faster dense lookups when both methods used packed bits. Direct equality remained faster. The factor savings come from conventional modular algebra. The ATG screen did not select these factors.
+
+![How logical widths and actual GPU times compare across exact representations](majority/results/overview.svg)
+
+[Full report](majority/README.md) · [Proof and limits](majority/MATH.md) · [Independent rank check](majority/gf2check.py) · [Raw results](majority/results)
+
+Run `python -B majority/verify.py` with NumPy to replay the calculations and both CUDA timing analyses offline.
 
 ## V3 · Testing a working retrieval model
 
@@ -36,7 +48,7 @@ Run `python -B calibration/verify_release.py` from the repository root for an of
 | Fixed-point retrieval | Two rank tests excluded 392 of 1,224 reserved settings. An arithmetic rectangle inequality ruled out 38 additional settings under the stated assumptions. | [Derivation](SCREENING.md) · [Decisions](results/screening/decisions.csv) |
 | Tensor powers | Trying k=2,3,4 added no exclusions beyond the rank tests and k=1 on the new panels. | [Review response](REVIEW.md) · [Detailed check](power_sensitivity.json) |
 
-**Independent project.** This is AI-assisted exploratory research. Human peer review is open. The project is unaffiliated with the authors of the cited preprints. We welcome counterexamples and independent measurements through [GitHub issues](https://github.com/KC19842/atg-inference-study/issues).
+**Independent project.** This is AI-assisted exploratory research. Human peer review is open. The project is unaffiliated with the authors of the cited preprints. We welcome counterexamples and independent measurements through [GitHub issues](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/issues).
 
 ### Repeated neural inference
 
