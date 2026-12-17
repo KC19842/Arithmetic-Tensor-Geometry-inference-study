@@ -1,0 +1,468 @@
+{
+  "partitions": 225,
+  "dense": [
+    {
+      "n": 2,
+      "r": 0,
+      "entries": 256,
+      "squared_error": 0,
+      "cancellations": 8
+    },
+    {
+      "n": 2,
+      "r": 1,
+      "entries": 256,
+      "squared_error": 8,
+      "cancellations": 12
+    },
+    {
+      "n": 2,
+      "r": 2,
+      "entries": 256,
+      "squared_error": 16,
+      "cancellations": 16
+    },
+    {
+      "n": 3,
+      "r": 0,
+      "entries": 4096,
+      "squared_error": 0,
+      "cancellations": 32
+    },
+    {
+      "n": 3,
+      "r": 1,
+      "entries": 4096,
+      "squared_error": 8,
+      "cancellations": 36
+    },
+    {
+      "n": 3,
+      "r": 2,
+      "entries": 4096,
+      "squared_error": 16,
+      "cancellations": 40
+    },
+    {
+      "n": 3,
+      "r": 3,
+      "entries": 4096,
+      "squared_error": 24,
+      "cancellations": 44
+    },
+    {
+      "n": 3,
+      "r": 4,
+      "entries": 4096,
+      "squared_error": 32,
+      "cancellations": 48
+    },
+    {
+      "n": 3,
+      "r": 5,
+      "entries": 4096,
+      "squared_error": 40,
+      "cancellations": 52
+    },
+    {
+      "n": 3,
+      "r": 6,
+      "entries": 4096,
+      "squared_error": 48,
+      "cancellations": 56
+    },
+    {
+      "n": 3,
+      "r": 7,
+      "entries": 4096,
+      "squared_error": 56,
+      "cancellations": 60
+    },
+    {
+      "n": 3,
+      "r": 8,
+      "entries": 4096,
+      "squared_error": 64,
+      "cancellations": 64
+    },
+    {
+      "n": 4,
+      "r": 0,
+      "entries": 65536,
+      "squared_error": 0,
+      "cancellations": 128
+    },
+    {
+      "n": 4,
+      "r": 1,
+      "entries": 65536,
+      "squared_error": 8,
+      "cancellations": 132
+    },
+    {
+      "n": 4,
+      "r": 2,
+      "entries": 65536,
+      "squared_error": 16,
+      "cancellations": 136
+    },
+    {
+      "n": 4,
+      "r": 3,
+      "entries": 65536,
+      "squared_error": 24,
+      "cancellations": 140
+    },
+    {
+      "n": 4,
+      "r": 4,
+      "entries": 65536,
+      "squared_error": 32,
+      "cancellations": 144
+    },
+    {
+      "n": 4,
+      "r": 5,
+      "entries": 65536,
+      "squared_error": 40,
+      "cancellations": 148
+    },
+    {
+      "n": 4,
+      "r": 6,
+      "entries": 65536,
+      "squared_error": 48,
+      "cancellations": 152
+    },
+    {
+      "n": 4,
+      "r": 7,
+      "entries": 65536,
+      "squared_error": 56,
+      "cancellations": 156
+    },
+    {
+      "n": 4,
+      "r": 8,
+      "entries": 65536,
+      "squared_error": 64,
+      "cancellations": 160
+    },
+    {
+      "n": 4,
+      "r": 9,
+      "entries": 65536,
+      "squared_error": 72,
+      "cancellations": 164
+    },
+    {
+      "n": 4,
+      "r": 10,
+      "entries": 65536,
+      "squared_error": 80,
+      "cancellations": 168
+    },
+    {
+      "n": 4,
+      "r": 11,
+      "entries": 65536,
+      "squared_error": 88,
+      "cancellations": 172
+    },
+    {
+      "n": 4,
+      "r": 12,
+      "entries": 65536,
+      "squared_error": 96,
+      "cancellations": 176
+    },
+    {
+      "n": 4,
+      "r": 13,
+      "entries": 65536,
+      "squared_error": 104,
+      "cancellations": 180
+    },
+    {
+      "n": 4,
+      "r": 14,
+      "entries": 65536,
+      "squared_error": 112,
+      "cancellations": 184
+    },
+    {
+      "n": 4,
+      "r": 15,
+      "entries": 65536,
+      "squared_error": 120,
+      "cancellations": 188
+    },
+    {
+      "n": 4,
+      "r": 16,
+      "entries": 65536,
+      "squared_error": 128,
+      "cancellations": 192
+    },
+    {
+      "n": 4,
+      "r": 17,
+      "entries": 65536,
+      "squared_error": 136,
+      "cancellations": 196
+    },
+    {
+      "n": 4,
+      "r": 18,
+      "entries": 65536,
+      "squared_error": 144,
+      "cancellations": 200
+    },
+    {
+      "n": 4,
+      "r": 19,
+      "entries": 65536,
+      "squared_error": 152,
+      "cancellations": 204
+    },
+    {
+      "n": 4,
+      "r": 20,
+      "entries": 65536,
+      "squared_error": 160,
+      "cancellations": 208
+    },
+    {
+      "n": 4,
+      "r": 21,
+      "entries": 65536,
+      "squared_error": 168,
+      "cancellations": 212
+    },
+    {
+      "n": 4,
+      "r": 22,
+      "entries": 65536,
+      "squared_error": 176,
+      "cancellations": 216
+    },
+    {
+      "n": 4,
+      "r": 23,
+      "entries": 65536,
+      "squared_error": 184,
+      "cancellations": 220
+    },
+    {
+      "n": 4,
+      "r": 24,
+      "entries": 65536,
+      "squared_error": 192,
+      "cancellations": 224
+    },
+    {
+      "n": 4,
+      "r": 25,
+      "entries": 65536,
+      "squared_error": 200,
+      "cancellations": 228
+    },
+    {
+      "n": 4,
+      "r": 26,
+      "entries": 65536,
+      "squared_error": 208,
+      "cancellations": 232
+    },
+    {
+      "n": 4,
+      "r": 27,
+      "entries": 65536,
+      "squared_error": 216,
+      "cancellations": 236
+    },
+    {
+      "n": 4,
+      "r": 28,
+      "entries": 65536,
+      "squared_error": 224,
+      "cancellations": 240
+    },
+    {
+      "n": 4,
+      "r": 29,
+      "entries": 65536,
+      "squared_error": 232,
+      "cancellations": 244
+    },
+    {
+      "n": 4,
+      "r": 30,
+      "entries": 65536,
+      "squared_error": 240,
+      "cancellations": 248
+    },
+    {
+      "n": 4,
+      "r": 31,
+      "entries": 65536,
+      "squared_error": 248,
+      "cancellations": 252
+    },
+    {
+      "n": 4,
+      "r": 32,
+      "entries": 65536,
+      "squared_error": 256,
+      "cancellations": 256
+    }
+  ],
+  "boundary": [
+    {
+      "n": 19,
+      "panel": "tight",
+      "N": 68719476736,
+      "r": 32768,
+      "minimum": 68719443968,
+      "min_total": 137438887936,
+      "allowed_squared_error": 262144,
+      "one_more": 262152
+    },
+    {
+      "n": 19,
+      "panel": "loose",
+      "N": 68719476736,
+      "r": 2097152,
+      "minimum": 68717379584,
+      "min_total": 137434759168,
+      "allowed_squared_error": 16777216,
+      "one_more": 16777224
+    },
+    {
+      "n": 21,
+      "panel": "tight",
+      "N": 1099511627776,
+      "r": 524288,
+      "minimum": 1099511103488,
+      "min_total": 2199022206976,
+      "allowed_squared_error": 4194304,
+      "one_more": 4194312
+    },
+    {
+      "n": 21,
+      "panel": "loose",
+      "N": 1099511627776,
+      "r": 33554432,
+      "minimum": 1099478073344,
+      "min_total": 2198956146688,
+      "allowed_squared_error": 268435456,
+      "one_more": 268435464
+    }
+  ],
+  "panels": [
+    {
+      "n": 19,
+      "panel": "tight",
+      "group": "previous",
+      "total": 33,
+      "rank": 7,
+      "prior": 7,
+      "support": 14,
+      "combined": 14,
+      "extra_over_prior": 7,
+      "family": 33,
+      "extra_over_family": 0
+    },
+    {
+      "n": 19,
+      "panel": "tight",
+      "group": "frontier",
+      "total": 16,
+      "rank": 0,
+      "prior": 0,
+      "support": 0,
+      "combined": 0,
+      "extra_over_prior": 0,
+      "family": 7,
+      "extra_over_family": 0
+    },
+    {
+      "n": 19,
+      "panel": "loose",
+      "group": "previous",
+      "total": 33,
+      "rank": 7,
+      "prior": 7,
+      "support": 0,
+      "combined": 7,
+      "extra_over_prior": 0,
+      "family": 33,
+      "extra_over_family": 0
+    },
+    {
+      "n": 19,
+      "panel": "loose",
+      "group": "frontier",
+      "total": 16,
+      "rank": 0,
+      "prior": 0,
+      "support": 0,
+      "combined": 0,
+      "extra_over_prior": 0,
+      "family": 7,
+      "extra_over_family": 0
+    },
+    {
+      "n": 21,
+      "panel": "tight",
+      "group": "previous",
+      "total": 33,
+      "rank": 7,
+      "prior": 7,
+      "support": 19,
+      "combined": 19,
+      "extra_over_prior": 12,
+      "family": 33,
+      "extra_over_family": 0
+    },
+    {
+      "n": 21,
+      "panel": "tight",
+      "group": "frontier",
+      "total": 16,
+      "rank": 0,
+      "prior": 0,
+      "support": 0,
+      "combined": 0,
+      "extra_over_prior": 0,
+      "family": 7,
+      "extra_over_family": 0
+    },
+    {
+      "n": 21,
+      "panel": "loose",
+      "group": "previous",
+      "total": 33,
+      "rank": 7,
+      "prior": 7,
+      "support": 0,
+      "combined": 7,
+      "extra_over_prior": 0,
+      "family": 33,
+      "extra_over_family": 0
+    },
+    {
+      "n": 21,
+      "panel": "loose",
+      "group": "frontier",
+      "total": 16,
+      "rank": 0,
+      "prior": 0,
+      "support": 0,
+      "combined": 0,
+      "extra_over_prior": 0,
+      "family": 7,
+      "extra_over_family": 0
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "physical_streams": 1920,
+  "timed_streams": 1680,
+  "timed_queries": 860160,
+  "queries_before_timing_repeats": 5120,
+  "setup_ms": 0.6589,
+  "paired_estimates": 200,
+  "checks_passed": true
+}

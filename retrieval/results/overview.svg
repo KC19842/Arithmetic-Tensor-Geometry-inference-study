@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 525">
+<title>Effects of folding channels and changing the retrieval implementation</title>
+<desc>On a targeted collision set the exact head is correct on 1024 of 1024 handwritten queries. Folding channels lowers that to 293. The other four streams give identical answers. Timings for the exact head and direct comparison largely overlap.</desc>
+<rect width="1000" height="525" fill="#f3f6f8" rx="16"/>
+<g font-family="Arial, sans-serif" fill="#142f43">
+<text x="34" y="45" font-size="26" font-weight="bold">The global error limit misses a concentrated failure</text>
+<text x="34" y="76" font-size="17">Handwritten identifier matching   /   21-bit fields   /   1,024 query positions per stream across two seeds</text>
+<text x="203" y="126" font-size="17" font-weight="bold">Correct decisions</text>
+<text x="394" y="126" font-size="16" fill="#006a64">Exact</text><text x="474" y="126" font-size="16" fill="#ab461b">Folded</text>
+<text x="618" y="126" font-size="17" font-weight="bold">Exact banks / direct comparison</text>
+<path d="M780 154 V424" stroke="#718391" stroke-width="1.5" stroke-dasharray="4 4"/>
+<g font-size="14"><text x="616" y="151">0.96×</text><text x="765" y="151">1.00×</text><text x="907" y="151">1.04×</text></g>
+<text x="34" y="191" font-size="17">Repeated batch</text>
+<rect x="203" y="169" width="265" height="13" fill="#dfe6ea"/><rect x="203" y="169" width="265.000" height="13" fill="#00766e"/><text x="481" y="182" fill="#00766e" font-size="15">100.0%</text>
+<path d="M787.78 175 H867.88" stroke="#284766" stroke-width="2.5"/><circle cx="816.79" cy="175" r="5" fill="#284766"/>
+<rect x="203" y="188" width="265" height="13" fill="#dfe6ea"/><rect x="203" y="188" width="265.000" height="13" fill="#ba5223"/><text x="481" y="201" fill="#ba5223" font-size="15">100.0%</text>
+<path d="M749.48 194 H815.51" stroke="#517cae" stroke-width="2.5"/><circle cx="790.74" cy="194" r="5" fill="#517cae"/>
+<text x="34" y="245" font-size="17">Half retained</text>
+<rect x="203" y="223" width="265" height="13" fill="#dfe6ea"/><rect x="203" y="223" width="265.000" height="13" fill="#00766e"/><text x="481" y="236" fill="#00766e" font-size="15">100.0%</text>
+<path d="M758.78 229 H830.22" stroke="#284766" stroke-width="2.5"/><circle cx="798.15" cy="229" r="5" fill="#284766"/>
+<rect x="203" y="242" width="265" height="13" fill="#dfe6ea"/><rect x="203" y="242" width="265.000" height="13" fill="#ba5223"/><text x="481" y="255" fill="#ba5223" font-size="15">100.0%</text>
+<path d="M763.29 248 H828.83" stroke="#517cae" stroke-width="2.5"/><circle cx="790.49" cy="248" r="5" fill="#517cae"/>
+<text x="34" y="299" font-size="17">Related writing</text>
+<rect x="203" y="277" width="265" height="13" fill="#dfe6ea"/><rect x="203" y="277" width="215.571" height="13" fill="#00766e"/><text x="481" y="290" fill="#00766e" font-size="15">81.3%</text>
+<path d="M746.22 283 H889.21" stroke="#284766" stroke-width="2.5"/><circle cx="782.98" cy="283" r="5" fill="#284766"/>
+<rect x="203" y="296" width="265" height="13" fill="#dfe6ea"/><rect x="203" y="296" width="215.571" height="13" fill="#ba5223"/><text x="481" y="309" fill="#ba5223" font-size="15">81.3%</text>
+<path d="M688.89 302 H796.37" stroke="#517cae" stroke-width="2.5"/><circle cx="748.77" cy="302" r="5" fill="#517cae"/>
+<text x="34" y="353" font-size="17">Independent</text>
+<rect x="203" y="331" width="265" height="13" fill="#dfe6ea"/><rect x="203" y="331" width="265.000" height="13" fill="#00766e"/><text x="481" y="344" fill="#00766e" font-size="15">100.0%</text>
+<path d="M763.22 337 H853.95" stroke="#284766" stroke-width="2.5"/><circle cx="809.77" cy="337" r="5" fill="#284766"/>
+<rect x="203" y="350" width="265" height="13" fill="#dfe6ea"/><rect x="203" y="350" width="265.000" height="13" fill="#ba5223"/><text x="481" y="363" fill="#ba5223" font-size="15">100.0%</text>
+<path d="M722.75 356 H813.04" stroke="#517cae" stroke-width="2.5"/><circle cx="779.16" cy="356" r="5" fill="#517cae"/>
+<text x="34" y="407" font-size="17">Targeted collision</text>
+<rect x="203" y="385" width="265" height="13" fill="#dfe6ea"/><rect x="203" y="385" width="265.000" height="13" fill="#00766e"/><text x="481" y="398" fill="#00766e" font-size="15">100.0%</text>
+<path d="M720.20 391 H833.08" stroke="#284766" stroke-width="2.5"/><circle cx="781.40" cy="391" r="5" fill="#284766"/>
+<rect x="203" y="404" width="265" height="13" fill="#dfe6ea"/><rect x="203" y="404" width="75.825" height="13" fill="#ba5223"/><text x="481" y="417" fill="#ba5223" font-size="15">28.6%</text>
+<path d="M773.59 410 H836.46" stroke="#517cae" stroke-width="2.5"/><circle cx="798.47" cy="410" r="5" fill="#517cae"/>
+<path d="M34 443 H966" stroke="#c2d1dc"/>
+<text x="34" y="473" font-size="16">Left · Task accuracy against the original digit labels. Error is concentrated in two second-field values.</text>
+<text x="34" y="500" font-size="16">Right · Online wall-time ratios, seeds 30491 and 71707 with paired 95% intervals. Below 1 favors banks.</text></g></svg>

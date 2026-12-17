@@ -1,0 +1,9 @@
+cached,method,capture_ms
+0,direct,8.9189
+0,banks,3.8161
+0,fold_direct,2.2172
+0,fold_banks,2.3987
+1,direct,0.3834
+1,banks,0.2867
+1,fold_direct,0.2792
+1,fold_banks,0.4747

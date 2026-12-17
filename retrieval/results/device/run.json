@@ -1,0 +1,42 @@
+{
+  "start": "2026-12-17T11:45:47.379166+00:00",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "cuda": "13.2",
+  "python": "3.15.3",
+  "numpy": "2.5.5",
+  "torch": "2.15.0+cu132",
+  "driver": "616.92",
+  "seeds": [
+    30491,
+    71707
+  ],
+  "warmups": 3,
+  "rounds": 21,
+  "batch": 64,
+  "steps": 8,
+  "panels": [
+    "identical",
+    "partial",
+    "related",
+    "random",
+    "collision"
+  ],
+  "source": {
+    "model.py": "ce547ede2d9051f7b5acab6888f1f2a2f3e6aa9af018dc4df981cc41dfd92c86",
+    "benchmark.py": "6a4c03b0534b5cc62f025c39376af2734845226d517c7e19a351ae01dc3142cc",
+    "head.cu": "68985f5c6a888733bfbd8ed9268cc883d18b74e11fa81966706eac1901e41e94",
+    "kernel.py": "f9543c3307198933da6e37328e3af6626c4352e60cf5e89502b7859c6e480586",
+    "PROTOCOL.md": "55486c845c5de35b0499c047aa373d6ec7ac2aff879b4eba107660814f37f0b6",
+    "mlp.npz": "67fa309c111b36d4cc74f95879589e076ebcc9f80f68dee5cec880a491d75c5a"
+  },
+  "data": {
+    "t10k-images-idx3-ubyte.gz": "8d422c7b0a1c1c79245a5bcf07fe86e33eeafee792b84584aec276f5a2dbc4e6",
+    "t10k-labels-idx1-ubyte.gz": "f7ae60f92e00ec6debd23a6088c31dbd2371eca3ffa0defaefb259924204aec6",
+    "mlp.npz": "67fa309c111b36d4cc74f95879589e076ebcc9f80f68dee5cec880a491d75c5a"
+  },
+  "cuda_probes_per_kernel": 8704,
+  "cache_bytes": 80000,
+  "digit_correct": 9822,
+  "end": "2026-12-17T11:45:49.820839+00:00",
+  "peak_allocated": 62914560
+}

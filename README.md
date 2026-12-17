@@ -1,10 +1,22 @@
 # Arithmetic tensor geometry for repeated inference
 
-**Can arithmetic tensor geometry (ATG) save GPU work after conventional optimizations?** A new bound reduced the time to build a GPU timing table in a specific synthetic test. We have yet to demonstrate a speedup in repeated neural inference.
+**Can arithmetic tensor geometry (ATG) save GPU work after conventional optimizations?** A bound reduced GPU calibration work on a synthetic panel. On a working retrieval model, a simple collision count decided every candidate, leaving no extra work for ATG to remove.
 
-[Calibration study](calibration/README.md) · [Derivation](calibration/THEORY.md) · [Original inference results](RESULTS.md) · [Legacy version](https://github.com/KC19842/atg-inference-study/tree/legacy/v1-inference) · [Permanent v1 snapshot](https://github.com/KC19842/atg-inference-study/tree/f39deb72cd69c24c06befc5058064626f2ae44f6)
+[Working model](retrieval/README.md) · [Calibration study](calibration/README.md) · [Original inference](RESULTS.md) · [Versions and legacy snapshots](VERSIONS.md)
 
-## New experiment · 17 December 2026
+## V3 · Testing a working retrieval model
+
+A frozen digit classifier reads handwritten identifiers for a 21-bit equality check. Within this restricted family, the [collision proof](retrieval/COLLISIONS.md) determines the minimum width exactly. ATG changed **zero of 196** decisions after that check. The large timing benefit came from caching predictions for a fixed catalog of known images.
+
+The approximate head met its global error limit. On a deliberately targeted stream it falsely matched **731 of 1,024 unequal queries** after recognition. The exact head rejected all of them. This stress case illustrates the risk of using a global error budget alone to judge task quality.
+
+![Accuracy by stream, with paired online timing ratios for the two exact implementations](retrieval/results/overview.svg)
+
+[Report](retrieval/README.md) · [Test protocol](retrieval/PROTOCOL.md) · [Raw data](retrieval/results/device) · [Three-query example](retrieval/demo.py)
+
+Run `python -B retrieval/verify.py` from the repository root with NumPy for a CPU replay. For a minimal counterexample use `python -B retrieval/demo.py`.
+
+## V2 · Screening before calibration
 
 On one RTX 4060 Laptop GPU, testing a width bound before calibration reduced **nine profiles to five** for 21-bit fields at relative error 1/1024. Applying the same test afterward kept the same five width keys. The median wall times fell from **17.62 to 12.38 ms** and **17.68 to 12.42 ms** across two seeds. The paired late/early ratios were 1.421 [1.410, 1.431] and 1.424 [1.416, 1.426] with 95% bootstrap intervals.
 
