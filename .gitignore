@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/
+new_run/
+smoke_run/
+extra_run/
+screening_rerun/
+retrained/
+retrained.npz
+retrained.json
+.env
+.env.*

@@ -1,0 +1,18 @@
+# Comparison plan locked before the main timing runs
+
+The pilot used batch 16, two trials and eight requests to check paths, counters and correctness. It is excluded. The independent variable is a plan selection rule, not the name assigned to a timing row.
+
+## Contrasts
+
+- Primary on the four-mode network is E/D, conventional intermediate-size rule versus the geometric scheduler. The ratio is median paired baseline time divided by candidate time. A value above one favors D. If D and E select the same backend path, that contrast has no execution intervention. Timing variation on the same path does not establish an advantage. Compare CPU planning costs separately.
+- A/B measures the conventional package. A/C measures use of the heuristic without optional backend optimization. B/D compares empirical autotuning against geometry. D-G/D removes the ordering rule. D-R/D switches off arithmetic. M/D substitutes minimum MACs. D/P tests placement. LRU/D and Graph/D compare conventional single-mechanism baselines. D-cache/D removes the result cache. Report the descriptive interaction (B/D)/(A/C) on the ratio scale, recognizing that B selects a measured order and D replaces its selector. A second interaction (D-G/D)/(A/C) keeps the default order as reference. Neither identifies arithmetic if the eligibility check abstains.
+- Graph and cache are held fixed within D/E. A and C are identical by construction on the CNN and MLP. B, D and E there have no mutable tensor-order decision. The four-mode classifier supplies a genuine choice. Standard PyTorch CUDA kernels are shared; disabling optional optimization does not disable vendor kernel internals.
+- No ATG-specific attribution without eligibility, different executable decisions, equal quality, repeated benefit versus matched controls and an independently defensible mathematical input correspondence. Report descriptive intervals, not a search over cells for statistical significance.
+
+## Repetitions and estimands
+
+Freeze trained FP32 weights and the workload before timing. Use the fixed seeds 43167 and 81493 for separate runs. Three batch sizes 1, 16 and 64. Each condition runs 16 requests with a fresh cache, two warm-up streams, an untimed profile/check and 15 randomized, complete paired blocks. Same CPU inputs across all methods within a workload. Randomize model/batch order, workload order, and per-block method order. Report seed-specific medians and 95% percentile bootstrap intervals resampling whole rounds, paired by round for ratios. Pooling across the two seed runs is descriptive only. The intervals quantify short-run timing noise on this one machine. Use equal cell weights and geometric means for summaries. Keep the raw data.
+
+Include host input to host output, synchronizing for every returned prediction. Exclude dataset preparation, quality metrics and planning from the steady-state latency. Record one-time implementation, calibration, graph capture and planning costs apart from run time. Model loading and CUDA initialization are common exclusions. Retain the same error target for every trial. Require finite scores, relative L2 at most 1e-4, mean KL at most 1e-6 nats and zero changed predicted labels. No approximation is allowed on a cache hit.
+
+For geometry versus hardware, use the rank correlation of predicted score with measured graph time for each of the 24 orders per batch. Record FLOPs and logical traffic alongside. Test prediction using the first run's ranking on the second. These are diagnostics, not a calibrated cost model. A physical DRAM counter is unavailable. Analyze registered code paths and math validation first.

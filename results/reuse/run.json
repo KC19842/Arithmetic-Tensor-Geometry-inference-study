@@ -1,0 +1,28 @@
+{
+  "start": "2026-12-17T03:51:17.832515+00:00",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.15.0+cu132",
+  "sha256": "d789f05fe543bfd1ddbf3d485d923a185c3be84c1a58fa68f2ce88d3224d7fdb",
+  "requests": 16,
+  "rounds": 15,
+  "warmup": 2,
+  "tasks": [
+    [
+      81493,
+      64
+    ],
+    [
+      43167,
+      16
+    ],
+    [
+      81493,
+      16
+    ],
+    [
+      43167,
+      64
+    ]
+  ],
+  "finished": "2026-12-17T03:51:39.320585+00:00"
+}

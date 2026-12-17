@@ -1,0 +1,2879 @@
+[
+  {
+    "model": "modes",
+    "batch": 64,
+    "fusion_ms": 0.0,
+    "changes": [],
+    "search_ms": 825.8699,
+    "strategies": {
+      "A": {
+        "key": "0123-eager",
+        "order": "0123",
+        "geo": 48.120016476498286,
+        "setup_ms": 1.7106999999999999,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 0,
+        "atg_planning_ms": 0.0
+      },
+      "B": {
+        "key": "2301-graph",
+        "order": "2301",
+        "geo": 44.95009147505597,
+        "setup_ms": 825.87,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "tuned",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "C": {
+        "key": "3201-eager",
+        "order": "3201",
+        "geo": 44.87970214716458,
+        "setup_ms": 2.3588,
+        "selector_ms": 0.1213,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 0,
+        "atg_planning_ms": 0.12150000000000001
+      },
+      "D": {
+        "key": "3201-graph",
+        "order": "3201",
+        "geo": 44.87970214716458,
+        "setup_ms": 4.999300000000001,
+        "selector_ms": 0.1189,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 8,
+        "atg_planning_ms": 0.11910000000000001
+      },
+      "E": {
+        "key": "3201-graph",
+        "order": "3201",
+        "geo": 44.87970214716458,
+        "setup_ms": 4.8992,
+        "selector_ms": 0.019,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "size",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "D-G": {
+        "key": "0123-graph",
+        "order": "0123",
+        "geo": 48.120016476498286,
+        "setup_ms": 4.513999999999999,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0001,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "native",
+        "capacity": 8,
+        "atg_planning_ms": 0.0001
+      },
+      "D-R": {
+        "key": "3201-graph",
+        "order": "3201",
+        "geo": 44.87970214716458,
+        "setup_ms": 5.000100000000001,
+        "selector_ms": 0.1199,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "line",
+        "capacity": 8,
+        "atg_planning_ms": 0.1199
+      },
+      "M": {
+        "key": "2310-graph",
+        "order": "2310",
+        "geo": 44.99073345955332,
+        "setup_ms": 5.3861,
+        "selector_ms": 0.0165,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "mac",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "P": {
+        "key": "3210-graph",
+        "order": "3210",
+        "geo": 44.92034413166192,
+        "setup_ms": 5.379000000000001,
+        "selector_ms": 0.1077,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "axes",
+        "capacity": 8,
+        "atg_planning_ms": 0.10790000000000001
+      },
+      "LRU": {
+        "key": "0123-eager",
+        "order": "0123",
+        "geo": 48.120016476498286,
+        "setup_ms": 1.7106999999999999,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "Graph": {
+        "key": "0123-graph",
+        "order": "0123",
+        "geo": 48.120016476498286,
+        "setup_ms": 4.5139,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 0,
+        "atg_planning_ms": 0.0
+      },
+      "D-cache": {
+        "key": "3201-graph",
+        "order": "3201",
+        "geo": 44.87970214716458,
+        "setup_ms": 4.991500000000001,
+        "selector_ms": 0.1111,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 0,
+        "atg_planning_ms": 0.11130000000000001
+      }
+    },
+    "paths": {
+      "2310-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 1.1254593284191397e-07,
+          "kl_nats": 1.0682174131721871e-15,
+          "max_abs": 4.76837158203125e-06,
+          "changed": 0,
+          "count": 256,
+          "correct": 256,
+          "passed": true
+        },
+        "guard_ms": 1.6389,
+        "capture_ms": 3.7307,
+        "graph_live_bytes": 203264,
+        "parameter_bytes": 351792,
+        "profile": {
+          "read_bytes": 2160176,
+          "write_bytes": 1610240,
+          "flops": 12738688,
+          "operators": 14,
+          "op_counts": {
+            "clone": 5,
+            "mm": 4,
+            "addmm": 2,
+            "relu": 1,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 6,
+            "permute": 8,
+            "t": 6,
+            "_unsafe_view": 4
+          },
+          "input_bytes": 200704,
+          "output_bytes": 2560
+        }
+      },
+      "3210-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 1.1034797718829325e-07,
+          "kl_nats": 1.3595684773715176e-15,
+          "max_abs": 5.7220458984375e-06,
+          "changed": 0,
+          "count": 256,
+          "correct": 256,
+          "passed": true
+        },
+        "guard_ms": 2.1677,
+        "capture_ms": 3.1034,
+        "graph_live_bytes": 203264,
+        "parameter_bytes": 351792,
+        "profile": {
+          "read_bytes": 1945136,
+          "write_bytes": 1395200,
+          "flops": 12778112,
+          "operators": 13,
+          "op_counts": {
+            "mm": 4,
+            "clone": 4,
+            "addmm": 2,
+            "relu": 1,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 6,
+            "permute": 8,
+            "t": 6,
+            "_unsafe_view": 4
+          },
+          "input_bytes": 200704,
+          "output_bytes": 2560
+        }
+      },
+      "3201-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 1.073209127708635e-07,
+          "kl_nats": 9.069803234747315e-16,
+          "max_abs": 5.7220458984375e-06,
+          "changed": 0,
+          "count": 256,
+          "correct": 256,
+          "passed": true
+        },
+        "guard_ms": 2.1843,
+        "capture_ms": 2.6959,
+        "graph_live_bytes": 203264,
+        "parameter_bytes": 351792,
+        "profile": {
+          "read_bytes": 1937456,
+          "write_bytes": 1387520,
+          "flops": 12822272,
+          "operators": 13,
+          "op_counts": {
+            "mm": 4,
+            "clone": 4,
+            "addmm": 2,
+            "relu": 1,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 6,
+            "permute": 8,
+            "t": 6,
+            "_unsafe_view": 4
+          },
+          "input_bytes": 200704,
+          "output_bytes": 2560
+        }
+      },
+      "2301-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 1.11884399111155e-07,
+          "kl_nats": 1.494931763972761e-15,
+          "max_abs": 3.814697265625e-06,
+          "changed": 0,
+          "count": 256,
+          "correct": 256,
+          "passed": true
+        },
+        "guard_ms": 1.5642,
+        "capture_ms": 4.0229,
+        "graph_live_bytes": 203264,
+        "parameter_bytes": 351792,
+        "profile": {
+          "read_bytes": 2152496,
+          "write_bytes": 1602560,
+          "flops": 12782848,
+          "operators": 14,
+          "op_counts": {
+            "clone": 5,
+            "mm": 4,
+            "addmm": 2,
+            "relu": 1,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 6,
+            "permute": 8,
+            "t": 6,
+            "_unsafe_view": 4
+          },
+          "input_bytes": 200704,
+          "output_bytes": 2560
+        }
+      },
+      "0123-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 0.0,
+          "kl_nats": 0.0,
+          "max_abs": 0.0,
+          "changed": 0,
+          "count": 256,
+          "correct": 256,
+          "passed": true
+        },
+        "guard_ms": 1.468,
+        "capture_ms": 3.0458,
+        "graph_live_bytes": 203264,
+        "parameter_bytes": 351792,
+        "profile": {
+          "read_bytes": 2825520,
+          "write_bytes": 2275584,
+          "flops": 13951232,
+          "operators": 13,
+          "op_counts": {
+            "clone": 4,
+            "mm": 4,
+            "addmm": 2,
+            "relu": 1,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 6,
+            "permute": 8,
+            "t": 6,
+            "_unsafe_view": 4
+          },
+          "input_bytes": 200704,
+          "output_bytes": 2560
+        }
+      },
+      "0123-eager": {
+        "graph": false,
+        "check": {
+          "relative_l2": 0.0,
+          "kl_nats": 0.0,
+          "max_abs": 0.0,
+          "changed": 0,
+          "count": 256,
+          "correct": 256,
+          "passed": true
+        },
+        "guard_ms": 1.7106,
+        "capture_ms": 0.0,
+        "graph_live_bytes": 0,
+        "parameter_bytes": 351792,
+        "profile": {
+          "read_bytes": 2622256,
+          "write_bytes": 2072320,
+          "flops": 13951232,
+          "operators": 11,
+          "op_counts": {
+            "clone": 4,
+            "mm": 4,
+            "addmm": 2,
+            "relu": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 6,
+            "permute": 8,
+            "t": 6,
+            "_unsafe_view": 4
+          },
+          "input_bytes": 200704,
+          "output_bytes": 2560
+        }
+      },
+      "3201-eager": {
+        "graph": false,
+        "check": {
+          "relative_l2": 1.073209127708635e-07,
+          "kl_nats": 9.069803234747315e-16,
+          "max_abs": 5.7220458984375e-06,
+          "changed": 0,
+          "count": 256,
+          "correct": 256,
+          "passed": true
+        },
+        "guard_ms": 2.2373,
+        "capture_ms": 0.0,
+        "graph_live_bytes": 0,
+        "parameter_bytes": 351792,
+        "profile": {
+          "read_bytes": 1734192,
+          "write_bytes": 1184256,
+          "flops": 12822272,
+          "operators": 11,
+          "op_counts": {
+            "mm": 4,
+            "clone": 4,
+            "addmm": 2,
+            "relu": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 6,
+            "permute": 8,
+            "t": 6,
+            "_unsafe_view": 4
+          },
+          "input_bytes": 200704,
+          "output_bytes": 2560
+        }
+      }
+    }
+  },
+  {
+    "model": "conv",
+    "batch": 1,
+    "fusion_ms": 20.6518,
+    "changes": [
+      "Conv2d + BatchNorm2d at _0_spatial_1",
+      "Conv2d + BatchNorm2d at _0_point_1",
+      "Parallel Conv2d at add",
+      "Conv2d + BatchNorm2d at _1_spatial_1",
+      "Conv2d + BatchNorm2d at _1_point_1",
+      "Parallel Conv2d at add_1",
+      "Conv2d + BatchNorm2d at _2_spatial_1",
+      "Conv2d + BatchNorm2d at _2_point_1",
+      "Parallel Conv2d at add_2"
+    ],
+    "search_ms": 0.0,
+    "strategies": {
+      "A": {
+        "key": "fixed-eager",
+        "order": null,
+        "geo": null,
+        "setup_ms": 4.300199999999999,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 0,
+        "atg_planning_ms": 0.0
+      },
+      "B": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 26.407400000000003,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "tuned",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "C": {
+        "key": "fixed-eager",
+        "order": null,
+        "geo": null,
+        "setup_ms": 4.3003,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 0,
+        "atg_planning_ms": 0.0002
+      },
+      "D": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 26.407600000000002,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 8,
+        "atg_planning_ms": 0.0002
+      },
+      "E": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 26.407400000000003,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "size",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "D-G": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 26.407600000000002,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0001,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "native",
+        "capacity": 8,
+        "atg_planning_ms": 0.0001
+      },
+      "D-R": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 26.407400000000003,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "line",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "M": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 26.407500000000002,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "mac",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "P": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 26.407600000000002,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0001,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "axes",
+        "capacity": 8,
+        "atg_planning_ms": 0.0001
+      },
+      "LRU": {
+        "key": "fixed-eager",
+        "order": null,
+        "geo": null,
+        "setup_ms": 4.3001,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "Graph": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 10.162299999999998,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 0,
+        "atg_planning_ms": 0.0
+      },
+      "D-cache": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 26.407700000000002,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 0,
+        "atg_planning_ms": 0.0002
+      }
+    },
+    "paths": {
+      "fixed-eager": {
+        "graph": false,
+        "check": {
+          "relative_l2": 0.0,
+          "kl_nats": 0.0,
+          "max_abs": 0.0,
+          "changed": 0,
+          "count": 4,
+          "correct": 4,
+          "passed": true
+        },
+        "guard_ms": 4.3001,
+        "capture_ms": 0.0,
+        "graph_live_bytes": 0,
+        "parameter_bytes": 129752,
+        "profile": {
+          "read_bytes": 702760,
+          "write_bytes": 590248,
+          "flops": 4386250,
+          "operators": 22,
+          "op_counts": {
+            "convolution": 6,
+            "cudnn_batch_norm": 6,
+            "add": 3,
+            "relu": 3,
+            "max_pool2d_with_indices": 3,
+            "addmm": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 1,
+            "t": 1
+          },
+          "input_bytes": 3136,
+          "output_bytes": 40
+        }
+      },
+      "fixed-fold-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 1.9214248460474765e-07,
+          "kl_nats": 1.8736919345302944e-16,
+          "max_abs": 3.814697265625e-06,
+          "changed": 0,
+          "count": 4,
+          "correct": 4,
+          "passed": true
+        },
+        "guard_ms": 0.7488,
+        "capture_ms": 5.0068,
+        "graph_live_bytes": 4096,
+        "parameter_bytes": 116264,
+        "profile": {
+          "read_bytes": 319312,
+          "write_bytes": 242192,
+          "flops": 3871946,
+          "operators": 12,
+          "op_counts": {
+            "convolution": 3,
+            "relu": 3,
+            "max_pool2d_with_indices": 3,
+            "addmm": 1,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 1,
+            "t": 1
+          },
+          "input_bytes": 3136,
+          "output_bytes": 40
+        }
+      },
+      "fixed-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 0.0,
+          "kl_nats": 0.0,
+          "max_abs": 0.0,
+          "changed": 0,
+          "count": 4,
+          "correct": 4,
+          "passed": true
+        },
+        "guard_ms": 0.8029,
+        "capture_ms": 9.3593,
+        "graph_live_bytes": 4096,
+        "parameter_bytes": 129752,
+        "profile": {
+          "read_bytes": 705936,
+          "write_bytes": 593424,
+          "flops": 4386250,
+          "operators": 24,
+          "op_counts": {
+            "convolution": 6,
+            "cudnn_batch_norm": 6,
+            "add": 3,
+            "relu": 3,
+            "max_pool2d_with_indices": 3,
+            "addmm": 1,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 1,
+            "t": 1
+          },
+          "input_bytes": 3136,
+          "output_bytes": 40
+        }
+      }
+    }
+  },
+  {
+    "model": "mlp",
+    "batch": 64,
+    "fusion_ms": 0.0,
+    "changes": [],
+    "search_ms": 0.0,
+    "strategies": {
+      "A": {
+        "key": "fixed-eager",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.4273000000000002,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 0,
+        "atg_planning_ms": 0.0
+      },
+      "B": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 5.3294999999999995,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "tuned",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "C": {
+        "key": "fixed-eager",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.4276000000000004,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0003,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 0,
+        "atg_planning_ms": 0.0003
+      },
+      "D": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 5.3297,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 8,
+        "atg_planning_ms": 0.0002
+      },
+      "E": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 5.3294999999999995,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "size",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "D-G": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 5.3297,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "native",
+        "capacity": 8,
+        "atg_planning_ms": 0.0002
+      },
+      "D-R": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 5.3294999999999995,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "line",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "M": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 5.3294999999999995,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "mac",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "P": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 5.3297,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "axes",
+        "capacity": 8,
+        "atg_planning_ms": 0.0002
+      },
+      "LRU": {
+        "key": "fixed-eager",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.4273000000000002,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "Graph": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 5.3294999999999995,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 0,
+        "atg_planning_ms": 0.0
+      },
+      "D-cache": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 5.3297,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 0,
+        "atg_planning_ms": 0.0002
+      }
+    },
+    "paths": {
+      "fixed-eager": {
+        "graph": false,
+        "check": {
+          "relative_l2": 0.0,
+          "kl_nats": 0.0,
+          "max_abs": 0.0,
+          "changed": 0,
+          "count": 256,
+          "correct": 256,
+          "passed": true
+        },
+        "guard_ms": 2.4272,
+        "capture_ms": 0.0,
+        "graph_live_bytes": 0,
+        "parameter_bytes": 940584,
+        "profile": {
+          "read_bytes": 1337896,
+          "write_bytes": 199168,
+          "flops": 30073472,
+          "operators": 5,
+          "op_counts": {
+            "addmm": 3,
+            "relu": 2
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 1,
+            "t": 3
+          },
+          "input_bytes": 200704,
+          "output_bytes": 2560
+        }
+      },
+      "fixed-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 0.0,
+          "kl_nats": 0.0,
+          "max_abs": 0.0,
+          "changed": 0,
+          "count": 256,
+          "correct": 256,
+          "passed": true
+        },
+        "guard_ms": 2.4999,
+        "capture_ms": 2.8295,
+        "graph_live_bytes": 203264,
+        "parameter_bytes": 940584,
+        "profile": {
+          "read_bytes": 1541160,
+          "write_bytes": 402432,
+          "flops": 30073472,
+          "operators": 7,
+          "op_counts": {
+            "addmm": 3,
+            "relu": 2,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 1,
+            "t": 3
+          },
+          "input_bytes": 200704,
+          "output_bytes": 2560
+        }
+      }
+    }
+  },
+  {
+    "model": "conv",
+    "batch": 16,
+    "fusion_ms": 16.4499,
+    "changes": [
+      "Conv2d + BatchNorm2d at _0_spatial_1",
+      "Conv2d + BatchNorm2d at _0_point_1",
+      "Parallel Conv2d at add",
+      "Conv2d + BatchNorm2d at _1_spatial_1",
+      "Conv2d + BatchNorm2d at _1_point_1",
+      "Parallel Conv2d at add_1",
+      "Conv2d + BatchNorm2d at _2_spatial_1",
+      "Conv2d + BatchNorm2d at _2_point_1",
+      "Parallel Conv2d at add_2"
+    ],
+    "search_ms": 0.0,
+    "strategies": {
+      "A": {
+        "key": "fixed-eager",
+        "order": null,
+        "geo": null,
+        "setup_ms": 6.0919,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 0,
+        "atg_planning_ms": 0.0
+      },
+      "B": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 19.8871,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "tuned",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "C": {
+        "key": "fixed-eager",
+        "order": null,
+        "geo": null,
+        "setup_ms": 6.0919,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0001,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 0,
+        "atg_planning_ms": 0.0001
+      },
+      "D": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 19.8871,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0001,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 8,
+        "atg_planning_ms": 0.0001
+      },
+      "E": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 19.887,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "size",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "D-G": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 19.8871,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0001,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "native",
+        "capacity": 8,
+        "atg_planning_ms": 0.0001
+      },
+      "D-R": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 19.8871,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "line",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "M": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 19.887,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "mac",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "P": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 19.8872,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0001,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "axes",
+        "capacity": 8,
+        "atg_planning_ms": 0.0001
+      },
+      "LRU": {
+        "key": "fixed-eager",
+        "order": null,
+        "geo": null,
+        "setup_ms": 6.0918,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "Graph": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 5.915,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 0,
+        "atg_planning_ms": 0.0
+      },
+      "D-cache": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 19.8872,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0001,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 0,
+        "atg_planning_ms": 0.0001
+      }
+    },
+    "paths": {
+      "fixed-eager": {
+        "graph": false,
+        "check": {
+          "relative_l2": 0.0,
+          "kl_nats": 0.0,
+          "max_abs": 0.0,
+          "changed": 0,
+          "count": 64,
+          "correct": 64,
+          "passed": true
+        },
+        "guard_ms": 6.0918,
+        "capture_ms": 0.0,
+        "graph_live_bytes": 0,
+        "parameter_bytes": 129752,
+        "profile": {
+          "read_bytes": 9298600,
+          "write_bytes": 9443968,
+          "flops": 70180000,
+          "operators": 22,
+          "op_counts": {
+            "convolution": 6,
+            "cudnn_batch_norm": 6,
+            "add": 3,
+            "relu": 3,
+            "max_pool2d_with_indices": 3,
+            "addmm": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 1,
+            "t": 1
+          },
+          "input_bytes": 50176,
+          "output_bytes": 640
+        }
+      },
+      "fixed-fold-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 1.8319364873003524e-07,
+          "kl_nats": 4.724540399305897e-16,
+          "max_abs": 5.7220458984375e-06,
+          "changed": 0,
+          "count": 64,
+          "correct": 64,
+          "passed": true
+        },
+        "guard_ms": 1.0631,
+        "capture_ms": 2.374,
+        "graph_live_bytes": 51200,
+        "parameter_bytes": 116264,
+        "profile": {
+          "read_bytes": 3365032,
+          "write_bytes": 3875072,
+          "flops": 61951136,
+          "operators": 12,
+          "op_counts": {
+            "convolution": 3,
+            "relu": 3,
+            "max_pool2d_with_indices": 3,
+            "addmm": 1,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 1,
+            "t": 1
+          },
+          "input_bytes": 50176,
+          "output_bytes": 640
+        }
+      },
+      "fixed-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 0.0,
+          "kl_nats": 0.0,
+          "max_abs": 0.0,
+          "changed": 0,
+          "count": 64,
+          "correct": 64,
+          "passed": true
+        },
+        "guard_ms": 1.3902,
+        "capture_ms": 4.5248,
+        "graph_live_bytes": 51200,
+        "parameter_bytes": 129752,
+        "profile": {
+          "read_bytes": 9349416,
+          "write_bytes": 9494784,
+          "flops": 70180000,
+          "operators": 24,
+          "op_counts": {
+            "convolution": 6,
+            "cudnn_batch_norm": 6,
+            "add": 3,
+            "relu": 3,
+            "max_pool2d_with_indices": 3,
+            "addmm": 1,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 1,
+            "t": 1
+          },
+          "input_bytes": 50176,
+          "output_bytes": 640
+        }
+      }
+    }
+  },
+  {
+    "model": "conv",
+    "batch": 64,
+    "fusion_ms": 14.2538,
+    "changes": [
+      "Conv2d + BatchNorm2d at _0_spatial_1",
+      "Conv2d + BatchNorm2d at _0_point_1",
+      "Parallel Conv2d at add",
+      "Conv2d + BatchNorm2d at _1_spatial_1",
+      "Conv2d + BatchNorm2d at _1_point_1",
+      "Parallel Conv2d at add_1",
+      "Conv2d + BatchNorm2d at _2_spatial_1",
+      "Conv2d + BatchNorm2d at _2_point_1",
+      "Parallel Conv2d at add_2"
+    ],
+    "search_ms": 0.0,
+    "strategies": {
+      "A": {
+        "key": "fixed-eager",
+        "order": null,
+        "geo": null,
+        "setup_ms": 4.8823,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 0,
+        "atg_planning_ms": 0.0
+      },
+      "B": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 20.7771,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "tuned",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "C": {
+        "key": "fixed-eager",
+        "order": null,
+        "geo": null,
+        "setup_ms": 4.8824000000000005,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 0,
+        "atg_planning_ms": 0.0002
+      },
+      "D": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 20.7773,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 8,
+        "atg_planning_ms": 0.0002
+      },
+      "E": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 20.7772,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "size",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "D-G": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 20.7772,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0001,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "native",
+        "capacity": 8,
+        "atg_planning_ms": 0.0001
+      },
+      "D-R": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 20.7771,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "line",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "M": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 20.7771,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "mac",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "P": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 20.7772,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0001,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "axes",
+        "capacity": 8,
+        "atg_planning_ms": 0.0001
+      },
+      "LRU": {
+        "key": "fixed-eager",
+        "order": null,
+        "geo": null,
+        "setup_ms": 4.8822,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "Graph": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 9.4246,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 0,
+        "atg_planning_ms": 0.0
+      },
+      "D-cache": {
+        "key": "fixed-fold-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 20.7774,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 0,
+        "atg_planning_ms": 0.0002
+      }
+    },
+    "paths": {
+      "fixed-eager": {
+        "graph": false,
+        "check": {
+          "relative_l2": 0.0,
+          "kl_nats": 0.0,
+          "max_abs": 0.0,
+          "changed": 0,
+          "count": 256,
+          "correct": 256,
+          "passed": true
+        },
+        "guard_ms": 4.8822,
+        "capture_ms": 0.0,
+        "graph_live_bytes": 0,
+        "parameter_bytes": 129752,
+        "profile": {
+          "read_bytes": 36805288,
+          "write_bytes": 37775872,
+          "flops": 280720000,
+          "operators": 22,
+          "op_counts": {
+            "convolution": 6,
+            "cudnn_batch_norm": 6,
+            "add": 3,
+            "relu": 3,
+            "max_pool2d_with_indices": 3,
+            "addmm": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 1,
+            "t": 1
+          },
+          "input_bytes": 200704,
+          "output_bytes": 2560
+        }
+      },
+      "fixed-fold-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 1.9892793467467772e-07,
+          "kl_nats": 1.09976907460561e-15,
+          "max_abs": 5.7220458984375e-06,
+          "changed": 0,
+          "count": 256,
+          "correct": 256,
+          "passed": true
+        },
+        "guard_ms": 2.3986,
+        "capture_ms": 4.1247,
+        "graph_live_bytes": 203264,
+        "parameter_bytes": 116264,
+        "profile": {
+          "read_bytes": 13111336,
+          "write_bytes": 15500288,
+          "flops": 247804544,
+          "operators": 12,
+          "op_counts": {
+            "convolution": 3,
+            "relu": 3,
+            "max_pool2d_with_indices": 3,
+            "addmm": 1,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 1,
+            "t": 1
+          },
+          "input_bytes": 200704,
+          "output_bytes": 2560
+        }
+      },
+      "fixed-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 0.0,
+          "kl_nats": 0.0,
+          "max_abs": 0.0,
+          "changed": 0,
+          "count": 256,
+          "correct": 256,
+          "passed": true
+        },
+        "guard_ms": 3.181,
+        "capture_ms": 6.2436,
+        "graph_live_bytes": 203264,
+        "parameter_bytes": 129752,
+        "profile": {
+          "read_bytes": 37008552,
+          "write_bytes": 37979136,
+          "flops": 280720000,
+          "operators": 24,
+          "op_counts": {
+            "convolution": 6,
+            "cudnn_batch_norm": 6,
+            "add": 3,
+            "relu": 3,
+            "max_pool2d_with_indices": 3,
+            "addmm": 1,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 1,
+            "t": 1
+          },
+          "input_bytes": 200704,
+          "output_bytes": 2560
+        }
+      }
+    }
+  },
+  {
+    "model": "mlp",
+    "batch": 16,
+    "fusion_ms": 0.0,
+    "changes": [],
+    "search_ms": 0.0,
+    "strategies": {
+      "A": {
+        "key": "fixed-eager",
+        "order": null,
+        "geo": null,
+        "setup_ms": 1.2036,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 0,
+        "atg_planning_ms": 0.0
+      },
+      "B": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.6931,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "tuned",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "C": {
+        "key": "fixed-eager",
+        "order": null,
+        "geo": null,
+        "setup_ms": 1.2039,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 0,
+        "atg_planning_ms": 0.0002
+      },
+      "D": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.6934,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 8,
+        "atg_planning_ms": 0.0002
+      },
+      "E": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.6932,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "size",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "D-G": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.6932,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0001,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "native",
+        "capacity": 8,
+        "atg_planning_ms": 0.0001
+      },
+      "D-R": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.6931,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "line",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "M": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.6932,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "mac",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "P": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.6933000000000002,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0001,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "axes",
+        "capacity": 8,
+        "atg_planning_ms": 0.0001
+      },
+      "LRU": {
+        "key": "fixed-eager",
+        "order": null,
+        "geo": null,
+        "setup_ms": 1.2036,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "Graph": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.6931,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 0,
+        "atg_planning_ms": 0.0
+      },
+      "D-cache": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.6932,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0001,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 0,
+        "atg_planning_ms": 0.0001
+      }
+    },
+    "paths": {
+      "fixed-eager": {
+        "graph": false,
+        "check": {
+          "relative_l2": 0.0,
+          "kl_nats": 0.0,
+          "max_abs": 0.0,
+          "changed": 0,
+          "count": 64,
+          "correct": 64,
+          "passed": true
+        },
+        "guard_ms": 1.2036,
+        "capture_ms": 0.0,
+        "graph_live_bytes": 0,
+        "parameter_bytes": 940584,
+        "profile": {
+          "read_bytes": 1039912,
+          "write_bytes": 49792,
+          "flops": 7518368,
+          "operators": 5,
+          "op_counts": {
+            "addmm": 3,
+            "relu": 2
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 1,
+            "t": 3
+          },
+          "input_bytes": 50176,
+          "output_bytes": 640
+        }
+      },
+      "fixed-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 0.0,
+          "kl_nats": 0.0,
+          "max_abs": 0.0,
+          "changed": 0,
+          "count": 64,
+          "correct": 64,
+          "passed": true
+        },
+        "guard_ms": 0.9632,
+        "capture_ms": 1.7299,
+        "graph_live_bytes": 51200,
+        "parameter_bytes": 940584,
+        "profile": {
+          "read_bytes": 1090728,
+          "write_bytes": 100608,
+          "flops": 7518368,
+          "operators": 7,
+          "op_counts": {
+            "addmm": 3,
+            "relu": 2,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 1,
+            "t": 3
+          },
+          "input_bytes": 50176,
+          "output_bytes": 640
+        }
+      }
+    }
+  },
+  {
+    "model": "modes",
+    "batch": 16,
+    "fusion_ms": 0.0,
+    "changes": [],
+    "search_ms": 399.6818,
+    "strategies": {
+      "A": {
+        "key": "0123-eager",
+        "order": "0123",
+        "geo": 42.120016476498286,
+        "setup_ms": 2.0176000000000003,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 0,
+        "atg_planning_ms": 0.0
+      },
+      "B": {
+        "key": "3210-graph",
+        "order": "3210",
+        "geo": 38.92034413166192,
+        "setup_ms": 399.6819,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "tuned",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "C": {
+        "key": "3201-eager",
+        "order": "3201",
+        "geo": 38.87970214716458,
+        "setup_ms": 4.1613,
+        "selector_ms": 0.1267,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 0,
+        "atg_planning_ms": 0.1269
+      },
+      "D": {
+        "key": "3201-graph",
+        "order": "3201",
+        "geo": 38.87970214716458,
+        "setup_ms": 3.5599000000000003,
+        "selector_ms": 0.1274,
+        "gate_ms": 0.0003,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 8,
+        "atg_planning_ms": 0.1277
+      },
+      "E": {
+        "key": "3201-graph",
+        "order": "3201",
+        "geo": 38.87970214716458,
+        "setup_ms": 3.4649,
+        "selector_ms": 0.0327,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "size",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "D-G": {
+        "key": "0123-graph",
+        "order": "0123",
+        "geo": 42.120016476498286,
+        "setup_ms": 4.8519000000000005,
+        "selector_ms": 0.0002,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "native",
+        "capacity": 8,
+        "atg_planning_ms": 0.0002
+      },
+      "D-R": {
+        "key": "3201-graph",
+        "order": "3201",
+        "geo": 38.87970214716458,
+        "setup_ms": 3.7207,
+        "selector_ms": 0.2885,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "line",
+        "capacity": 8,
+        "atg_planning_ms": 0.2885
+      },
+      "M": {
+        "key": "2310-graph",
+        "order": "2310",
+        "geo": 38.99073345955332,
+        "setup_ms": 5.2559,
+        "selector_ms": 0.031,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "mac",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "P": {
+        "key": "3210-graph",
+        "order": "3210",
+        "geo": 38.92034413166192,
+        "setup_ms": 3.9567,
+        "selector_ms": 0.265,
+        "gate_ms": 0.0004,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "axes",
+        "capacity": 8,
+        "atg_planning_ms": 0.2654
+      },
+      "LRU": {
+        "key": "0123-eager",
+        "order": "0123",
+        "geo": 42.120016476498286,
+        "setup_ms": 2.0177,
+        "selector_ms": 0.0002,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "Graph": {
+        "key": "0123-graph",
+        "order": "0123",
+        "geo": 42.120016476498286,
+        "setup_ms": 4.8517,
+        "selector_ms": 0.0002,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 0,
+        "atg_planning_ms": 0.0
+      },
+      "D-cache": {
+        "key": "3201-graph",
+        "order": "3201",
+        "geo": 38.87970214716458,
+        "setup_ms": 3.7251,
+        "selector_ms": 0.2925,
+        "gate_ms": 0.0004,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 0,
+        "atg_planning_ms": 0.2929
+      }
+    },
+    "paths": {
+      "3210-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 1.0399383134850003e-07,
+          "kl_nats": 6.404218266365824e-16,
+          "max_abs": 5.7220458984375e-06,
+          "changed": 0,
+          "count": 64,
+          "correct": 64,
+          "passed": true
+        },
+        "guard_ms": 1.2314,
+        "capture_ms": 2.4599,
+        "graph_live_bytes": 51200,
+        "parameter_bytes": 351792,
+        "profile": {
+          "read_bytes": 750128,
+          "write_bytes": 348800,
+          "flops": 3194528,
+          "operators": 13,
+          "op_counts": {
+            "mm": 4,
+            "clone": 4,
+            "addmm": 2,
+            "relu": 1,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 6,
+            "permute": 8,
+            "t": 6,
+            "_unsafe_view": 4
+          },
+          "input_bytes": 50176,
+          "output_bytes": 640
+        }
+      },
+      "0123-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 0.0,
+          "kl_nats": 0.0,
+          "max_abs": 0.0,
+          "changed": 0,
+          "count": 64,
+          "correct": 64,
+          "passed": true
+        },
+        "guard_ms": 1.1654,
+        "capture_ms": 3.6861,
+        "graph_live_bytes": 51200,
+        "parameter_bytes": 351792,
+        "profile": {
+          "read_bytes": 970224,
+          "write_bytes": 568896,
+          "flops": 3487808,
+          "operators": 13,
+          "op_counts": {
+            "clone": 4,
+            "mm": 4,
+            "addmm": 2,
+            "relu": 1,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 6,
+            "permute": 8,
+            "t": 6,
+            "_unsafe_view": 4
+          },
+          "input_bytes": 50176,
+          "output_bytes": 640
+        }
+      },
+      "2310-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 1.1197551702399401e-07,
+          "kl_nats": 7.403941816955351e-16,
+          "max_abs": 7.62939453125e-06,
+          "changed": 0,
+          "count": 64,
+          "correct": 64,
+          "passed": true
+        },
+        "guard_ms": 0.9444,
+        "capture_ms": 4.2805,
+        "graph_live_bytes": 51200,
+        "parameter_bytes": 351792,
+        "profile": {
+          "read_bytes": 803888,
+          "write_bytes": 402560,
+          "flops": 3184672,
+          "operators": 14,
+          "op_counts": {
+            "clone": 5,
+            "mm": 4,
+            "addmm": 2,
+            "relu": 1,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 6,
+            "permute": 8,
+            "t": 6,
+            "_unsafe_view": 4
+          },
+          "input_bytes": 50176,
+          "output_bytes": 640
+        }
+      },
+      "3201-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 1.0384399861307421e-07,
+          "kl_nats": 6.989121304428407e-16,
+          "max_abs": 5.7220458984375e-06,
+          "changed": 0,
+          "count": 64,
+          "correct": 64,
+          "passed": true
+        },
+        "guard_ms": 1.0024,
+        "capture_ms": 2.4298,
+        "graph_live_bytes": 51200,
+        "parameter_bytes": 351792,
+        "profile": {
+          "read_bytes": 748208,
+          "write_bytes": 346880,
+          "flops": 3205568,
+          "operators": 13,
+          "op_counts": {
+            "mm": 4,
+            "clone": 4,
+            "addmm": 2,
+            "relu": 1,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 6,
+            "permute": 8,
+            "t": 6,
+            "_unsafe_view": 4
+          },
+          "input_bytes": 50176,
+          "output_bytes": 640
+        }
+      },
+      "0123-eager": {
+        "graph": false,
+        "check": {
+          "relative_l2": 0.0,
+          "kl_nats": 0.0,
+          "max_abs": 0.0,
+          "changed": 0,
+          "count": 64,
+          "correct": 64,
+          "passed": true
+        },
+        "guard_ms": 2.0175,
+        "capture_ms": 0.0,
+        "graph_live_bytes": 0,
+        "parameter_bytes": 351792,
+        "profile": {
+          "read_bytes": 919408,
+          "write_bytes": 518080,
+          "flops": 3487808,
+          "operators": 11,
+          "op_counts": {
+            "clone": 4,
+            "mm": 4,
+            "addmm": 2,
+            "relu": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 6,
+            "permute": 8,
+            "t": 6,
+            "_unsafe_view": 4
+          },
+          "input_bytes": 50176,
+          "output_bytes": 640
+        }
+      },
+      "3201-eager": {
+        "graph": false,
+        "check": {
+          "relative_l2": 1.0384399861307421e-07,
+          "kl_nats": 6.989121304428407e-16,
+          "max_abs": 5.7220458984375e-06,
+          "changed": 0,
+          "count": 64,
+          "correct": 64,
+          "passed": true
+        },
+        "guard_ms": 4.0344,
+        "capture_ms": 0.0,
+        "graph_live_bytes": 0,
+        "parameter_bytes": 351792,
+        "profile": {
+          "read_bytes": 697392,
+          "write_bytes": 296064,
+          "flops": 3205568,
+          "operators": 11,
+          "op_counts": {
+            "mm": 4,
+            "clone": 4,
+            "addmm": 2,
+            "relu": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 6,
+            "permute": 8,
+            "t": 6,
+            "_unsafe_view": 4
+          },
+          "input_bytes": 50176,
+          "output_bytes": 640
+        }
+      }
+    }
+  },
+  {
+    "model": "modes",
+    "batch": 1,
+    "fusion_ms": 0.0,
+    "changes": [],
+    "search_ms": 321.4132,
+    "strategies": {
+      "A": {
+        "key": "0123-eager",
+        "order": "0123",
+        "geo": 30.120016476498286,
+        "setup_ms": 1.7925,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 0,
+        "atg_planning_ms": 0.0
+      },
+      "B": {
+        "key": "3210-graph",
+        "order": "3210",
+        "geo": 26.92034413166192,
+        "setup_ms": 321.4132,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "tuned",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "C": {
+        "key": "3201-eager",
+        "order": "3201",
+        "geo": 26.879702147164576,
+        "setup_ms": 4.1968000000000005,
+        "selector_ms": 0.1482,
+        "gate_ms": 0.0003,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 0,
+        "atg_planning_ms": 0.1485
+      },
+      "D": {
+        "key": "3201-graph",
+        "order": "3201",
+        "geo": 26.879702147164576,
+        "setup_ms": 4.7863999999999995,
+        "selector_ms": 0.14,
+        "gate_ms": 0.0003,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 8,
+        "atg_planning_ms": 0.1403
+      },
+      "E": {
+        "key": "3201-graph",
+        "order": "3201",
+        "geo": 26.879702147164576,
+        "setup_ms": 4.666799999999999,
+        "selector_ms": 0.0207,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "size",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "D-G": {
+        "key": "0123-graph",
+        "order": "0123",
+        "geo": 30.120016476498286,
+        "setup_ms": 6.123099999999999,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0001,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "native",
+        "capacity": 8,
+        "atg_planning_ms": 0.0001
+      },
+      "D-R": {
+        "key": "3201-graph",
+        "order": "3201",
+        "geo": 26.879702147164576,
+        "setup_ms": 4.791399999999999,
+        "selector_ms": 0.1453,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "line",
+        "capacity": 8,
+        "atg_planning_ms": 0.1453
+      },
+      "M": {
+        "key": "2310-graph",
+        "order": "2310",
+        "geo": 26.99073345955332,
+        "setup_ms": 4.1623,
+        "selector_ms": 0.0171,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "mac",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "P": {
+        "key": "3210-graph",
+        "order": "3210",
+        "geo": 26.92034413166192,
+        "setup_ms": 4.488200000000001,
+        "selector_ms": 0.1153,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "axes",
+        "capacity": 8,
+        "atg_planning_ms": 0.1155
+      },
+      "LRU": {
+        "key": "0123-eager",
+        "order": "0123",
+        "geo": 30.120016476498286,
+        "setup_ms": 1.7926,
+        "selector_ms": 0.0002,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "Graph": {
+        "key": "0123-graph",
+        "order": "0123",
+        "geo": 30.120016476498286,
+        "setup_ms": 6.1231,
+        "selector_ms": 0.0002,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 0,
+        "atg_planning_ms": 0.0
+      },
+      "D-cache": {
+        "key": "3201-graph",
+        "order": "3201",
+        "geo": 26.879702147164576,
+        "setup_ms": 4.925199999999999,
+        "selector_ms": 0.2786,
+        "gate_ms": 0.0005,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 0,
+        "atg_planning_ms": 0.2791
+      }
+    },
+    "paths": {
+      "0123-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 0.0,
+          "kl_nats": 0.0,
+          "max_abs": 0.0,
+          "changed": 0,
+          "count": 4,
+          "correct": 4,
+          "passed": true
+        },
+        "guard_ms": 1.7806,
+        "capture_ms": 4.3423,
+        "graph_live_bytes": 4096,
+        "parameter_bytes": 351792,
+        "profile": {
+          "read_bytes": 390444,
+          "write_bytes": 35556,
+          "flops": 217988,
+          "operators": 13,
+          "op_counts": {
+            "clone": 4,
+            "mm": 4,
+            "addmm": 2,
+            "relu": 1,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 6,
+            "permute": 8,
+            "t": 6,
+            "_unsafe_view": 4
+          },
+          "input_bytes": 3136,
+          "output_bytes": 40
+        }
+      },
+      "3201-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 1.0745158710371505e-07,
+          "kl_nats": 3.914598220789425e-16,
+          "max_abs": 3.814697265625e-06,
+          "changed": 0,
+          "count": 4,
+          "correct": 4,
+          "passed": true
+        },
+        "guard_ms": 1.6615,
+        "capture_ms": 2.9846,
+        "graph_live_bytes": 4096,
+        "parameter_bytes": 351792,
+        "profile": {
+          "read_bytes": 376568,
+          "write_bytes": 21680,
+          "flops": 200348,
+          "operators": 13,
+          "op_counts": {
+            "mm": 4,
+            "clone": 4,
+            "addmm": 2,
+            "relu": 1,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 6,
+            "permute": 8,
+            "t": 6,
+            "_unsafe_view": 4
+          },
+          "input_bytes": 3136,
+          "output_bytes": 40
+        }
+      },
+      "3210-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 9.215566990982126e-08,
+          "kl_nats": 3.214299425804989e-16,
+          "max_abs": 1.9073486328125e-06,
+          "changed": 0,
+          "count": 4,
+          "correct": 4,
+          "passed": true
+        },
+        "guard_ms": 1.6696,
+        "capture_ms": 2.7031,
+        "graph_live_bytes": 4096,
+        "parameter_bytes": 351792,
+        "profile": {
+          "read_bytes": 376688,
+          "write_bytes": 21800,
+          "flops": 199658,
+          "operators": 13,
+          "op_counts": {
+            "mm": 4,
+            "clone": 4,
+            "addmm": 2,
+            "relu": 1,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 6,
+            "permute": 8,
+            "t": 6,
+            "_unsafe_view": 4
+          },
+          "input_bytes": 3136,
+          "output_bytes": 40
+        }
+      },
+      "2310-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 1.1305889837960223e-07,
+          "kl_nats": 2.681477798156453e-16,
+          "max_abs": 3.814697265625e-06,
+          "changed": 0,
+          "count": 4,
+          "correct": 4,
+          "passed": true
+        },
+        "guard_ms": 0.7919,
+        "capture_ms": 3.3533,
+        "graph_live_bytes": 4096,
+        "parameter_bytes": 351792,
+        "profile": {
+          "read_bytes": 380048,
+          "write_bytes": 25160,
+          "flops": 199042,
+          "operators": 14,
+          "op_counts": {
+            "clone": 5,
+            "mm": 4,
+            "addmm": 2,
+            "relu": 1,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 6,
+            "permute": 8,
+            "t": 6,
+            "_unsafe_view": 4
+          },
+          "input_bytes": 3136,
+          "output_bytes": 40
+        }
+      },
+      "0123-eager": {
+        "graph": false,
+        "check": {
+          "relative_l2": 0.0,
+          "kl_nats": 0.0,
+          "max_abs": 0.0,
+          "changed": 0,
+          "count": 4,
+          "correct": 4,
+          "passed": true
+        },
+        "guard_ms": 1.7924,
+        "capture_ms": 0.0,
+        "graph_live_bytes": 0,
+        "parameter_bytes": 351792,
+        "profile": {
+          "read_bytes": 387268,
+          "write_bytes": 32380,
+          "flops": 217988,
+          "operators": 11,
+          "op_counts": {
+            "clone": 4,
+            "mm": 4,
+            "addmm": 2,
+            "relu": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 6,
+            "permute": 8,
+            "t": 6,
+            "_unsafe_view": 4
+          },
+          "input_bytes": 3136,
+          "output_bytes": 40
+        }
+      },
+      "3201-eager": {
+        "graph": false,
+        "check": {
+          "relative_l2": 1.0745158710371505e-07,
+          "kl_nats": 3.914598220789425e-16,
+          "max_abs": 3.814697265625e-06,
+          "changed": 0,
+          "count": 4,
+          "correct": 4,
+          "passed": true
+        },
+        "guard_ms": 4.0483,
+        "capture_ms": 0.0,
+        "graph_live_bytes": 0,
+        "parameter_bytes": 351792,
+        "profile": {
+          "read_bytes": 373392,
+          "write_bytes": 18504,
+          "flops": 200348,
+          "operators": 11,
+          "op_counts": {
+            "mm": 4,
+            "clone": 4,
+            "addmm": 2,
+            "relu": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 6,
+            "permute": 8,
+            "t": 6,
+            "_unsafe_view": 4
+          },
+          "input_bytes": 3136,
+          "output_bytes": 40
+        }
+      }
+    }
+  },
+  {
+    "model": "mlp",
+    "batch": 1,
+    "fusion_ms": 0.0,
+    "changes": [],
+    "search_ms": 0.0,
+    "strategies": {
+      "A": {
+        "key": "fixed-eager",
+        "order": null,
+        "geo": null,
+        "setup_ms": 1.5596,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 0,
+        "atg_planning_ms": 0.0
+      },
+      "B": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.9637000000000002,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "tuned",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "C": {
+        "key": "fixed-eager",
+        "order": null,
+        "geo": null,
+        "setup_ms": 1.5597,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0002,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 0,
+        "atg_planning_ms": 0.0002
+      },
+      "D": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.9637000000000002,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0001,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 8,
+        "atg_planning_ms": 0.0001
+      },
+      "E": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.9636,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "size",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "D-G": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.9637000000000002,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0001,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "native",
+        "capacity": 8,
+        "atg_planning_ms": 0.0001
+      },
+      "D-R": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.9636,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "line",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "M": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.9636,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "mac",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "P": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.9637000000000002,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0001,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "axes",
+        "capacity": 8,
+        "atg_planning_ms": 0.0001
+      },
+      "LRU": {
+        "key": "fixed-eager",
+        "order": null,
+        "geo": null,
+        "setup_ms": 1.5596,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 8,
+        "atg_planning_ms": 0.0
+      },
+      "Graph": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.9637000000000002,
+        "selector_ms": 0.0001,
+        "gate_ms": 0.0,
+        "gate": null,
+        "rule": "native",
+        "capacity": 0,
+        "atg_planning_ms": 0.0
+      },
+      "D-cache": {
+        "key": "fixed-graph",
+        "order": null,
+        "geo": null,
+        "setup_ms": 2.9637000000000002,
+        "selector_ms": 0.0,
+        "gate_ms": 0.0001,
+        "gate": {
+          "applicable": false,
+          "excluded": false,
+          "reason": "No verified two-route target, grid and modular lift."
+        },
+        "rule": "line",
+        "capacity": 0,
+        "atg_planning_ms": 0.0001
+      }
+    },
+    "paths": {
+      "fixed-eager": {
+        "graph": false,
+        "check": {
+          "relative_l2": 0.0,
+          "kl_nats": 0.0,
+          "max_abs": 0.0,
+          "changed": 0,
+          "count": 4,
+          "correct": 4,
+          "passed": true
+        },
+        "guard_ms": 1.5595,
+        "capture_ms": 0.0,
+        "graph_live_bytes": 0,
+        "parameter_bytes": 940584,
+        "profile": {
+          "read_bytes": 946792,
+          "write_bytes": 3112,
+          "flops": 469898,
+          "operators": 5,
+          "op_counts": {
+            "addmm": 3,
+            "relu": 2
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 1,
+            "t": 3
+          },
+          "input_bytes": 3136,
+          "output_bytes": 40
+        }
+      },
+      "fixed-graph": {
+        "graph": true,
+        "check": {
+          "relative_l2": 0.0,
+          "kl_nats": 0.0,
+          "max_abs": 0.0,
+          "changed": 0,
+          "count": 4,
+          "correct": 4,
+          "passed": true
+        },
+        "guard_ms": 0.8628,
+        "capture_ms": 2.1008,
+        "graph_live_bytes": 4096,
+        "parameter_bytes": 940584,
+        "profile": {
+          "read_bytes": 949968,
+          "write_bytes": 6288,
+          "flops": 469898,
+          "operators": 7,
+          "op_counts": {
+            "addmm": 3,
+            "relu": 2,
+            "graph_input_copy": 1,
+            "graph_output_clone": 1
+          },
+          "unknown_flop_ops": {},
+          "ignored_ops": {
+            "view": 1,
+            "t": 3
+          },
+          "input_bytes": 3136,
+          "output_bytes": 40
+        }
+      }
+    }
+  }
+]

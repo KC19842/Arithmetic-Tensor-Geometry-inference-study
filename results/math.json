@@ -1,0 +1,670 @@
+{
+  "completed_utc": "2026-12-17T03:35:24.837858+00:00",
+  "passed": 57,
+  "tests": [
+    {
+      "group": "placement",
+      "name": "Unit segment, one bit",
+      "observed": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "group": "placement",
+      "name": "Third site at midpoint",
+      "observed": 1.0,
+      "expected": 1.0,
+      "passed": true
+    },
+    {
+      "group": "placement",
+      "name": "Third site at equilateral apex",
+      "observed": 1.5,
+      "expected": 1.5,
+      "passed": true
+    },
+    {
+      "group": "placement",
+      "name": "Rotated and translated triangle",
+      "observed": 1.4999999999999998,
+      "expected": 1.5,
+      "passed": true
+    },
+    {
+      "group": "placement",
+      "name": "Scaled by three",
+      "observed": 4.5,
+      "expected": 4.5,
+      "passed": true
+    },
+    {
+      "group": "placement",
+      "name": "Interior and repeated points do not affect hull",
+      "observed": 1.5,
+      "expected": 1.5,
+      "passed": true
+    },
+    {
+      "group": "negative",
+      "name": "Coincident placements",
+      "observed": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "group": "negative",
+      "name": "Trivial alphabet",
+      "observed": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "group": "dimensions",
+      "name": "Eight choices on triangle",
+      "observed": 4.5,
+      "expected": 4.5,
+      "passed": true
+    },
+    {
+      "group": "dimensions",
+      "name": "Independent segment and triangle",
+      "observed": 6.5,
+      "expected": 6.5,
+      "passed": true
+    },
+    {
+      "group": "powers",
+      "name": "Kronecker power 1 equals grouped diagonal",
+      "observed": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "group": "powers",
+      "name": "Cost at power 1",
+      "observed": 1.5,
+      "expected": 1.5,
+      "passed": true
+    },
+    {
+      "group": "powers",
+      "name": "Kronecker power 2 equals grouped diagonal",
+      "observed": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "group": "powers",
+      "name": "Cost at power 2",
+      "observed": 3.0,
+      "expected": 3.0,
+      "passed": true
+    },
+    {
+      "group": "powers",
+      "name": "Kronecker power 3 equals grouped diagonal",
+      "observed": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "group": "powers",
+      "name": "Cost at power 3",
+      "observed": 4.5,
+      "expected": 4.5,
+      "passed": true
+    },
+    {
+      "group": "powers",
+      "name": "Kronecker power 4 equals grouped diagonal",
+      "observed": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "group": "powers",
+      "name": "Cost at power 4",
+      "observed": 6.0,
+      "expected": 6.0,
+      "passed": true
+    },
+    {
+      "group": "negative",
+      "name": "Four repeated evaluations keep one output's shape",
+      "observed": [
+        4,
+        2,
+        2,
+        2
+      ],
+      "expected": [
+        4,
+        2,
+        2,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "group": "negative",
+      "name": "Stacked calls differ from fourth tensor power",
+      "observed": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "group": "rank control",
+      "name": "shared label cut 0 has rank 64",
+      "observed": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "group": "rank control",
+      "name": "shared label cut 1 has rank 64",
+      "observed": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "group": "rank control",
+      "name": "shared label cut 2 has rank 64",
+      "observed": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "group": "rank control",
+      "name": "little CW cut 0 has rank 64",
+      "observed": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "group": "rank control",
+      "name": "little CW cut 1 has rank 64",
+      "observed": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "group": "rank control",
+      "name": "little CW cut 2 has rank 64",
+      "observed": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "group": "rank control",
+      "name": "CW upper price lies strictly below target",
+      "observed": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "group": "correlation",
+      "name": "Retaining 16 of 64 diagonal entries saturates Theorem 8.3",
+      "observed": 9.0,
+      "expected": 9.0,
+      "passed": true
+    },
+    {
+      "group": "two errors",
+      "name": "Raw score lies on 2^-4 grid",
+      "observed": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "group": "two errors",
+      "name": "Correction divisible by 2^3",
+      "observed": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "group": "two errors",
+      "name": "Both corrections nonzero",
+      "observed": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "group": "two errors",
+      "name": "Target decomposes into pre-wrap score and both errors",
+      "observed": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "group": "two errors",
+      "name": "Post-wrap relative error",
+      "observed": 0.0625,
+      "expected": 0.0625,
+      "passed": true
+    },
+    {
+      "group": "negative",
+      "name": "Saturation does not preserve the modulus",
+      "observed": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "group": "negative",
+      "name": "Only one grid parameter is invalid",
+      "observed": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "group": "rectangle",
+      "name": "4 bits, square closed-form gap",
+      "observed": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "group": "rectangle",
+      "name": "4 bits, rank bound inconclusive",
+      "observed": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "group": "rectangle",
+      "name": "12 bits, square closed-form gap",
+      "observed": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "group": "rectangle",
+      "name": "12 bits, rank bound inconclusive",
+      "observed": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "group": "rectangle",
+      "name": "20 bits, square closed-form gap",
+      "observed": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "group": "rectangle",
+      "name": "20 bits, rank bound inconclusive",
+      "observed": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "group": "rectangle",
+      "name": "21 bits, square closed-form gap",
+      "observed": 0.011951330361782678,
+      "expected": 0.011951330361787527,
+      "passed": true
+    },
+    {
+      "group": "rectangle",
+      "name": "21 bits, rank bound inconclusive",
+      "observed": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "group": "rectangle",
+      "name": "24 bits, square closed-form gap",
+      "observed": 0.15651580612775665,
+      "expected": 0.15651580612775717,
+      "passed": true
+    },
+    {
+      "group": "rectangle",
+      "name": "24 bits, rank bound inconclusive",
+      "observed": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "group": "rectangle",
+      "name": "32 bits, square closed-form gap",
+      "observed": 0.5420210748370089,
+      "expected": 0.5420210748370096,
+      "passed": true
+    },
+    {
+      "group": "rectangle",
+      "name": "32 bits, rank bound inconclusive",
+      "observed": 0.0,
+      "expected": 0.0,
+      "passed": true
+    },
+    {
+      "group": "correlation",
+      "name": "24-bit relative error 0.30 excluded",
+      "observed": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "group": "negative",
+      "name": "24-bit relative error 0.33 undecided",
+      "observed": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "group": "negative",
+      "name": "Full-width first bank admits identity",
+      "observed": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "group": "rectangle",
+      "name": "Interchange unequal banks",
+      "observed": 0.606300584872345,
+      "expected": 0.606300584872345,
+      "passed": true
+    },
+    {
+      "group": "rank control",
+      "name": "Integer slicing compared with exhaustive search",
+      "observed": 0.9157192073264963,
+      "expected": 0.9157192073264963,
+      "passed": true
+    },
+    {
+      "group": "modular",
+      "name": "1% error at b=1 q=31 excluded",
+      "observed": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "group": "modular",
+      "name": "2% error at b=1 q=31 undecided",
+      "observed": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "group": "modular",
+      "name": "Reducing q to 7 removes the exclusion",
+      "observed": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "group": "modular",
+      "name": "Integer grid recovers the exclusion at q=7",
+      "observed": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "group": "negative",
+      "name": "Nonpositive theta disables the test",
+      "observed": false,
+      "expected": false,
+      "passed": true
+    }
+  ],
+  "rectangle_curve": [
+    {
+      "bits": 4,
+      "m": 16,
+      "v": 16,
+      "tolerance": 0.3,
+      "b": null,
+      "q": null,
+      "target_price": 16.0,
+      "width": 2.82842712474619,
+      "branches": [
+        15.454813220625091,
+        15.454813220625091
+      ],
+      "normalized_gap": 0.0,
+      "center_excess": 0.0,
+      "applicable": true,
+      "excluded": false,
+      "real_floor": 0.0,
+      "rank_floor": 0.0,
+      "reason": "Inconclusive."
+    },
+    {
+      "bits": 12,
+      "m": 4096,
+      "v": 4096,
+      "tolerance": 0.3,
+      "b": null,
+      "q": null,
+      "target_price": 48.0,
+      "width": 2.82842712474619,
+      "branches": [
+        46.364439661875274,
+        46.364439661875274
+      ],
+      "normalized_gap": 0.0,
+      "center_excess": 0.0,
+      "applicable": true,
+      "excluded": false,
+      "real_floor": 0.0,
+      "rank_floor": 0.0,
+      "reason": "Inconclusive."
+    },
+    {
+      "bits": 20,
+      "m": 1048576,
+      "v": 1048576,
+      "tolerance": 0.3,
+      "b": null,
+      "q": null,
+      "target_price": 80.0,
+      "width": 2.82842712474619,
+      "branches": [
+        77.27406610312546,
+        77.27406610312545
+      ],
+      "normalized_gap": 0.0,
+      "center_excess": 0.0,
+      "applicable": true,
+      "excluded": false,
+      "real_floor": 0.0,
+      "rank_floor": 0.0,
+      "reason": "Inconclusive."
+    },
+    {
+      "bits": 21,
+      "m": 2097152,
+      "v": 2097152,
+      "tolerance": 0.3,
+      "b": null,
+      "q": null,
+      "target_price": 84.0,
+      "width": 2.82842712474619,
+      "branches": [
+        81.13776940828174,
+        81.13776940828173
+      ],
+      "normalized_gap": 0.011951330361782678,
+      "center_excess": 0.0,
+      "applicable": true,
+      "excluded": false,
+      "real_floor": 0.09082848073596589,
+      "rank_floor": 0.0,
+      "reason": "Inconclusive."
+    },
+    {
+      "bits": 24,
+      "m": 16777216,
+      "v": 16777216,
+      "tolerance": 0.3,
+      "b": null,
+      "q": null,
+      "target_price": 96.0,
+      "width": 2.82842712474619,
+      "branches": [
+        92.72887932375055,
+        92.72887932375055
+      ],
+      "normalized_gap": 0.15651580612775665,
+      "center_excess": 0.0,
+      "applicable": true,
+      "excluded": true,
+      "real_floor": 0.32064119877636915,
+      "rank_floor": 0.0,
+      "reason": "Correlation floor exceeds tolerance."
+    },
+    {
+      "bits": 32,
+      "m": 4294967296,
+      "v": 4294967296,
+      "tolerance": 0.3,
+      "b": null,
+      "q": null,
+      "target_price": 128.0,
+      "width": 2.82842712474619,
+      "branches": [
+        123.63850576500073,
+        123.63850576500073
+      ],
+      "normalized_gap": 0.5420210748370089,
+      "center_excess": 0.0,
+      "applicable": true,
+      "excluded": true,
+      "real_floor": 0.5596355208759815,
+      "rank_floor": 0.0,
+      "reason": "Correlation floor exceeds tolerance."
+    }
+  ],
+  "modular": [
+    {
+      "bits": 32,
+      "m": 4294967296,
+      "v": 4294967296,
+      "tolerance": 0.01,
+      "b": 1,
+      "q": 31,
+      "target_price": 128.0,
+      "width": 2.82842712474619,
+      "branches": [
+        123.63850576500073,
+        123.63850576500073
+      ],
+      "normalized_gap": 0.5420210748370089,
+      "center_excess": 0.0,
+      "applicable": true,
+      "excluded": true,
+      "alpha": 0.04264433740849369,
+      "beta": 0.03125,
+      "theta": 0.9261056625915063,
+      "entropy": 0.45291318402163255,
+      "margin": 0.04905560262885594,
+      "reason": "Two-error inequality violated."
+    },
+    {
+      "bits": 32,
+      "m": 4294967296,
+      "v": 4294967296,
+      "tolerance": 0.02,
+      "b": 1,
+      "q": 31,
+      "target_price": 128.0,
+      "width": 2.82842712474619,
+      "branches": [
+        123.63850576500073,
+        123.63850576500073
+      ],
+      "normalized_gap": 0.5420210748370089,
+      "center_excess": 0.0,
+      "applicable": true,
+      "excluded": false,
+      "alpha": 0.08406426478847448,
+      "beta": 0.03125,
+      "theta": 0.8846857352115255,
+      "entropy": 0.6129378490417596,
+      "margin": -0.13341953594943912,
+      "reason": "Inconclusive."
+    },
+    {
+      "bits": 32,
+      "m": 4294967296,
+      "v": 4294967296,
+      "tolerance": 0.01,
+      "b": 1,
+      "q": 7,
+      "target_price": 128.0,
+      "width": 2.82842712474619,
+      "branches": [
+        123.63850576500073,
+        123.63850576500073
+      ],
+      "normalized_gap": 0.5420210748370089,
+      "center_excess": 0.0,
+      "applicable": true,
+      "excluded": false,
+      "alpha": 0.04264433740849369,
+      "beta": 0.125,
+      "theta": 0.8323556625915063,
+      "entropy": 0.7894436174233173,
+      "margin": -0.3382893065387983,
+      "reason": "Inconclusive."
+    },
+    {
+      "bits": 32,
+      "m": 4294967296,
+      "v": 4294967296,
+      "tolerance": 0.01,
+      "b": 0,
+      "q": 7,
+      "target_price": 128.0,
+      "width": 2.82842712474619,
+      "branches": [
+        123.63850576500073,
+        123.63850576500073
+      ],
+      "normalized_gap": 0.5420210748370089,
+      "center_excess": 0.0,
+      "applicable": true,
+      "excluded": true,
+      "alpha": 0.04264433740849369,
+      "beta": 0.0,
+      "theta": 0.9573556625915063,
+      "entropy": 0.25428770739117906,
+      "margin": 0.264619237847966,
+      "reason": "Two-error inequality violated."
+    },
+    {
+      "bits": 32,
+      "m": 4294967296,
+      "v": 4294967296,
+      "tolerance": 0.5,
+      "b": 1,
+      "q": 31,
+      "target_price": 128.0,
+      "width": 2.82842712474619,
+      "branches": [
+        123.63850576500073,
+        123.63850576500073
+      ],
+      "normalized_gap": 0.5420210748370089,
+      "center_excess": 0.0,
+      "applicable": false,
+      "excluded": false,
+      "alpha": 1.3219280948873624,
+      "beta": 0.03125,
+      "theta": -0.3531780948873624,
+      "entropy": null,
+      "margin": null,
+      "reason": "No positive theta."
+    }
+  ],
+  "triangle": {
+    "target": 9.0,
+    "cw_upper": 8.35472367458165
+  },
+  "caveat": "Checks validate formulas and predicates, not the preprint proofs or a GPU cost mapping."
+}

@@ -1,0 +1,173 @@
+{
+  "started": "2026-12-17T03:55:18.373290+00:00",
+  "math_validated": "2026-12-17T03:55:04.119584+00:00",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "driver": "616.92",
+  "precision": "FP32, cuDNN ieee, highest matmul",
+  "torch": "2.15.0+cu132",
+  "cuda": "13.2",
+  "python": "3.15.3",
+  "os": "Windows",
+  "cpu_threads": 1,
+  "seed": 43167,
+  "rounds": 15,
+  "requests": 16,
+  "warmup": 2,
+  "batches": [
+    1,
+    16,
+    64
+  ],
+  "models": [
+    "modes",
+    "conv",
+    "mlp"
+  ],
+  "quality": {
+    "relative_l2": 0.0001,
+    "kl_nats": 1e-06,
+    "changed": 0
+  },
+  "arms": {
+    "A": {
+      "rule": "native",
+      "conventional": false,
+      "graph": false,
+      "cache": false,
+      "arithmetic": false,
+      "description": "Original eager evaluation"
+    },
+    "B": {
+      "rule": "tuned",
+      "conventional": true,
+      "graph": true,
+      "cache": true,
+      "arithmetic": false,
+      "description": "Empirical order, fusion, graph and LRU"
+    },
+    "C": {
+      "rule": "line",
+      "conventional": false,
+      "graph": false,
+      "cache": false,
+      "arithmetic": true,
+      "description": "Geometry and arithmetic gate only"
+    },
+    "D": {
+      "rule": "line",
+      "conventional": true,
+      "graph": true,
+      "cache": true,
+      "arithmetic": true,
+      "description": "Conventional execution plus geometry and arithmetic gate"
+    },
+    "E": {
+      "rule": "size",
+      "conventional": true,
+      "graph": true,
+      "cache": true,
+      "arithmetic": false,
+      "description": "Matched conventional temporary size"
+    },
+    "D-G": {
+      "rule": "native",
+      "conventional": true,
+      "graph": true,
+      "cache": true,
+      "arithmetic": true,
+      "description": "No geometry, native order"
+    },
+    "D-R": {
+      "rule": "line",
+      "conventional": true,
+      "graph": true,
+      "cache": true,
+      "arithmetic": false,
+      "description": "No arithmetic gate"
+    },
+    "M": {
+      "rule": "mac",
+      "conventional": true,
+      "graph": true,
+      "cache": true,
+      "arithmetic": false,
+      "description": "Minimum multiply-accumulates"
+    },
+    "P": {
+      "rule": "axes",
+      "conventional": true,
+      "graph": true,
+      "cache": true,
+      "arithmetic": true,
+      "description": "Alternative axis placement"
+    },
+    "LRU": {
+      "rule": "native",
+      "conventional": false,
+      "graph": false,
+      "cache": true,
+      "arithmetic": false,
+      "description": "Exact memoization only"
+    },
+    "Graph": {
+      "rule": "native",
+      "conventional": false,
+      "graph": true,
+      "cache": false,
+      "arithmetic": false,
+      "description": "Original graph replay only"
+    },
+    "D-cache": {
+      "rule": "line",
+      "conventional": true,
+      "graph": true,
+      "cache": false,
+      "arithmetic": true,
+      "description": "Combined without LRU"
+    }
+  },
+  "hashes": {
+    "modes.npz": "d789f05fe543bfd1ddbf3d485d923a185c3be84c1a58fa68f2ce88d3224d7fdb",
+    "atg_gpu\\weights\\conv.npz": "be7ff61eb251bc2a44fcfc1d809448cc2905900fdc09862ac95b5a4a1528c919",
+    "atg_gpu\\weights\\mlp.npz": "67fa309c111b36d4cc74f95879589e076ebcc9f80f68dee5cec880a491d75c5a"
+  },
+  "schedule": [
+    [
+      "modes",
+      64
+    ],
+    [
+      "conv",
+      1
+    ],
+    [
+      "mlp",
+      64
+    ],
+    [
+      "conv",
+      16
+    ],
+    [
+      "conv",
+      64
+    ],
+    [
+      "mlp",
+      16
+    ],
+    [
+      "modes",
+      16
+    ],
+    [
+      "modes",
+      1
+    ],
+    [
+      "mlp",
+      1
+    ]
+  ],
+  "finished": "2026-12-17T03:56:23.100537+00:00"
+}

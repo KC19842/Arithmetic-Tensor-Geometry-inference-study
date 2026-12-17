@@ -1,0 +1,2882 @@
+[
+  {
+    "batch": 64,
+    "order": "1032",
+    "temporary_elements": 202752,
+    "macs": 1350144,
+    "line": 48.09026913310423,
+    "axes": 80.6886851698788,
+    "ms": 0.2519040107727051,
+    "samples": [
+      0.26495999097824097,
+      0.24908800423145294,
+      0.24952000379562378,
+      0.24953599274158478,
+      0.2519040107727051,
+      0.2677760124206543,
+      0.2527320086956024
+    ],
+    "selected": false,
+    "read_bytes": 2989616,
+    "write_bytes": 2439680,
+    "flops": 13932160,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "2310",
+    "temporary_elements": 99072,
+    "macs": 753408,
+    "line": 44.99073345955332,
+    "axes": 59.70497897721944,
+    "ms": 0.15807999670505524,
+    "samples": [
+      0.16467200219631195,
+      0.15244199335575104,
+      0.15680000185966492,
+      0.15807999670505524,
+      0.16222600638866425,
+      0.16273799538612366,
+      0.15519200265407562
+    ],
+    "selected": false,
+    "read_bytes": 2160176,
+    "write_bytes": 1610240,
+    "flops": 12738688,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "2130",
+    "temporary_elements": 120576,
+    "macs": 903936,
+    "line": 45.838730366108265,
+    "axes": 91.554603984431,
+    "ms": 0.1762399971485138,
+    "samples": [
+      0.18297599256038666,
+      0.18412800133228302,
+      0.1754239946603775,
+      0.17510400712490082,
+      0.1762399971485138,
+      0.17708800733089447,
+      0.1728000044822693
+    ],
+    "selected": false,
+    "read_bytes": 2332208,
+    "write_bytes": 1782272,
+    "flops": 13039744,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "0231",
+    "temporary_elements": 143360,
+    "macs": 976640,
+    "line": 46.49441199127978,
+    "axes": 77.46722354283584,
+    "ms": 0.19948799908161163,
+    "samples": [
+      0.2056259959936142,
+      0.204352006316185,
+      0.20972800254821777,
+      0.19352200627326965,
+      0.1976960003376007,
+      0.19571200013160706,
+      0.19948799908161163
+    ],
+    "selected": false,
+    "read_bytes": 2514480,
+    "write_bytes": 1964544,
+    "flops": 13185152,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "1320",
+    "temporary_elements": 145152,
+    "macs": 1085184,
+    "line": 46.54594861688042,
+    "axes": 77.60004413743117,
+    "ms": 0.20535799860954285,
+    "samples": [
+      0.21438799798488617,
+      0.20255999267101288,
+      0.20281599462032318,
+      0.2250880002975464,
+      0.20441600680351257,
+      0.21111799776554108,
+      0.20535799860954285
+    ],
+    "selected": false,
+    "read_bytes": 2528816,
+    "write_bytes": 1978880,
+    "flops": 13402240,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "2013",
+    "temporary_elements": 145152,
+    "macs": 1064448,
+    "line": 46.60544330366852,
+    "axes": 77.68928616761332,
+    "ms": 0.20422400534152985,
+    "samples": [
+      0.2134300023317337,
+      0.20422400534152985,
+      0.20351800322532654,
+      0.20287999510765076,
+      0.20396000146865845,
+      0.20722800493240356,
+      0.20473599433898926
+    ],
+    "selected": false,
+    "read_bytes": 2356016,
+    "write_bytes": 1806080,
+    "flops": 13360768,
+    "operators": 13,
+    "op_counts": {
+      "clone": 4,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "1023",
+    "temporary_elements": 205632,
+    "macs": 1318464,
+    "line": 48.160658460995634,
+    "axes": 64.45986647938291,
+    "ms": 0.22077800333499908,
+    "samples": [
+      0.2353920042514801,
+      0.21862399578094482,
+      0.21900799870491028,
+      0.22169600427150726,
+      0.22077800333499908,
+      0.21905800700187683,
+      0.2207999974489212
+    ],
+    "selected": false,
+    "read_bytes": 2839856,
+    "write_bytes": 2289920,
+    "flops": 13868800,
+    "operators": 13,
+    "op_counts": {
+      "clone": 4,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "3021",
+    "temporary_elements": 114240,
+    "macs": 866880,
+    "line": 45.61666774133078,
+    "axes": 91.32644488705304,
+    "ms": 0.17650599777698517,
+    "samples": [
+      0.17932799458503723,
+      0.17868800461292267,
+      0.17107200622558594,
+      0.17291800677776337,
+      0.17030400037765503,
+      0.17650599777698517,
+      0.20076799392700195
+    ],
+    "selected": false,
+    "read_bytes": 2080816,
+    "write_bytes": 1530880,
+    "flops": 12965632,
+    "operators": 13,
+    "op_counts": {
+      "mm": 4,
+      "clone": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "1302",
+    "temporary_elements": 168192,
+    "macs": 1177344,
+    "line": 47.28291421104663,
+    "axes": 110.05768151842292,
+    "ms": 0.2240000069141388,
+    "samples": [
+      0.23558400571346283,
+      0.23396599292755127,
+      0.22188800573349,
+      0.22412799298763275,
+      0.2228419929742813,
+      0.2234179973602295,
+      0.2240000069141388
+    ],
+    "selected": false,
+    "read_bytes": 2713136,
+    "write_bytes": 2163200,
+    "flops": 13586560,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "1230",
+    "temporary_elements": 147456,
+    "macs": 1059840,
+    "line": 46.61633794477182,
+    "axes": 76.76996913887348,
+    "ms": 0.20614400506019592,
+    "samples": [
+      0.21663999557495117,
+      0.20268799364566803,
+      0.20614400506019592,
+      0.20422400534152985,
+      0.20819200575351715,
+      0.20742399990558624,
+      0.2051199972629547
+    ],
+    "selected": false,
+    "read_bytes": 2547248,
+    "write_bytes": 1997312,
+    "flops": 13351552,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "3210",
+    "temporary_elements": 97280,
+    "macs": 773120,
+    "line": 44.92034413166192,
+    "axes": 44.92034413166192,
+    "ms": 0.16288000345230103,
+    "samples": [
+      0.16780799627304077,
+      0.16288000345230103,
+      0.15878400206565857,
+      0.16062399744987488,
+      0.16761599481105804,
+      0.163005992770195,
+      0.16064000129699707
+    ],
+    "selected": false,
+    "read_bytes": 1945136,
+    "write_bytes": 1395200,
+    "flops": 12778112,
+    "operators": 13,
+    "op_counts": {
+      "mm": 4,
+      "clone": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "0321",
+    "temporary_elements": 141120,
+    "macs": 1001280,
+    "line": 46.424022663388385,
+    "axes": 78.29729854139353,
+    "ms": 0.19417400658130646,
+    "samples": [
+      0.2040179967880249,
+      0.190528005361557,
+      0.19366399943828583,
+      0.19417400658130646,
+      0.19788800179958344,
+      0.19551999866962433,
+      0.19302399456501007
+    ],
+    "selected": false,
+    "read_bytes": 2496560,
+    "write_bytes": 1946624,
+    "flops": 13234432,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "3201",
+    "temporary_elements": 96320,
+    "macs": 795200,
+    "line": 44.87970214716458,
+    "axes": 59.5939476648307,
+    "ms": 0.1603199988603592,
+    "samples": [
+      0.16299399733543396,
+      0.16313600540161133,
+      0.15296000242233276,
+      0.1603199988603592,
+      0.15955199301242828,
+      0.18585599958896637,
+      0.15571199357509613
+    ],
+    "selected": false,
+    "read_bytes": 1937456,
+    "write_bytes": 1387520,
+    "flops": 12822272,
+    "operators": 13,
+    "op_counts": {
+      "mm": 4,
+      "clone": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "2301",
+    "temporary_elements": 98112,
+    "macs": 775488,
+    "line": 44.95009147505597,
+    "axes": 74.37858251038821,
+    "ms": 0.1544319987297058,
+    "samples": [
+      0.1544319987297058,
+      0.1546880006790161,
+      0.14950400590896606,
+      0.14764800667762756,
+      0.15296000242233276,
+      0.1627340018749237,
+      0.21606400609016418
+    ],
+    "selected": true,
+    "read_bytes": 2152496,
+    "write_bytes": 1602560,
+    "flops": 12782848,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "1203",
+    "temporary_elements": 173376,
+    "macs": 1189440,
+    "line": 47.42369286682943,
+    "axes": 94.75427632926737,
+    "ms": 0.22739200294017792,
+    "samples": [
+      0.23814399540424347,
+      0.2412160038948059,
+      0.22579200565814972,
+      0.2242559939622879,
+      0.22732199728488922,
+      0.23180800676345825,
+      0.22739200294017792
+    ],
+    "selected": false,
+    "read_bytes": 2581808,
+    "write_bytes": 2031872,
+    "flops": 13610752,
+    "operators": 13,
+    "op_counts": {
+      "clone": 4,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "2103",
+    "temporary_elements": 146496,
+    "macs": 1033536,
+    "line": 46.64608528816587,
+    "axes": 78.41442632638274,
+    "ms": 0.1941560059785843,
+    "samples": [
+      0.20588800311088562,
+      0.19146600365638733,
+      0.19909599423408508,
+      0.1941560059785843,
+      0.19756799936294556,
+      0.19334399700164795,
+      0.19366399943828583
+    ],
+    "selected": false,
+    "read_bytes": 2366768,
+    "write_bytes": 1816832,
+    "flops": 13298944,
+    "operators": 13,
+    "op_counts": {
+      "clone": 4,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "0213",
+    "temporary_elements": 170240,
+    "macs": 1164800,
+    "line": 47.34240889783473,
+    "axes": 79.16321735594573,
+    "ms": 0.2234240025281906,
+    "samples": [
+      0.23409999907016754,
+      0.2234240025281906,
+      0.22264599800109863,
+      0.2226559966802597,
+      0.22457599639892578,
+      0.22406400740146637,
+      0.2223999947309494
+    ],
+    "selected": false,
+    "read_bytes": 2556720,
+    "write_bytes": 2006784,
+    "flops": 13561472,
+    "operators": 13,
+    "op_counts": {
+      "clone": 4,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "0132",
+    "temporary_elements": 200960,
+    "macs": 1391360,
+    "line": 48.04962714860689,
+    "axes": 64.34883516699416,
+    "ms": 0.25094398856163025,
+    "samples": [
+      0.26425600051879883,
+      0.2488899976015091,
+      0.24825599789619446,
+      0.24806399643421173,
+      0.2535040080547333,
+      0.25094398856163025,
+      0.2557919919490814
+    ],
+    "selected": false,
+    "read_bytes": 2975280,
+    "write_bytes": 2425344,
+    "flops": 14014592,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "3102",
+    "temporary_elements": 139520,
+    "macs": 976640,
+    "line": 46.43491730449168,
+    "axes": 77.37798151265369,
+    "ms": 0.18892799317836761,
+    "samples": [
+      0.19691400229930878,
+      0.20582400262355804,
+      0.19340799748897552,
+      0.186926007270813,
+      0.18770000338554382,
+      0.18892799317836761,
+      0.18688000738620758
+    ],
+    "selected": false,
+    "read_bytes": 2283056,
+    "write_bytes": 1733120,
+    "flops": 13185152,
+    "operators": 13,
+    "op_counts": {
+      "mm": 4,
+      "clone": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "0312",
+    "temporary_elements": 165120,
+    "macs": 1140480,
+    "line": 47.201630242051934,
+    "axes": 94.5261172318894,
+    "ms": 0.22099199891090393,
+    "samples": [
+      0.24544599652290344,
+      0.23134399950504303,
+      0.21887999773025513,
+      0.22067199647426605,
+      0.22284799814224243,
+      0.22092799842357635,
+      0.22099199891090393
+    ],
+    "selected": false,
+    "read_bytes": 2688560,
+    "write_bytes": 2138624,
+    "flops": 13512832,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "0123",
+    "temporary_elements": 203840,
+    "macs": 1359680,
+    "line": 48.120016476498286,
+    "axes": 48.120016476498286,
+    "ms": 0.21926400065422058,
+    "samples": [
+      0.22835199534893036,
+      0.2295680046081543,
+      0.21623599529266357,
+      0.21733799576759338,
+      0.21926400065422058,
+      0.21720999479293823,
+      0.2197120040655136
+    ],
+    "selected": false,
+    "read_bytes": 2825520,
+    "write_bytes": 2275584,
+    "flops": 13951232,
+    "operators": 13,
+    "op_counts": {
+      "clone": 4,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "3012",
+    "temporary_elements": 138240,
+    "macs": 1006080,
+    "line": 46.394275319994335,
+    "axes": 76.65284135388427,
+    "ms": 0.19820399582386017,
+    "samples": [
+      0.2054399996995926,
+      0.19634799659252167,
+      0.19430400431156158,
+      0.20025600492954254,
+      0.19871999323368073,
+      0.19820399582386017,
+      0.19519999623298645
+    ],
+    "selected": false,
+    "read_bytes": 2272816,
+    "write_bytes": 1722880,
+    "flops": 13244032,
+    "operators": 13,
+    "op_counts": {
+      "mm": 4,
+      "clone": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "3120",
+    "temporary_elements": 116480,
+    "macs": 884480,
+    "line": 45.69795171032547,
+    "axes": 75.90405032432128,
+    "ms": 0.16857600212097168,
+    "samples": [
+      0.17715199291706085,
+      0.16857600212097168,
+      0.16735999286174774,
+      0.16812799870967865,
+      0.17892999947071075,
+      0.1695999950170517,
+      0.16812799870967865
+    ],
+    "selected": false,
+    "read_bytes": 2098736,
+    "write_bytes": 1548800,
+    "flops": 13000832,
+    "operators": 13,
+    "op_counts": {
+      "mm": 4,
+      "clone": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 64,
+    "order": "2031",
+    "temporary_elements": 118272,
+    "macs": 876288,
+    "line": 45.757446397113576,
+    "axes": 107.03649323395088,
+    "ms": 0.17951999604701996,
+    "samples": [
+      0.18400000035762787,
+      0.17484800517559052,
+      0.17349199950695038,
+      0.18278400599956512,
+      0.17951999604701996,
+      0.17644399404525757,
+      0.181099995970726
+    ],
+    "selected": false,
+    "read_bytes": 2313776,
+    "write_bytes": 1763840,
+    "flops": 12984448,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 200704,
+    "output_bytes": 2560
+  },
+  {
+    "batch": 16,
+    "order": "1302",
+    "temporary_elements": 42048,
+    "macs": 294336,
+    "line": 41.28291421104663,
+    "axes": 96.05768151842292,
+    "ms": 0.09220399707555771,
+    "samples": [
+      0.10719999670982361,
+      0.10879199951887131,
+      0.10713600367307663,
+      0.08363399654626846,
+      0.08537600189447403,
+      0.09220399707555771,
+      0.08088000118732452
+    ],
+    "selected": false,
+    "read_bytes": 942128,
+    "write_bytes": 540800,
+    "flops": 3396640,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "2031",
+    "temporary_elements": 29568,
+    "macs": 219072,
+    "line": 39.757446397113576,
+    "axes": 93.03649323395088,
+    "ms": 0.1032319962978363,
+    "samples": [
+      0.10291200131177902,
+      0.10284800082445145,
+      0.10911999642848969,
+      0.1032319962978363,
+      0.1136540025472641,
+      0.0994499996304512,
+      0.11052799969911575
+    ],
+    "selected": false,
+    "read_bytes": 842288,
+    "write_bytes": 440960,
+    "flops": 3246112,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "3012",
+    "temporary_elements": 34560,
+    "macs": 251520,
+    "line": 40.394275319994335,
+    "axes": 66.65284135388427,
+    "ms": 0.09107200056314468,
+    "samples": [
+      0.0933620035648346,
+      0.09107200056314468,
+      0.09190399944782257,
+      0.09196799993515015,
+      0.0793600007891655,
+      0.08557599782943726,
+      0.07430399954319
+    ],
+    "selected": false,
+    "read_bytes": 832048,
+    "write_bytes": 430720,
+    "flops": 3311008,
+    "operators": 13,
+    "op_counts": {
+      "mm": 4,
+      "clone": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "3210",
+    "temporary_elements": 24320,
+    "macs": 193280,
+    "line": 38.92034413166192,
+    "axes": 38.92034413166192,
+    "ms": 0.07417599856853485,
+    "samples": [
+      0.07744000107049942,
+      0.07769600301980972,
+      0.08409599959850311,
+      0.04383999854326248,
+      0.07417599856853485,
+      0.059007998555898666,
+      0.06250999867916107
+    ],
+    "selected": true,
+    "read_bytes": 750128,
+    "write_bytes": 348800,
+    "flops": 3194528,
+    "operators": 13,
+    "op_counts": {
+      "mm": 4,
+      "clone": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "2301",
+    "temporary_elements": 24528,
+    "macs": 193872,
+    "line": 38.95009147505597,
+    "axes": 64.37858251038821,
+    "ms": 0.07923000305891037,
+    "samples": [
+      0.09247999638319016,
+      0.08991599828004837,
+      0.09151999652385712,
+      0.07923000305891037,
+      0.07308799773454666,
+      0.0525440014898777,
+      0.07168000191450119
+    ],
+    "selected": false,
+    "read_bytes": 801968,
+    "write_bytes": 400640,
+    "flops": 3195712,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "1320",
+    "temporary_elements": 36288,
+    "macs": 271296,
+    "line": 40.54594861688042,
+    "axes": 67.60004413743117,
+    "ms": 0.0833280012011528,
+    "samples": [
+      0.10060799866914749,
+      0.09529600292444229,
+      0.0979200005531311,
+      0.0833280012011528,
+      0.07883399724960327,
+      0.07583999633789062,
+      0.06643199920654297
+    ],
+    "selected": false,
+    "read_bytes": 896048,
+    "write_bytes": 494720,
+    "flops": 3350560,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "1032",
+    "temporary_elements": 50688,
+    "macs": 337536,
+    "line": 42.09026913310423,
+    "axes": 70.6886851698788,
+    "ms": 0.13914799690246582,
+    "samples": [
+      0.14046600461006165,
+      0.1409280002117157,
+      0.14003199338912964,
+      0.13914799690246582,
+      0.11940400302410126,
+      0.11865600198507309,
+      0.11622399836778641
+    ],
+    "selected": false,
+    "read_bytes": 1011248,
+    "write_bytes": 609920,
+    "flops": 3483040,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "3021",
+    "temporary_elements": 28560,
+    "macs": 216720,
+    "line": 39.61666774133078,
+    "axes": 79.32644488705304,
+    "ms": 0.083187997341156,
+    "samples": [
+      0.09043200314044952,
+      0.09030400216579437,
+      0.0907519981265068,
+      0.07903999835252762,
+      0.083187997341156,
+      0.07539200037717819,
+      0.07199999690055847
+    ],
+    "selected": false,
+    "read_bytes": 784048,
+    "write_bytes": 382720,
+    "flops": 3241408,
+    "operators": 13,
+    "op_counts": {
+      "mm": 4,
+      "clone": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "3102",
+    "temporary_elements": 34880,
+    "macs": 244160,
+    "line": 40.43491730449168,
+    "axes": 67.37798151265369,
+    "ms": 0.10636799782514572,
+    "samples": [
+      0.10809600353240967,
+      0.10803200304508209,
+      0.10636799782514572,
+      0.11124199628829956,
+      0.09855999797582626,
+      0.10118400305509567,
+      0.10131199657917023
+    ],
+    "selected": false,
+    "read_bytes": 834608,
+    "write_bytes": 433280,
+    "flops": 3296288,
+    "operators": 13,
+    "op_counts": {
+      "mm": 4,
+      "clone": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "0213",
+    "temporary_elements": 42560,
+    "macs": 291200,
+    "line": 41.34240889783473,
+    "axes": 69.16321735594573,
+    "ms": 0.10969600081443787,
+    "samples": [
+      0.10784000158309937,
+      0.10527999699115753,
+      0.1103999987244606,
+      0.09017600119113922,
+      0.10969600081443787,
+      0.11539199948310852,
+      0.11230000108480453
+    ],
+    "selected": false,
+    "read_bytes": 903024,
+    "write_bytes": 501696,
+    "flops": 3390368,
+    "operators": 13,
+    "op_counts": {
+      "clone": 4,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "0132",
+    "temporary_elements": 50240,
+    "macs": 347840,
+    "line": 42.04962714860689,
+    "axes": 56.348835166994164,
+    "ms": 0.13504000008106232,
+    "samples": [
+      0.13504000008106232,
+      0.133760005235672,
+      0.13483600318431854,
+      0.14112000167369843,
+      0.13657599687576294,
+      0.12223999947309494,
+      0.1364479959011078
+    ],
+    "selected": false,
+    "read_bytes": 1007664,
+    "write_bytes": 606336,
+    "flops": 3503648,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "0312",
+    "temporary_elements": 41280,
+    "macs": 285120,
+    "line": 41.201630242051934,
+    "axes": 82.5261172318894,
+    "ms": 0.10630399733781815,
+    "samples": [
+      0.10583999752998352,
+      0.10630399733781815,
+      0.10867200046777725,
+      0.12082599848508835,
+      0.08819200098514557,
+      0.10592000186443329,
+      0.10732600092887878
+    ],
+    "selected": false,
+    "read_bytes": 935984,
+    "write_bytes": 534656,
+    "flops": 3378208,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "2013",
+    "temporary_elements": 36288,
+    "macs": 266112,
+    "line": 40.60544330366852,
+    "axes": 67.68928616761332,
+    "ms": 0.10182400047779083,
+    "samples": [
+      0.10335999727249146,
+      0.1031000018119812,
+      0.10182400047779083,
+      0.0960099995136261,
+      0.1258240044116974,
+      0.0727040022611618,
+      0.07302399724721909
+    ],
+    "selected": false,
+    "read_bytes": 852848,
+    "write_bytes": 451520,
+    "flops": 3340192,
+    "operators": 13,
+    "op_counts": {
+      "clone": 4,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "1203",
+    "temporary_elements": 43344,
+    "macs": 297360,
+    "line": 41.42369286682943,
+    "axes": 82.75427632926737,
+    "ms": 0.10359600186347961,
+    "samples": [
+      0.10809600353240967,
+      0.10713600367307663,
+      0.11148799955844879,
+      0.08881200104951859,
+      0.08870399743318558,
+      0.09932799637317657,
+      0.10359600186347961
+    ],
+    "selected": false,
+    "read_bytes": 909296,
+    "write_bytes": 507968,
+    "flops": 3402688,
+    "operators": 13,
+    "op_counts": {
+      "clone": 4,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "0321",
+    "temporary_elements": 35280,
+    "macs": 250320,
+    "line": 40.424022663388385,
+    "axes": 68.29729854139353,
+    "ms": 0.10540799796581268,
+    "samples": [
+      0.10604800283908844,
+      0.1048320010304451,
+      0.10540799796581268,
+      0.1130099967122078,
+      0.11575999855995178,
+      0.07987000048160553,
+      0.0904960036277771
+    ],
+    "selected": false,
+    "read_bytes": 887984,
+    "write_bytes": 486656,
+    "flops": 3308608,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "2103",
+    "temporary_elements": 36624,
+    "macs": 258384,
+    "line": 40.64608528816587,
+    "axes": 68.41442632638274,
+    "ms": 0.10688000172376633,
+    "samples": [
+      0.10220800340175629,
+      0.10547199845314026,
+      0.10406199842691422,
+      0.11283200234174728,
+      0.10688000172376633,
+      0.11315199732780457,
+      0.11231999844312668
+    ],
+    "selected": false,
+    "read_bytes": 855536,
+    "write_bytes": 454208,
+    "flops": 3324736,
+    "operators": 13,
+    "op_counts": {
+      "clone": 4,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "0123",
+    "temporary_elements": 50960,
+    "macs": 339920,
+    "line": 42.120016476498286,
+    "axes": 42.120016476498286,
+    "ms": 0.10796800255775452,
+    "samples": [
+      0.10796800255775452,
+      0.10822399705648422,
+      0.10886400192975998,
+      0.08377599716186523,
+      0.10643800348043442,
+      0.11270400136709213,
+      0.08849599957466125
+    ],
+    "selected": false,
+    "read_bytes": 970224,
+    "write_bytes": 568896,
+    "flops": 3487808,
+    "operators": 13,
+    "op_counts": {
+      "clone": 4,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "0231",
+    "temporary_elements": 35840,
+    "macs": 244160,
+    "line": 40.49441199127978,
+    "axes": 67.46722354283584,
+    "ms": 0.09708800166845322,
+    "samples": [
+      0.10681600123643875,
+      0.1151999980211258,
+      0.1122559979557991,
+      0.07814399898052216,
+      0.09427200257778168,
+      0.09708800166845322,
+      0.08825600147247314
+    ],
+    "selected": false,
+    "read_bytes": 892464,
+    "write_bytes": 491136,
+    "flops": 3296288,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "1023",
+    "temporary_elements": 51408,
+    "macs": 329616,
+    "line": 42.160658460995634,
+    "axes": 56.45986647938291,
+    "ms": 0.1120000034570694,
+    "samples": [
+      0.12639999389648438,
+      0.1120000034570694,
+      0.11371999979019165,
+      0.1196800023317337,
+      0.10709399729967117,
+      0.10673200339078903,
+      0.07660800218582153
+    ],
+    "selected": false,
+    "read_bytes": 973808,
+    "write_bytes": 572480,
+    "flops": 3467200,
+    "operators": 13,
+    "op_counts": {
+      "clone": 4,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "2310",
+    "temporary_elements": 24768,
+    "macs": 188352,
+    "line": 38.99073345955332,
+    "axes": 51.70497897721944,
+    "ms": 0.0759039968252182,
+    "samples": [
+      0.08959999680519104,
+      0.08806200325489044,
+      0.08823999762535095,
+      0.05286400020122528,
+      0.0759039968252182,
+      0.07187200337648392,
+      0.07116799801588058
+    ],
+    "selected": false,
+    "read_bytes": 803888,
+    "write_bytes": 402560,
+    "flops": 3184672,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "2130",
+    "temporary_elements": 30144,
+    "macs": 225984,
+    "line": 39.838730366108265,
+    "axes": 79.554603984431,
+    "ms": 0.07614400237798691,
+    "samples": [
+      0.09093400090932846,
+      0.09055999666452408,
+      0.09132800251245499,
+      0.05285999923944473,
+      0.052671998739242554,
+      0.06387200206518173,
+      0.07614400237798691
+    ],
+    "selected": false,
+    "read_bytes": 846896,
+    "write_bytes": 445568,
+    "flops": 3259936,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "3120",
+    "temporary_elements": 29120,
+    "macs": 221120,
+    "line": 39.69795171032547,
+    "axes": 65.90405032432128,
+    "ms": 0.091839998960495,
+    "samples": [
+      0.091839998960495,
+      0.09036800265312195,
+      0.09203200042247772,
+      0.09299000352621078,
+      0.0953420028090477,
+      0.06873399764299393,
+      0.08723200112581253
+    ],
+    "selected": false,
+    "read_bytes": 788528,
+    "write_bytes": 387200,
+    "flops": 3250208,
+    "operators": 13,
+    "op_counts": {
+      "mm": 4,
+      "clone": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "1230",
+    "temporary_elements": 36864,
+    "macs": 264960,
+    "line": 40.61633794477182,
+    "axes": 66.76996913887348,
+    "ms": 0.08204600214958191,
+    "samples": [
+      0.0942080020904541,
+      0.10003200173377991,
+      0.09881400316953659,
+      0.0775580033659935,
+      0.06566400080919266,
+      0.07618200033903122,
+      0.08204600214958191
+    ],
+    "selected": false,
+    "read_bytes": 900656,
+    "write_bytes": 499328,
+    "flops": 3337888,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 16,
+    "order": "3201",
+    "temporary_elements": 24080,
+    "macs": 198800,
+    "line": 38.87970214716458,
+    "axes": 51.5939476648307,
+    "ms": 0.07820799946784973,
+    "samples": [
+      0.07820799946784973,
+      0.0796160027384758,
+      0.07846400141716003,
+      0.08025600016117096,
+      0.0666240006685257,
+      0.04472799971699715,
+      0.059776000678539276
+    ],
+    "selected": false,
+    "read_bytes": 748208,
+    "write_bytes": 346880,
+    "flops": 3205568,
+    "operators": 13,
+    "op_counts": {
+      "mm": 4,
+      "clone": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 50176,
+    "output_bytes": 640
+  },
+  {
+    "batch": 1,
+    "order": "2301",
+    "temporary_elements": 1533,
+    "macs": 12117,
+    "line": 26.95009147505597,
+    "axes": 44.37858251038822,
+    "ms": 0.0539419986307621,
+    "samples": [
+      0.05241600051522255,
+      0.05452800169587135,
+      0.0539419986307621,
+      0.05407999828457832,
+      0.05491200089454651,
+      0.05382400006055832,
+      0.0537480004131794
+    ],
+    "selected": false,
+    "read_bytes": 379928,
+    "write_bytes": 25040,
+    "flops": 199732,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "0123",
+    "temporary_elements": 3185,
+    "macs": 21245,
+    "line": 30.120016476498286,
+    "axes": 30.120016476498286,
+    "ms": 0.055668000131845474,
+    "samples": [
+      0.05708799883723259,
+      0.055615998804569244,
+      0.056063998490571976,
+      0.055615998804569244,
+      0.055668000131845474,
+      0.055296000093221664,
+      0.05619199946522713
+    ],
+    "selected": false,
+    "read_bytes": 390444,
+    "write_bytes": 35556,
+    "flops": 217988,
+    "operators": 13,
+    "op_counts": {
+      "clone": 4,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "3201",
+    "temporary_elements": 1505,
+    "macs": 12425,
+    "line": 26.879702147164576,
+    "axes": 35.5939476648307,
+    "ms": 0.051899999380111694,
+    "samples": [
+      0.05183999985456467,
+      0.05254000052809715,
+      0.051899999380111694,
+      0.051711998879909515,
+      0.05164799839258194,
+      0.06035200133919716,
+      0.05292600020766258
+    ],
+    "selected": false,
+    "read_bytes": 376568,
+    "write_bytes": 21680,
+    "flops": 200348,
+    "operators": 13,
+    "op_counts": {
+      "mm": 4,
+      "clone": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "3210",
+    "temporary_elements": 1520,
+    "macs": 12080,
+    "line": 26.92034413166192,
+    "axes": 26.92034413166192,
+    "ms": 0.05183999985456467,
+    "samples": [
+      0.054207999259233475,
+      0.05183999985456467,
+      0.05177599936723709,
+      0.051575999706983566,
+      0.05158400163054466,
+      0.05273599922657013,
+      0.052480001002550125
+    ],
+    "selected": true,
+    "read_bytes": 376688,
+    "write_bytes": 21800,
+    "flops": 199658,
+    "operators": 13,
+    "op_counts": {
+      "mm": 4,
+      "clone": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "2103",
+    "temporary_elements": 2289,
+    "macs": 16149,
+    "line": 28.64608528816587,
+    "axes": 48.41442632638274,
+    "ms": 0.05369599908590317,
+    "samples": [
+      0.05331199988722801,
+      0.05369599908590317,
+      0.05369599908590317,
+      0.05503999814391136,
+      0.054207999259233475,
+      0.05299200117588043,
+      0.05285799875855446
+    ],
+    "selected": false,
+    "read_bytes": 383276,
+    "write_bytes": 28388,
+    "flops": 207796,
+    "operators": 13,
+    "op_counts": {
+      "clone": 4,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "1302",
+    "temporary_elements": 2628,
+    "macs": 18396,
+    "line": 29.282914211046627,
+    "axes": 68.05768151842292,
+    "ms": 0.05587200075387955,
+    "samples": [
+      0.056756000965833664,
+      0.05772799998521805,
+      0.05548800155520439,
+      0.05548200011253357,
+      0.05555199831724167,
+      0.0562559999525547,
+      0.05587200075387955
+    ],
+    "selected": false,
+    "read_bytes": 388688,
+    "write_bytes": 33800,
+    "flops": 212290,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "0321",
+    "temporary_elements": 2205,
+    "macs": 15645,
+    "line": 28.424022663388385,
+    "axes": 48.29729854139352,
+    "ms": 0.05548800155520439,
+    "samples": [
+      0.05446400120854378,
+      0.05644800141453743,
+      0.055296000093221664,
+      0.05651199817657471,
+      0.05459199845790863,
+      0.05548800155520439,
+      0.05567999929189682
+    ],
+    "selected": false,
+    "read_bytes": 385304,
+    "write_bytes": 30416,
+    "flops": 206788,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "3102",
+    "temporary_elements": 2180,
+    "macs": 15260,
+    "line": 28.434917304491677,
+    "axes": 47.37798151265368,
+    "ms": 0.05286400020122528,
+    "samples": [
+      0.05291600152850151,
+      0.05400199815630913,
+      0.052671998739242554,
+      0.052671998739242554,
+      0.052671998739242554,
+      0.05363199859857559,
+      0.05286400020122528
+    ],
+    "selected": false,
+    "read_bytes": 381968,
+    "write_bytes": 27080,
+    "flops": 206018,
+    "operators": 13,
+    "op_counts": {
+      "mm": 4,
+      "clone": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "1320",
+    "temporary_elements": 2268,
+    "macs": 16956,
+    "line": 28.545948616880423,
+    "axes": 47.60004413743117,
+    "ms": 0.055296000093221664,
+    "samples": [
+      0.05573999881744385,
+      0.05478399991989136,
+      0.055743999779224396,
+      0.05478399991989136,
+      0.05478399991989136,
+      0.055296000093221664,
+      0.05580800026655197
+    ],
+    "selected": false,
+    "read_bytes": 385808,
+    "write_bytes": 30920,
+    "flops": 209410,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "1230",
+    "temporary_elements": 2304,
+    "macs": 16560,
+    "line": 28.61633794477182,
+    "axes": 46.769969138873485,
+    "ms": 0.056063998490571976,
+    "samples": [
+      0.053877998143434525,
+      0.05618999898433685,
+      0.056063998490571976,
+      0.05740800127387047,
+      0.05734400078654289,
+      0.055424001067876816,
+      0.05510399863123894
+    ],
+    "selected": false,
+    "read_bytes": 386096,
+    "write_bytes": 31208,
+    "flops": 208618,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "3120",
+    "temporary_elements": 1820,
+    "macs": 13820,
+    "line": 27.697951710325473,
+    "axes": 45.904050324321275,
+    "ms": 0.052799999713897705,
+    "samples": [
+      0.05152000114321709,
+      0.05318399891257286,
+      0.052799999713897705,
+      0.05196800082921982,
+      0.05318399891257286,
+      0.05183999985456467,
+      0.05350400134921074
+    ],
+    "selected": false,
+    "read_bytes": 379088,
+    "write_bytes": 24200,
+    "flops": 203138,
+    "operators": 13,
+    "op_counts": {
+      "mm": 4,
+      "clone": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "2310",
+    "temporary_elements": 1548,
+    "macs": 11772,
+    "line": 26.99073345955332,
+    "axes": 35.70497897721944,
+    "ms": 0.053888000547885895,
+    "samples": [
+      0.05363199859857559,
+      0.05478399991989136,
+      0.05695800110697746,
+      0.05369599908590317,
+      0.05363199859857559,
+      0.05657599866390228,
+      0.053888000547885895
+    ],
+    "selected": false,
+    "read_bytes": 380048,
+    "write_bytes": 25160,
+    "flops": 199042,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "0312",
+    "temporary_elements": 2580,
+    "macs": 17820,
+    "line": 29.201630242051937,
+    "axes": 58.52611723188941,
+    "ms": 0.05663999915122986,
+    "samples": [
+      0.056251998990774155,
+      0.05708799883723259,
+      0.05662799999117851,
+      0.0562559999525547,
+      0.05663999915122986,
+      0.05708799883723259,
+      0.057472001761198044
+    ],
+    "selected": false,
+    "read_bytes": 388304,
+    "write_bytes": 33416,
+    "flops": 211138,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "2130",
+    "temporary_elements": 1884,
+    "macs": 14124,
+    "line": 27.838730366108265,
+    "axes": 55.554603984431004,
+    "ms": 0.05536000058054924,
+    "samples": [
+      0.054655998945236206,
+      0.05580800026655197,
+      0.05535599961876869,
+      0.05446400120854378,
+      0.056703999638557434,
+      0.055424001067876816,
+      0.05536000058054924
+    ],
+    "selected": false,
+    "read_bytes": 382736,
+    "write_bytes": 27848,
+    "flops": 203746,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "0231",
+    "temporary_elements": 2240,
+    "macs": 15260,
+    "line": 28.494411991279783,
+    "axes": 47.46722354283584,
+    "ms": 0.055743999779224396,
+    "samples": [
+      0.054395999759435654,
+      0.05561399832367897,
+      0.0572660006582737,
+      0.057792000472545624,
+      0.05701800063252449,
+      0.055743999779224396,
+      0.055424001067876816
+    ],
+    "selected": false,
+    "read_bytes": 385584,
+    "write_bytes": 30696,
+    "flops": 206018,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "2031",
+    "temporary_elements": 1848,
+    "macs": 13692,
+    "line": 27.757446397113576,
+    "axes": 65.03649323395088,
+    "ms": 0.055615998804569244,
+    "samples": [
+      0.054655998945236206,
+      0.05580800026655197,
+      0.05593600124120712,
+      0.054655998945236206,
+      0.054976001381874084,
+      0.055615998804569244,
+      0.055743999779224396
+    ],
+    "selected": false,
+    "read_bytes": 382448,
+    "write_bytes": 27560,
+    "flops": 202882,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "1023",
+    "temporary_elements": 3213,
+    "macs": 20601,
+    "line": 30.16065846099563,
+    "axes": 40.45986647938291,
+    "ms": 0.057590000331401825,
+    "samples": [
+      0.05452600121498108,
+      0.055615998804569244,
+      0.062272001057863235,
+      0.06195199862122536,
+      0.05766399949789047,
+      0.057590000331401825,
+      0.05618799850344658
+    ],
+    "selected": false,
+    "read_bytes": 390668,
+    "write_bytes": 35780,
+    "flops": 216700,
+    "operators": 13,
+    "op_counts": {
+      "clone": 4,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "3021",
+    "temporary_elements": 1785,
+    "macs": 13545,
+    "line": 27.61666774133078,
+    "axes": 55.32644488705304,
+    "ms": 0.05260799825191498,
+    "samples": [
+      0.053888000547885895,
+      0.052671998739242554,
+      0.05209600180387497,
+      0.05215200036764145,
+      0.05183999985456467,
+      0.05299200117588043,
+      0.05260799825191498
+    ],
+    "selected": false,
+    "read_bytes": 378808,
+    "write_bytes": 23920,
+    "flops": 202588,
+    "operators": 13,
+    "op_counts": {
+      "mm": 4,
+      "clone": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "1203",
+    "temporary_elements": 2709,
+    "macs": 18585,
+    "line": 29.423692866829423,
+    "axes": 58.75427632926736,
+    "ms": 0.054207999259233475,
+    "samples": [
+      0.0562559999525547,
+      0.05395200103521347,
+      0.054207999259233475,
+      0.06220800057053566,
+      0.0544000007212162,
+      0.0541439987719059,
+      0.05382400006055832
+    ],
+    "selected": false,
+    "read_bytes": 386636,
+    "write_bytes": 31748,
+    "flops": 212668,
+    "operators": 13,
+    "op_counts": {
+      "clone": 4,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "0213",
+    "temporary_elements": 2660,
+    "macs": 18200,
+    "line": 29.342408897834733,
+    "axes": 49.16321735594574,
+    "ms": 0.05471999943256378,
+    "samples": [
+      0.05567999929189682,
+      0.05471999943256378,
+      0.05477200075984001,
+      0.0544000007212162,
+      0.0544000007212162,
+      0.056384000927209854,
+      0.05438600108027458
+    ],
+    "selected": false,
+    "read_bytes": 386244,
+    "write_bytes": 31356,
+    "flops": 211898,
+    "operators": 13,
+    "op_counts": {
+      "clone": 4,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "2013",
+    "temporary_elements": 2268,
+    "macs": 16632,
+    "line": 28.605443303668526,
+    "axes": 47.689286167613325,
+    "ms": 0.05387600138783455,
+    "samples": [
+      0.052032001316547394,
+      0.05459199845790863,
+      0.054016001522541046,
+      0.05382400006055832,
+      0.05580800026655197,
+      0.05382400006055832,
+      0.05387600138783455
+    ],
+    "selected": false,
+    "read_bytes": 383108,
+    "write_bytes": 28220,
+    "flops": 208762,
+    "operators": 13,
+    "op_counts": {
+      "clone": 4,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "1032",
+    "temporary_elements": 3168,
+    "macs": 21096,
+    "line": 30.090269133104233,
+    "axes": 50.688685169878795,
+    "ms": 0.05644800141453743,
+    "samples": [
+      0.05644800141453743,
+      0.0575999990105629,
+      0.05753599852323532,
+      0.0562559999525547,
+      0.05651000142097473,
+      0.05644800141453743,
+      0.0562559999525547
+    ],
+    "selected": false,
+    "read_bytes": 393008,
+    "write_bytes": 38120,
+    "flops": 217690,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "0132",
+    "temporary_elements": 3140,
+    "macs": 21740,
+    "line": 30.049627148606888,
+    "axes": 40.348835166994164,
+    "ms": 0.05619199946522713,
+    "samples": [
+      0.054655998945236206,
+      0.05728000029921532,
+      0.05734400078654289,
+      0.05612799897789955,
+      0.056439999490976334,
+      0.05619199946522713,
+      0.05612599849700928
+    ],
+    "selected": false,
+    "read_bytes": 392784,
+    "write_bytes": 37896,
+    "flops": 218978,
+    "operators": 14,
+    "op_counts": {
+      "clone": 5,
+      "mm": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  },
+  {
+    "batch": 1,
+    "order": "3012",
+    "temporary_elements": 2160,
+    "macs": 15720,
+    "line": 28.394275319994335,
+    "axes": 46.65284135388427,
+    "ms": 0.05344000086188316,
+    "samples": [
+      0.05190400034189224,
+      0.053568001836538315,
+      0.05344000086188316,
+      0.053360000252723694,
+      0.05368399992585182,
+      0.05331199988722801,
+      0.05427199974656105
+    ],
+    "selected": false,
+    "read_bytes": 381808,
+    "write_bytes": 26920,
+    "flops": 206938,
+    "operators": 13,
+    "op_counts": {
+      "mm": 4,
+      "clone": 4,
+      "addmm": 2,
+      "relu": 1,
+      "graph_input_copy": 1,
+      "graph_output_clone": 1
+    },
+    "unknown_flop_ops": {},
+    "ignored_ops": {
+      "view": 6,
+      "permute": 8,
+      "t": 6,
+      "_unsafe_view": 4
+    },
+    "input_bytes": 3136,
+    "output_bytes": 40
+  }
+]

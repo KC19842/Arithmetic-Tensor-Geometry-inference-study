@@ -1,0 +1,87 @@
+{
+  "exclusions": [
+    {
+      "panel": "reference",
+      "exact": true,
+      "cases": 72,
+      "determinant": 24,
+      "support": 24,
+      "baseline": 24,
+      "atg": 33,
+      "joint": 36,
+      "added": 12
+    },
+    {
+      "panel": "reference",
+      "exact": false,
+      "cases": 1152,
+      "determinant": 348,
+      "support": 288,
+      "baseline": 366,
+      "atg": 157,
+      "joint": 379,
+      "added": 13
+    },
+    {
+      "panel": "reserved",
+      "exact": true,
+      "cases": 72,
+      "determinant": 24,
+      "support": 24,
+      "baseline": 24,
+      "atg": 38,
+      "joint": 40,
+      "added": 16
+    },
+    {
+      "panel": "reserved",
+      "exact": false,
+      "cases": 1152,
+      "determinant": 352,
+      "support": 288,
+      "baseline": 368,
+      "atg": 181,
+      "joint": 390,
+      "added": 22
+    }
+  ],
+  "time_median_lo_hi": {
+    "base": {
+      "us_per_case": [
+        0.73325,
+        0.65719,
+        0.75221
+      ]
+    },
+    "joint": {
+      "us_per_case": [
+        14.5808,
+        13.84085,
+        14.78946
+      ],
+      "us_per_added": [
+        445.24737,
+        424.11842,
+        455.20789
+      ]
+    },
+    "cached": {
+      "us_per_case": [
+        2.6125,
+        2.54314,
+        2.67222
+      ],
+      "us_per_added": [
+        60.47368,
+        58.42632,
+        61.66053
+      ]
+    }
+  },
+  "rank_comparisons": 5120,
+  "explicit_examples": 6,
+  "seed": 96631,
+  "python": "3.15.3",
+  "system": "Windows",
+  "protocol_sha256": "0714c63a0f3e060c4fa450727eb0aa95526a57af6d82195adf393c9014b522f0"
+}

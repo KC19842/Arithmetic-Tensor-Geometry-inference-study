@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "runs": {
+    "primary": {
+      "seed": 43167,
+      "cells": 45,
+      "paired_rounds": 675,
+      "timed_streams": 8100,
+      "preflight_streams": 540,
+      "distinct_traces": 15,
+      "scanned_orders": 72,
+      "matched_D_E_DminusR": 9,
+      "maxima": {
+        "relative_l2": 2.0697276970857212e-07,
+        "kl_nats": 4.536572260191002e-14,
+        "max_abs": 7.62939453125e-06,
+        "changed": 0
+      },
+      "math_preceded_run": true,
+      "math_matches_current_file": true,
+      "sha256": {
+        "run.json": "888050011d155581d8199e5a3b5c91ca4f00c89a907d778d00fb2a8737b248b6",
+        "plans.json": "f7893f4a9182e755cde593c1c32678d55995e039300e08ac0ccf157aa9f639b7",
+        "quality_and_memory.json": "ee49a973d09b23114e38d0ed1881216427908f7ccfad21b95d531c1296a27b4c",
+        "order_scan.json": "6a3b08925e0f7e29b96737a6eaf60e4e3f5e8663dd9ac19687c3ae6c878efc80",
+        "trials.csv": "767192e1c6d8e97253023810434c571c64820d6c81f310a34e7547efac0c82d1"
+      }
+    },
+    "repeat": {
+      "seed": 81493,
+      "cells": 45,
+      "paired_rounds": 675,
+      "timed_streams": 8100,
+      "preflight_streams": 540,
+      "distinct_traces": 15,
+      "scanned_orders": 72,
+      "matched_D_E_DminusR": 9,
+      "maxima": {
+        "relative_l2": 2.1955499046664157e-07,
+        "kl_nats": 4.6512399162292315e-14,
+        "max_abs": 7.62939453125e-06,
+        "changed": 0
+      },
+      "math_preceded_run": true,
+      "math_matches_current_file": true,
+      "sha256": {
+        "run.json": "5b8a90892d5d340f361f35a58dc670a37c8dd3e144fa861d9c5d8b0dedb6c7e8",
+        "plans.json": "96ad055597945d2604075363590b9bf4007dd11c43fcd0ceb86e0c0f824585a0",
+        "quality_and_memory.json": "c3424bba050f02d7d7e1416e13f9dc90a91e3b8066afe32ec16740d21cf833b5",
+        "order_scan.json": "ee33b53daa74bd429a62d8891e4ab8d4d1ed55eb9b807bfe07d707d26b7c824e",
+        "trials.csv": "f48dff4613eb29668b035fc49a8da9ca0373cc8eabd68d0b0728ee346e1b74ca"
+      }
+    }
+  },
+  "totals": {
+    "cells": 90,
+    "paired_rounds": 1350,
+    "timed_streams": 16200,
+    "preflight_streams": 1080,
+    "scanned_orders": 144,
+    "timed_requests": 259200
+  },
+  "arms": 12,
+  "rounds_per_cell": 15,
+  "targets": {
+    "relative_l2": 0.0001,
+    "kl_nats": 1e-06,
+    "changed": 0
+  },
+  "current_math_checks": 57,
+  "weight_hashes_verified": 3,
+  "checks": "Replayed seeded orders and selectors. Checked one trace digest per workload and batch, quality, cache and profile accounting. Hashes cover raw files at verification time.",
+  "limits": "Checks recorded data consistency only. Raw logits and inputs are not stored."
+}

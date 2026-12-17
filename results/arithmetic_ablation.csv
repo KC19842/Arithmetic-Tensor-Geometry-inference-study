@@ -1,0 +1,1345 @@
+mode,bits,d,m,v,b,q,tolerance,exact,arm,geometry,arithmetic,rule,excluded,rank_floor,real_floor,normalized_gap,effective_b,alpha,beta,theta,entropy,margin,changed_vs_off,changed_vs_geometry,changed_vs_arithmetic
+raw,4,16,16,16,,,0.0,1,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,4,16,16,16,,,0.0,1,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,4,16,16,16,,,0.0,1,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,4,16,16,16,,,0.0,1,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,4,16,16,16,0,8,0.0,1,joint,1,1,two-error inequality,0,,,0.0,0,0.0,0.0,1.0,-0.0,0.0,0,0,0
+wrapped,4,16,16,16,1,7,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,1,7,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,1,7,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,4,16,16,16,1,7,0.0,1,joint,1,1,two-error inequality,0,,,0.0,0,0.0,0.0,1.0,-0.0,0.0,0,0,0
+wrapped,4,16,16,16,1,31,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,1,31,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,1,31,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,4,16,16,16,1,31,0.0,1,joint,1,1,two-error inequality,0,,,0.0,0,0.0,0.0,1.0,-0.0,0.0,0,0,0
+wrapped,4,16,16,16,4,12,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,4,12,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,4,12,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,4,16,16,16,4,12,0.0,1,joint,1,1,two-error inequality,0,,,0.0,0,0.0,0.0,1.0,-0.0,0.0,0,0,0
+wrapped,4,16,16,16,8,8,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,8,8,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,8,8,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,4,16,16,16,8,8,0.0,1,joint,1,1,two-error inequality,0,,,0.0,0,0.0,0.0,1.0,-0.0,0.0,0,0,0
+raw,4,16,16,16,,,0.004,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,4,16,16,16,,,0.004,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,4,16,16,16,,,0.004,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,4,16,16,16,,,0.004,0,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.017209290032223084,0.0,0.982790709967777,0.12547083307842616,,0,0,0
+wrapped,4,16,16,16,0,8,0.004,0,joint,1,1,two-error inequality,0,,,0.0,0,0.017209290032223084,0.0,0.982790709967777,0.12547083307842616,-0.12547083307842616,0,0,0
+wrapped,4,16,16,16,1,7,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,1,7,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,1,7,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.017209290032223084,0.125,0.857790709967777,0.6656890916842729,,0,0,0
+wrapped,4,16,16,16,1,7,0.004,0,joint,1,1,two-error inequality,0,,,0.0,1,0.017209290032223084,0.125,0.857790709967777,0.6656890916842729,-0.6656890916842729,0,0,0
+wrapped,4,16,16,16,1,31,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,1,31,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,1,31,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.017209290032223084,0.03125,0.951540709967777,0.32529793558318437,,0,0,0
+wrapped,4,16,16,16,1,31,0.004,0,joint,1,1,two-error inequality,0,,,0.0,1,0.017209290032223084,0.03125,0.951540709967777,0.32529793558318437,-0.32529793558318437,0,0,0
+wrapped,4,16,16,16,4,12,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,4,12,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,4,12,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.017209290032223084,0.25,0.732790709967777,0.9295342776379911,,0,0,0
+wrapped,4,16,16,16,4,12,0.004,0,joint,1,1,two-error inequality,0,,,0.0,4,0.017209290032223084,0.25,0.732790709967777,0.9295342776379911,-0.9295342776379911,0,0,0
+wrapped,4,16,16,16,8,8,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,8,8,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,8,8,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.017209290032223084,0.5,0.48279070996777695,1.1080441570294992,,0,0,0
+wrapped,4,16,16,16,8,8,0.004,0,joint,1,1,two-error inequality,0,,,0.0,8,0.017209290032223084,0.5,0.48279070996777695,1.1080441570294992,-1.1080441570294992,0,0,0
+raw,4,16,16,16,,,0.01,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,4,16,16,16,,,0.01,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,4,16,16,16,,,0.01,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,4,16,16,16,,,0.01,0,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.04264433740849369,0.0,0.9573556625915063,0.25428770739117906,,0,0,0
+wrapped,4,16,16,16,0,8,0.01,0,joint,1,1,two-error inequality,0,,,0.0,0,0.04264433740849369,0.0,0.9573556625915063,0.25428770739117906,-0.25428770739117906,0,0,0
+wrapped,4,16,16,16,1,7,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,1,7,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,1,7,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.04264433740849369,0.125,0.8323556625915063,0.7894436174233173,,0,0,0
+wrapped,4,16,16,16,1,7,0.01,0,joint,1,1,two-error inequality,0,,,0.0,1,0.04264433740849369,0.125,0.8323556625915063,0.7894436174233173,-0.7894436174233173,0,0,0
+wrapped,4,16,16,16,1,31,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,1,31,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,1,31,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.04264433740849369,0.03125,0.9261056625915063,0.45291318402163255,,0,0,0
+wrapped,4,16,16,16,1,31,0.01,0,joint,1,1,two-error inequality,0,,,0.0,1,0.04264433740849369,0.03125,0.9261056625915063,0.45291318402163255,-0.45291318402163255,0,0,0
+wrapped,4,16,16,16,4,12,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,4,12,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,4,12,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.04264433740849369,0.25,0.7073556625915063,1.047414495400544,,0,0,0
+wrapped,4,16,16,16,4,12,0.01,0,joint,1,1,two-error inequality,0,,,0.0,4,0.04264433740849369,0.25,0.7073556625915063,1.047414495400544,-1.047414495400544,0,0,0
+wrapped,4,16,16,16,8,8,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,8,8,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,8,8,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.04264433740849369,0.5,0.4573556625915063,1.210272684910168,,0,0,0
+wrapped,4,16,16,16,8,8,0.01,0,joint,1,1,two-error inequality,0,,,0.0,8,0.04264433740849369,0.5,0.4573556625915063,1.210272684910168,-1.210272684910168,0,0,0
+raw,4,16,16,16,,,0.02,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,4,16,16,16,,,0.02,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,4,16,16,16,,,0.02,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,4,16,16,16,,,0.02,0,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.08406426478847448,0.0,0.9159357352115255,0.4163404259657279,,0,0,0
+wrapped,4,16,16,16,0,8,0.02,0,joint,1,1,two-error inequality,0,,,0.0,0,0.08406426478847448,0.0,0.9159357352115255,0.4163404259657279,-0.4163404259657279,0,0,0
+wrapped,4,16,16,16,1,7,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,1,7,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,1,7,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.08406426478847448,0.125,0.7909357352115255,0.9429351542262212,,0,0,0
+wrapped,4,16,16,16,1,7,0.02,0,joint,1,1,two-error inequality,0,,,0.0,1,0.08406426478847448,0.125,0.7909357352115255,0.9429351542262212,-0.9429351542262212,0,0,0
+wrapped,4,16,16,16,1,31,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,1,31,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,1,31,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.08406426478847448,0.03125,0.8846857352115255,0.6129378490417596,,0,0,0
+wrapped,4,16,16,16,1,31,0.02,0,joint,1,1,two-error inequality,0,,,0.0,1,0.08406426478847448,0.03125,0.8846857352115255,0.6129378490417596,-0.6129378490417596,0,0,0
+wrapped,4,16,16,16,4,12,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,4,12,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,4,12,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.08406426478847448,0.25,0.6659357352115255,1.1909094804232145,,0,0,0
+wrapped,4,16,16,16,4,12,0.02,0,joint,1,1,two-error inequality,0,,,0.0,4,0.08406426478847448,0.25,0.6659357352115255,1.1909094804232145,-1.1909094804232145,0,0,0
+wrapped,4,16,16,16,8,8,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,8,8,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,8,8,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.08406426478847448,0.5,0.4159357352115255,1.3267028444433637,,0,0,0
+wrapped,4,16,16,16,8,8,0.02,0,joint,1,1,two-error inequality,0,,,0.0,8,0.08406426478847448,0.5,0.4159357352115255,1.3267028444433637,-1.3267028444433637,0,0,0
+raw,4,16,16,16,,,0.1,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,4,16,16,16,,,0.1,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,4,16,16,16,,,0.1,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,4,16,16,16,,,0.1,0,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.37851162325372983,0.0,0.6214883767462702,0.9569840421498861,,0,0,0
+wrapped,4,16,16,16,0,8,0.1,0,joint,1,1,two-error inequality,0,,,0.0,0,0.37851162325372983,0.0,0.6214883767462702,0.9569840421498861,-0.9569840421498861,0,0,0
+wrapped,4,16,16,16,1,7,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,1,7,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,1,7,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.37851162325372983,0.125,0.4964883767462702,1.407055038086822,,0,0,0
+wrapped,4,16,16,16,1,7,0.1,0,joint,1,1,two-error inequality,0,,,0.0,1,0.37851162325372983,0.125,0.4964883767462702,1.407055038086822,-1.407055038086822,0,0,0
+wrapped,4,16,16,16,1,31,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,1,31,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,1,31,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.37851162325372983,0.03125,0.5902383767462702,1.1357215262150666,,0,0,0
+wrapped,4,16,16,16,1,31,0.1,0,joint,1,1,two-error inequality,0,,,0.0,1,0.37851162325372983,0.03125,0.5902383767462702,1.1357215262150666,-1.1357215262150666,0,0,0
+wrapped,4,16,16,16,4,12,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,4,12,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,4,12,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.37851162325372983,0.25,0.3714883767462702,1.5612306821901911,,0,0,0
+wrapped,4,16,16,16,4,12,0.1,0,joint,1,1,two-error inequality,0,,,0.0,4,0.37851162325372983,0.25,0.3714883767462702,1.5612306821901911,-1.5612306821901911,0,0,0
+wrapped,4,16,16,16,8,8,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,8,8,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,8,8,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.37851162325372983,0.5,0.12148837674627022,1.3999777856940119,,0,0,0
+wrapped,4,16,16,16,8,8,0.1,0,joint,1,1,two-error inequality,0,,,0.0,8,0.37851162325372983,0.5,0.12148837674627022,1.3999777856940119,-1.3999777856940119,0,0,0
+raw,4,16,16,16,,,0.3,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,4,16,16,16,,,0.3,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,4,16,16,16,,,0.3,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,4,16,16,16,,,0.3,0,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.925999418556223,0.0,0.07400058144377697,0.3806787323068834,,0,0,0
+wrapped,4,16,16,16,0,8,0.3,0,joint,1,1,two-error inequality,0,,,0.0,0,0.925999418556223,0.0,0.07400058144377697,0.3806787323068834,-0.3806787323068834,0,0,0
+wrapped,4,16,16,16,1,7,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,1,7,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,1,7,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.925999418556223,0.125,-0.05099941855622303,,,0,0,0
+wrapped,4,16,16,16,1,7,0.3,0,joint,1,1,abstain: theta <= 0,0,,,0.0,1,0.925999418556223,0.125,-0.05099941855622303,,,0,0,0
+wrapped,4,16,16,16,1,31,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,1,31,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,1,31,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.925999418556223,0.03125,0.04275058144377697,0.45338478772534285,,0,0,0
+wrapped,4,16,16,16,1,31,0.3,0,joint,1,1,two-error inequality,0,,,0.0,1,0.925999418556223,0.03125,0.04275058144377697,0.45338478772534285,-0.45338478772534285,0,0,0
+wrapped,4,16,16,16,4,12,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,4,12,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,4,12,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.925999418556223,0.25,-0.17599941855622303,,,0,0,0
+wrapped,4,16,16,16,4,12,0.3,0,joint,1,1,abstain: theta <= 0,0,,,0.0,4,0.925999418556223,0.25,-0.17599941855622303,,,0,0,0
+wrapped,4,16,16,16,8,8,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,8,8,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,8,8,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.925999418556223,0.5,-0.42599941855622303,,,0,0,0
+wrapped,4,16,16,16,8,8,0.3,0,joint,1,1,abstain: theta <= 0,0,,,0.0,8,0.925999418556223,0.5,-0.42599941855622303,,,0,0,0
+raw,4,16,16,16,,,0.5,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,4,16,16,16,,,0.5,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,4,16,16,16,,,0.5,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,4,16,16,16,,,0.5,0,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,0,8,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,1.3219280948873624,0.0,-0.3219280948873624,,,0,0,0
+wrapped,4,16,16,16,0,8,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.0,0,1.3219280948873624,0.0,-0.3219280948873624,,,0,0,0
+wrapped,4,16,16,16,1,7,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,1,7,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,1,7,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,1.3219280948873624,0.125,-0.4469280948873624,,,0,0,0
+wrapped,4,16,16,16,1,7,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.0,1,1.3219280948873624,0.125,-0.4469280948873624,,,0,0,0
+wrapped,4,16,16,16,1,31,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,1,31,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,1,31,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,1.3219280948873624,0.03125,-0.3531780948873624,,,0,0,0
+wrapped,4,16,16,16,1,31,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.0,1,1.3219280948873624,0.03125,-0.3531780948873624,,,0,0,0
+wrapped,4,16,16,16,4,12,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,4,12,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,4,12,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,1.3219280948873624,0.25,-0.5719280948873624,,,0,0,0
+wrapped,4,16,16,16,4,12,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.0,4,1.3219280948873624,0.25,-0.5719280948873624,,,0,0,0
+wrapped,4,16,16,16,8,8,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,4,16,16,16,8,8,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,4,16,16,16,8,8,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,1.3219280948873624,0.5,-0.8219280948873624,,,0,0,0
+wrapped,4,16,16,16,8,8,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.0,8,1.3219280948873624,0.5,-0.8219280948873624,,,0,0,0
+raw,12,4096,4096,4096,,,0.0,1,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.0,1,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.0,1,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.0,1,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.0,1,joint,1,1,two-error inequality,0,,,0.0,0,0.0,0.0,1.0,-0.0,0.0,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.0,1,joint,1,1,two-error inequality,0,,,0.0,0,0.0,0.0,1.0,-0.0,0.0,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.0,1,joint,1,1,two-error inequality,0,,,0.0,0,0.0,0.0,1.0,-0.0,0.0,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.0,1,joint,1,1,two-error inequality,0,,,0.0,0,0.0,0.0,1.0,-0.0,0.0,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.0,1,joint,1,1,two-error inequality,0,,,0.0,0,0.0,0.0,1.0,-0.0,0.0,0,0,0
+raw,12,4096,4096,4096,,,0.004,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.004,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.004,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.004,0,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.017209290032223084,0.0,0.982790709967777,0.12547083307842616,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.004,0,joint,1,1,two-error inequality,0,,,0.0,0,0.017209290032223084,0.0,0.982790709967777,0.12547083307842616,-0.12547083307842616,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.017209290032223084,0.125,0.857790709967777,0.6656890916842729,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.004,0,joint,1,1,two-error inequality,0,,,0.0,1,0.017209290032223084,0.125,0.857790709967777,0.6656890916842729,-0.6656890916842729,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.017209290032223084,0.03125,0.951540709967777,0.32529793558318437,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.004,0,joint,1,1,two-error inequality,0,,,0.0,1,0.017209290032223084,0.03125,0.951540709967777,0.32529793558318437,-0.32529793558318437,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.017209290032223084,0.25,0.732790709967777,0.9295342776379911,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.004,0,joint,1,1,two-error inequality,0,,,0.0,4,0.017209290032223084,0.25,0.732790709967777,0.9295342776379911,-0.9295342776379911,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.017209290032223084,0.5,0.48279070996777695,1.1080441570294992,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.004,0,joint,1,1,two-error inequality,0,,,0.0,8,0.017209290032223084,0.5,0.48279070996777695,1.1080441570294992,-1.1080441570294992,0,0,0
+raw,12,4096,4096,4096,,,0.01,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.01,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.01,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.01,0,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.04264433740849369,0.0,0.9573556625915063,0.25428770739117906,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.01,0,joint,1,1,two-error inequality,0,,,0.0,0,0.04264433740849369,0.0,0.9573556625915063,0.25428770739117906,-0.25428770739117906,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.04264433740849369,0.125,0.8323556625915063,0.7894436174233173,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.01,0,joint,1,1,two-error inequality,0,,,0.0,1,0.04264433740849369,0.125,0.8323556625915063,0.7894436174233173,-0.7894436174233173,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.04264433740849369,0.03125,0.9261056625915063,0.45291318402163255,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.01,0,joint,1,1,two-error inequality,0,,,0.0,1,0.04264433740849369,0.03125,0.9261056625915063,0.45291318402163255,-0.45291318402163255,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.04264433740849369,0.25,0.7073556625915063,1.047414495400544,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.01,0,joint,1,1,two-error inequality,0,,,0.0,4,0.04264433740849369,0.25,0.7073556625915063,1.047414495400544,-1.047414495400544,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.04264433740849369,0.5,0.4573556625915063,1.210272684910168,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.01,0,joint,1,1,two-error inequality,0,,,0.0,8,0.04264433740849369,0.5,0.4573556625915063,1.210272684910168,-1.210272684910168,0,0,0
+raw,12,4096,4096,4096,,,0.02,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.02,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.02,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.02,0,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.08406426478847448,0.0,0.9159357352115255,0.4163404259657279,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.02,0,joint,1,1,two-error inequality,0,,,0.0,0,0.08406426478847448,0.0,0.9159357352115255,0.4163404259657279,-0.4163404259657279,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.08406426478847448,0.125,0.7909357352115255,0.9429351542262212,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.02,0,joint,1,1,two-error inequality,0,,,0.0,1,0.08406426478847448,0.125,0.7909357352115255,0.9429351542262212,-0.9429351542262212,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.08406426478847448,0.03125,0.8846857352115255,0.6129378490417596,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.02,0,joint,1,1,two-error inequality,0,,,0.0,1,0.08406426478847448,0.03125,0.8846857352115255,0.6129378490417596,-0.6129378490417596,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.08406426478847448,0.25,0.6659357352115255,1.1909094804232145,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.02,0,joint,1,1,two-error inequality,0,,,0.0,4,0.08406426478847448,0.25,0.6659357352115255,1.1909094804232145,-1.1909094804232145,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.08406426478847448,0.5,0.4159357352115255,1.3267028444433637,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.02,0,joint,1,1,two-error inequality,0,,,0.0,8,0.08406426478847448,0.5,0.4159357352115255,1.3267028444433637,-1.3267028444433637,0,0,0
+raw,12,4096,4096,4096,,,0.1,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.1,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.1,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.1,0,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.37851162325372983,0.0,0.6214883767462702,0.9569840421498861,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.1,0,joint,1,1,two-error inequality,0,,,0.0,0,0.37851162325372983,0.0,0.6214883767462702,0.9569840421498861,-0.9569840421498861,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.37851162325372983,0.125,0.4964883767462702,1.407055038086822,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.1,0,joint,1,1,two-error inequality,0,,,0.0,1,0.37851162325372983,0.125,0.4964883767462702,1.407055038086822,-1.407055038086822,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.37851162325372983,0.03125,0.5902383767462702,1.1357215262150666,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.1,0,joint,1,1,two-error inequality,0,,,0.0,1,0.37851162325372983,0.03125,0.5902383767462702,1.1357215262150666,-1.1357215262150666,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.37851162325372983,0.25,0.3714883767462702,1.5612306821901911,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.1,0,joint,1,1,two-error inequality,0,,,0.0,4,0.37851162325372983,0.25,0.3714883767462702,1.5612306821901911,-1.5612306821901911,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.37851162325372983,0.5,0.12148837674627022,1.3999777856940119,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.1,0,joint,1,1,two-error inequality,0,,,0.0,8,0.37851162325372983,0.5,0.12148837674627022,1.3999777856940119,-1.3999777856940119,0,0,0
+raw,12,4096,4096,4096,,,0.3,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.3,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.3,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.3,0,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.925999418556223,0.0,0.07400058144377697,0.3806787323068834,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.3,0,joint,1,1,two-error inequality,0,,,0.0,0,0.925999418556223,0.0,0.07400058144377697,0.3806787323068834,-0.3806787323068834,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.925999418556223,0.125,-0.05099941855622303,,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.3,0,joint,1,1,abstain: theta <= 0,0,,,0.0,1,0.925999418556223,0.125,-0.05099941855622303,,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.925999418556223,0.03125,0.04275058144377697,0.45338478772534285,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.3,0,joint,1,1,two-error inequality,0,,,0.0,1,0.925999418556223,0.03125,0.04275058144377697,0.45338478772534285,-0.45338478772534285,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.925999418556223,0.25,-0.17599941855622303,,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.3,0,joint,1,1,abstain: theta <= 0,0,,,0.0,4,0.925999418556223,0.25,-0.17599941855622303,,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.925999418556223,0.5,-0.42599941855622303,,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.3,0,joint,1,1,abstain: theta <= 0,0,,,0.0,8,0.925999418556223,0.5,-0.42599941855622303,,,0,0,0
+raw,12,4096,4096,4096,,,0.5,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.5,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.5,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,12,4096,4096,4096,,,0.5,0,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,1.3219280948873624,0.0,-0.3219280948873624,,,0,0,0
+wrapped,12,4096,4096,4096,0,8,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.0,0,1.3219280948873624,0.0,-0.3219280948873624,,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,1.3219280948873624,0.125,-0.4469280948873624,,,0,0,0
+wrapped,12,4096,4096,4096,1,7,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.0,1,1.3219280948873624,0.125,-0.4469280948873624,,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,1.3219280948873624,0.03125,-0.3531780948873624,,,0,0,0
+wrapped,12,4096,4096,4096,1,31,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.0,1,1.3219280948873624,0.03125,-0.3531780948873624,,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,1.3219280948873624,0.25,-0.5719280948873624,,,0,0,0
+wrapped,12,4096,4096,4096,4,12,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.0,4,1.3219280948873624,0.25,-0.5719280948873624,,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,1.3219280948873624,0.5,-0.8219280948873624,,,0,0,0
+wrapped,12,4096,4096,4096,8,8,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.0,8,1.3219280948873624,0.5,-0.8219280948873624,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.0,1,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.0,1,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.0,1,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.0,1,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.0,1,joint,1,1,two-error inequality,0,,,0.0,0,0.0,0.0,1.0,-0.0,0.0,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.0,1,joint,1,1,two-error inequality,0,,,0.0,0,0.0,0.0,1.0,-0.0,0.0,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.0,1,joint,1,1,two-error inequality,0,,,0.0,0,0.0,0.0,1.0,-0.0,0.0,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.0,1,joint,1,1,two-error inequality,0,,,0.0,0,0.0,0.0,1.0,-0.0,0.0,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.0,1,joint,1,1,two-error inequality,0,,,0.0,0,0.0,0.0,1.0,-0.0,0.0,0,0,0
+raw,20,1048576,1048576,1048576,,,0.004,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.004,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.004,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.004,0,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.017209290032223084,0.0,0.982790709967777,0.12547083307842616,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.004,0,joint,1,1,two-error inequality,0,,,0.0,0,0.017209290032223084,0.0,0.982790709967777,0.12547083307842616,-0.12547083307842616,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.017209290032223084,0.125,0.857790709967777,0.6656890916842729,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.004,0,joint,1,1,two-error inequality,0,,,0.0,1,0.017209290032223084,0.125,0.857790709967777,0.6656890916842729,-0.6656890916842729,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.017209290032223084,0.03125,0.951540709967777,0.32529793558318437,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.004,0,joint,1,1,two-error inequality,0,,,0.0,1,0.017209290032223084,0.03125,0.951540709967777,0.32529793558318437,-0.32529793558318437,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.017209290032223084,0.25,0.732790709967777,0.9295342776379911,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.004,0,joint,1,1,two-error inequality,0,,,0.0,4,0.017209290032223084,0.25,0.732790709967777,0.9295342776379911,-0.9295342776379911,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.017209290032223084,0.5,0.48279070996777695,1.1080441570294992,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.004,0,joint,1,1,two-error inequality,0,,,0.0,8,0.017209290032223084,0.5,0.48279070996777695,1.1080441570294992,-1.1080441570294992,0,0,0
+raw,20,1048576,1048576,1048576,,,0.01,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.01,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.01,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.01,0,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.04264433740849369,0.0,0.9573556625915063,0.25428770739117906,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.01,0,joint,1,1,two-error inequality,0,,,0.0,0,0.04264433740849369,0.0,0.9573556625915063,0.25428770739117906,-0.25428770739117906,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.04264433740849369,0.125,0.8323556625915063,0.7894436174233173,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.01,0,joint,1,1,two-error inequality,0,,,0.0,1,0.04264433740849369,0.125,0.8323556625915063,0.7894436174233173,-0.7894436174233173,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.04264433740849369,0.03125,0.9261056625915063,0.45291318402163255,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.01,0,joint,1,1,two-error inequality,0,,,0.0,1,0.04264433740849369,0.03125,0.9261056625915063,0.45291318402163255,-0.45291318402163255,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.04264433740849369,0.25,0.7073556625915063,1.047414495400544,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.01,0,joint,1,1,two-error inequality,0,,,0.0,4,0.04264433740849369,0.25,0.7073556625915063,1.047414495400544,-1.047414495400544,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.04264433740849369,0.5,0.4573556625915063,1.210272684910168,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.01,0,joint,1,1,two-error inequality,0,,,0.0,8,0.04264433740849369,0.5,0.4573556625915063,1.210272684910168,-1.210272684910168,0,0,0
+raw,20,1048576,1048576,1048576,,,0.02,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.02,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.02,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.02,0,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.08406426478847448,0.0,0.9159357352115255,0.4163404259657279,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.02,0,joint,1,1,two-error inequality,0,,,0.0,0,0.08406426478847448,0.0,0.9159357352115255,0.4163404259657279,-0.4163404259657279,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.08406426478847448,0.125,0.7909357352115255,0.9429351542262212,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.02,0,joint,1,1,two-error inequality,0,,,0.0,1,0.08406426478847448,0.125,0.7909357352115255,0.9429351542262212,-0.9429351542262212,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.08406426478847448,0.03125,0.8846857352115255,0.6129378490417596,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.02,0,joint,1,1,two-error inequality,0,,,0.0,1,0.08406426478847448,0.03125,0.8846857352115255,0.6129378490417596,-0.6129378490417596,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.08406426478847448,0.25,0.6659357352115255,1.1909094804232145,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.02,0,joint,1,1,two-error inequality,0,,,0.0,4,0.08406426478847448,0.25,0.6659357352115255,1.1909094804232145,-1.1909094804232145,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.08406426478847448,0.5,0.4159357352115255,1.3267028444433637,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.02,0,joint,1,1,two-error inequality,0,,,0.0,8,0.08406426478847448,0.5,0.4159357352115255,1.3267028444433637,-1.3267028444433637,0,0,0
+raw,20,1048576,1048576,1048576,,,0.1,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.1,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.1,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.1,0,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.37851162325372983,0.0,0.6214883767462702,0.9569840421498861,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.1,0,joint,1,1,two-error inequality,0,,,0.0,0,0.37851162325372983,0.0,0.6214883767462702,0.9569840421498861,-0.9569840421498861,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.37851162325372983,0.125,0.4964883767462702,1.407055038086822,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.1,0,joint,1,1,two-error inequality,0,,,0.0,1,0.37851162325372983,0.125,0.4964883767462702,1.407055038086822,-1.407055038086822,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.37851162325372983,0.03125,0.5902383767462702,1.1357215262150666,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.1,0,joint,1,1,two-error inequality,0,,,0.0,1,0.37851162325372983,0.03125,0.5902383767462702,1.1357215262150666,-1.1357215262150666,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.37851162325372983,0.25,0.3714883767462702,1.5612306821901911,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.1,0,joint,1,1,two-error inequality,0,,,0.0,4,0.37851162325372983,0.25,0.3714883767462702,1.5612306821901911,-1.5612306821901911,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.37851162325372983,0.5,0.12148837674627022,1.3999777856940119,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.1,0,joint,1,1,two-error inequality,0,,,0.0,8,0.37851162325372983,0.5,0.12148837674627022,1.3999777856940119,-1.3999777856940119,0,0,0
+raw,20,1048576,1048576,1048576,,,0.3,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.3,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.3,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.3,0,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.925999418556223,0.0,0.07400058144377697,0.3806787323068834,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.3,0,joint,1,1,two-error inequality,0,,,0.0,0,0.925999418556223,0.0,0.07400058144377697,0.3806787323068834,-0.3806787323068834,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.925999418556223,0.125,-0.05099941855622303,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.3,0,joint,1,1,abstain: theta <= 0,0,,,0.0,1,0.925999418556223,0.125,-0.05099941855622303,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.925999418556223,0.03125,0.04275058144377697,0.45338478772534285,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.3,0,joint,1,1,two-error inequality,0,,,0.0,1,0.925999418556223,0.03125,0.04275058144377697,0.45338478772534285,-0.45338478772534285,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.925999418556223,0.25,-0.17599941855622303,,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.3,0,joint,1,1,abstain: theta <= 0,0,,,0.0,4,0.925999418556223,0.25,-0.17599941855622303,,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.925999418556223,0.5,-0.42599941855622303,,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.3,0,joint,1,1,abstain: theta <= 0,0,,,0.0,8,0.925999418556223,0.5,-0.42599941855622303,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.5,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.5,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.5,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,20,1048576,1048576,1048576,,,0.5,0,joint,1,1,restricted rank plus correlation,0,0.0,0.0,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,1.3219280948873624,0.0,-0.3219280948873624,,,0,0,0
+wrapped,20,1048576,1048576,1048576,0,8,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.0,0,1.3219280948873624,0.0,-0.3219280948873624,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,1.3219280948873624,0.125,-0.4469280948873624,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,7,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.0,1,1.3219280948873624,0.125,-0.4469280948873624,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,1.3219280948873624,0.03125,-0.3531780948873624,,,0,0,0
+wrapped,20,1048576,1048576,1048576,1,31,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.0,1,1.3219280948873624,0.03125,-0.3531780948873624,,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,1.3219280948873624,0.25,-0.5719280948873624,,,0,0,0
+wrapped,20,1048576,1048576,1048576,4,12,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.0,4,1.3219280948873624,0.25,-0.5719280948873624,,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.0,,,,,,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,1.3219280948873624,0.5,-0.8219280948873624,,,0,0,0
+wrapped,20,1048576,1048576,1048576,8,8,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.0,8,1.3219280948873624,0.5,-0.8219280948873624,,,0,0,0
+raw,21,2097152,2097152,2097152,,,0.0,1,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,21,2097152,2097152,2097152,,,0.0,1,geometry,1,0,restricted rank plus correlation,1,0.0,0.09082848073596589,0.011951330361782678,,,,,,,1,0,1
+raw,21,2097152,2097152,2097152,,,0.0,1,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,21,2097152,2097152,2097152,,,0.0,1,joint,1,1,restricted rank plus correlation,1,0.0,0.09082848073596589,0.011951330361782678,,,,,,,1,0,1
+wrapped,21,2097152,2097152,2097152,0,8,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.0,1,joint,1,1,two-error inequality,1,,,0.011951330361782678,0,0.0,0.0,1.0,-0.0,0.011951330361782678,1,1,1
+wrapped,21,2097152,2097152,2097152,1,7,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.0,1,joint,1,1,two-error inequality,1,,,0.011951330361782678,0,0.0,0.0,1.0,-0.0,0.011951330361782678,1,1,1
+wrapped,21,2097152,2097152,2097152,1,31,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.0,1,joint,1,1,two-error inequality,1,,,0.011951330361782678,0,0.0,0.0,1.0,-0.0,0.011951330361782678,1,1,1
+wrapped,21,2097152,2097152,2097152,4,12,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.0,1,joint,1,1,two-error inequality,1,,,0.011951330361782678,0,0.0,0.0,1.0,-0.0,0.011951330361782678,1,1,1
+wrapped,21,2097152,2097152,2097152,8,8,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.0,1,joint,1,1,two-error inequality,1,,,0.011951330361782678,0,0.0,0.0,1.0,-0.0,0.011951330361782678,1,1,1
+raw,21,2097152,2097152,2097152,,,0.004,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,21,2097152,2097152,2097152,,,0.004,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.09082848073596589,0.011951330361782678,,,,,,,1,0,1
+raw,21,2097152,2097152,2097152,,,0.004,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,21,2097152,2097152,2097152,,,0.004,0,joint,1,1,restricted rank plus correlation,1,0.0,0.09082848073596589,0.011951330361782678,,,,,,,1,0,1
+wrapped,21,2097152,2097152,2097152,0,8,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.017209290032223084,0.0,0.982790709967777,0.12547083307842616,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.004,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,0,0.017209290032223084,0.0,0.982790709967777,0.12547083307842616,-0.11372517662711032,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.017209290032223084,0.125,0.857790709967777,0.6656890916842729,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.004,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,1,0.017209290032223084,0.125,0.857790709967777,0.6656890916842729,-0.65543735152818,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.017209290032223084,0.03125,0.951540709967777,0.32529793558318437,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.004,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,1,0.017209290032223084,0.03125,0.951540709967777,0.32529793558318437,-0.31392575820567425,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.017209290032223084,0.25,0.732790709967777,0.9295342776379911,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.004,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,4,0.017209290032223084,0.25,0.732790709967777,0.9295342776379911,-0.9207764537771209,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.017209290032223084,0.5,0.48279070996777695,1.1080441570294992,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.004,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,8,0.017209290032223084,0.5,0.48279070996777695,1.1080441570294992,-1.1022741657590747,0,0,0
+raw,21,2097152,2097152,2097152,,,0.01,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,21,2097152,2097152,2097152,,,0.01,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.09082848073596589,0.011951330361782678,,,,,,,1,0,1
+raw,21,2097152,2097152,2097152,,,0.01,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,21,2097152,2097152,2097152,,,0.01,0,joint,1,1,restricted rank plus correlation,1,0.0,0.09082848073596589,0.011951330361782678,,,,,,,1,0,1
+wrapped,21,2097152,2097152,2097152,0,8,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.04264433740849369,0.0,0.9573556625915063,0.25428770739117906,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.01,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,0,0.04264433740849369,0.0,0.9573556625915063,0.25428770739117906,-0.24284603359382462,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.04264433740849369,0.125,0.8323556625915063,0.7894436174233173,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.01,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,1,0.04264433740849369,0.125,0.8323556625915063,0.7894436174233173,-0.7794958599211856,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.04264433740849369,0.03125,0.9261056625915063,0.45291318402163255,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.01,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,1,0.04264433740849369,0.03125,0.9261056625915063,0.45291318402163255,-0.4418449892980838,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.04264433740849369,0.25,0.7073556625915063,1.047414495400544,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.01,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,4,0.04264433740849369,0.25,0.7073556625915063,1.047414495400544,-1.0389606541936351,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.04264433740849369,0.5,0.4573556625915063,1.210272684910168,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.01,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,8,0.04264433740849369,0.5,0.4573556625915063,1.210272684910168,-1.2048066762937049,0,0,0
+raw,21,2097152,2097152,2097152,,,0.02,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,21,2097152,2097152,2097152,,,0.02,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.09082848073596589,0.011951330361782678,,,,,,,1,0,1
+raw,21,2097152,2097152,2097152,,,0.02,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,21,2097152,2097152,2097152,,,0.02,0,joint,1,1,restricted rank plus correlation,1,0.0,0.09082848073596589,0.011951330361782678,,,,,,,1,0,1
+wrapped,21,2097152,2097152,2097152,0,8,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.08406426478847448,0.0,0.9159357352115255,0.4163404259657279,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.02,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,0,0.08406426478847448,0.0,0.9159357352115255,0.4163404259657279,-0.40539377540405264,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.08406426478847448,0.125,0.7909357352115255,0.9429351542262212,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.02,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,1,0.08406426478847448,0.125,0.7909357352115255,0.9429351542262212,-0.9334824199597688,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.08406426478847448,0.03125,0.8846857352115255,0.6129378490417596,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.02,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,1,0.08406426478847448,0.03125,0.8846857352115255,0.6129378490417596,-0.6023646775538901,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.08406426478847448,0.25,0.6659357352115255,1.1909094804232145,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.02,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,4,0.08406426478847448,0.25,0.6659357352115255,1.1909094804232145,-1.182950662451985,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.08406426478847448,0.5,0.4159357352115255,1.3267028444433637,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.02,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,8,0.08406426478847448,0.5,0.4159357352115255,1.3267028444433637,-1.3217318590625797,0,0,0
+raw,21,2097152,2097152,2097152,,,0.1,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,21,2097152,2097152,2097152,,,0.1,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.09082848073596589,0.011951330361782678,,,,,,,0,0,0
+raw,21,2097152,2097152,2097152,,,0.1,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,21,2097152,2097152,2097152,,,0.1,0,joint,1,1,restricted rank plus correlation,0,0.0,0.09082848073596589,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.37851162325372983,0.0,0.6214883767462702,0.9569840421498861,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.1,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,0,0.37851162325372983,0.0,0.6214883767462702,0.9569840421498861,-0.9495564292433833,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.37851162325372983,0.125,0.4964883767462702,1.407055038086822,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.1,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,1,0.37851162325372983,0.125,0.4964883767462702,1.407055038086822,-1.4011213414755421,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.37851162325372983,0.03125,0.5902383767462702,1.1357215262150666,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.1,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,1,0.37851162325372983,0.03125,0.5902383767462702,1.1357215262150666,-1.1286673923823696,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.37851162325372983,0.25,0.3714883767462702,1.5612306821901911,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.1,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,4,0.37851162325372983,0.25,0.3714883767462702,1.5612306821901911,-1.5567909018741342,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.37851162325372983,0.5,0.12148837674627022,1.3999777856940119,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.1,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,8,0.37851162325372983,0.5,0.12148837674627022,1.3999777856940119,-1.3985258379684005,0,0,0
+raw,21,2097152,2097152,2097152,,,0.3,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,21,2097152,2097152,2097152,,,0.3,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.09082848073596589,0.011951330361782678,,,,,,,0,0,0
+raw,21,2097152,2097152,2097152,,,0.3,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,21,2097152,2097152,2097152,,,0.3,0,joint,1,1,restricted rank plus correlation,0,0.0,0.09082848073596589,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.925999418556223,0.0,0.07400058144377697,0.3806787323068834,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.3,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,0,0.925999418556223,0.0,0.07400058144377697,0.3806787323068834,-0.37979432691108483,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.925999418556223,0.125,-0.05099941855622303,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.3,0,joint,1,1,abstain: theta <= 0,0,,,0.011951330361782678,1,0.925999418556223,0.125,-0.05099941855622303,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.925999418556223,0.03125,0.04275058144377697,0.45338478772534285,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.3,0,joint,1,1,two-error inequality,0,,,0.011951330361782678,1,0.925999418556223,0.03125,0.04275058144377697,0.45338478772534285,-0.45287386140334995,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.925999418556223,0.25,-0.17599941855622303,,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.3,0,joint,1,1,abstain: theta <= 0,0,,,0.011951330361782678,4,0.925999418556223,0.25,-0.17599941855622303,,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.925999418556223,0.5,-0.42599941855622303,,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.3,0,joint,1,1,abstain: theta <= 0,0,,,0.011951330361782678,8,0.925999418556223,0.5,-0.42599941855622303,,,0,0,0
+raw,21,2097152,2097152,2097152,,,0.5,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,21,2097152,2097152,2097152,,,0.5,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.09082848073596589,0.011951330361782678,,,,,,,0,0,0
+raw,21,2097152,2097152,2097152,,,0.5,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,21,2097152,2097152,2097152,,,0.5,0,joint,1,1,restricted rank plus correlation,0,0.0,0.09082848073596589,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,1.3219280948873624,0.0,-0.3219280948873624,,,0,0,0
+wrapped,21,2097152,2097152,2097152,0,8,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.011951330361782678,0,1.3219280948873624,0.0,-0.3219280948873624,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,1.3219280948873624,0.125,-0.4469280948873624,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,7,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.011951330361782678,1,1.3219280948873624,0.125,-0.4469280948873624,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,1.3219280948873624,0.03125,-0.3531780948873624,,,0,0,0
+wrapped,21,2097152,2097152,2097152,1,31,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.011951330361782678,1,1.3219280948873624,0.03125,-0.3531780948873624,,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,1.3219280948873624,0.25,-0.5719280948873624,,,0,0,0
+wrapped,21,2097152,2097152,2097152,4,12,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.011951330361782678,4,1.3219280948873624,0.25,-0.5719280948873624,,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.011951330361782678,,,,,,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,1.3219280948873624,0.5,-0.8219280948873624,,,0,0,0
+wrapped,21,2097152,2097152,2097152,8,8,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.011951330361782678,8,1.3219280948873624,0.5,-0.8219280948873624,,,0,0,0
+raw,24,16777216,16777216,16777216,,,0.0,1,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,24,16777216,16777216,16777216,,,0.0,1,geometry,1,0,restricted rank plus correlation,1,0.0,0.32064119877636915,0.15651580612775665,,,,,,,1,0,1
+raw,24,16777216,16777216,16777216,,,0.0,1,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,24,16777216,16777216,16777216,,,0.0,1,joint,1,1,restricted rank plus correlation,1,0.0,0.32064119877636915,0.15651580612775665,,,,,,,1,0,1
+wrapped,24,16777216,16777216,16777216,0,8,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.0,1,joint,1,1,two-error inequality,1,,,0.15651580612775665,0,0.0,0.0,1.0,-0.0,0.15651580612775665,1,1,1
+wrapped,24,16777216,16777216,16777216,1,7,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.0,1,joint,1,1,two-error inequality,1,,,0.15651580612775665,0,0.0,0.0,1.0,-0.0,0.15651580612775665,1,1,1
+wrapped,24,16777216,16777216,16777216,1,31,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.0,1,joint,1,1,two-error inequality,1,,,0.15651580612775665,0,0.0,0.0,1.0,-0.0,0.15651580612775665,1,1,1
+wrapped,24,16777216,16777216,16777216,4,12,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.0,1,joint,1,1,two-error inequality,1,,,0.15651580612775665,0,0.0,0.0,1.0,-0.0,0.15651580612775665,1,1,1
+wrapped,24,16777216,16777216,16777216,8,8,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.0,1,joint,1,1,two-error inequality,1,,,0.15651580612775665,0,0.0,0.0,1.0,-0.0,0.15651580612775665,1,1,1
+raw,24,16777216,16777216,16777216,,,0.004,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,24,16777216,16777216,16777216,,,0.004,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.32064119877636915,0.15651580612775665,,,,,,,1,0,1
+raw,24,16777216,16777216,16777216,,,0.004,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,24,16777216,16777216,16777216,,,0.004,0,joint,1,1,restricted rank plus correlation,1,0.0,0.32064119877636915,0.15651580612775665,,,,,,,1,0,1
+wrapped,24,16777216,16777216,16777216,0,8,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.017209290032223084,0.0,0.982790709967777,0.12547083307842616,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.004,0,joint,1,1,two-error inequality,1,,,0.15651580612775665,0,0.017209290032223084,0.0,0.982790709967777,0.12547083307842616,0.028351447147050735,1,1,1
+wrapped,24,16777216,16777216,16777216,1,7,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.017209290032223084,0.125,0.857790709967777,0.6656890916842729,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.004,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,1,0.017209290032223084,0.125,0.857790709967777,0.6656890916842729,-0.5314312872247656,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.017209290032223084,0.03125,0.951540709967777,0.32529793558318437,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.004,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,1,0.017209290032223084,0.03125,0.951540709967777,0.32529793558318437,-0.1763667742991999,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.017209290032223084,0.25,0.732790709967777,0.9295342776379911,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.004,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,4,0.017209290032223084,0.25,0.732790709967777,0.9295342776379911,-0.8148409489444534,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.017209290032223084,0.5,0.48279070996777695,1.1080441570294992,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.004,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,8,0.017209290032223084,0.5,0.48279070996777695,1.1080441570294992,-1.0324797798679006,0,0,0
+raw,24,16777216,16777216,16777216,,,0.01,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,24,16777216,16777216,16777216,,,0.01,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.32064119877636915,0.15651580612775665,,,,,,,1,0,1
+raw,24,16777216,16777216,16777216,,,0.01,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,24,16777216,16777216,16777216,,,0.01,0,joint,1,1,restricted rank plus correlation,1,0.0,0.32064119877636915,0.15651580612775665,,,,,,,1,0,1
+wrapped,24,16777216,16777216,16777216,0,8,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.04264433740849369,0.0,0.9573556625915063,0.25428770739117906,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.01,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,0,0.04264433740849369,0.0,0.9573556625915063,0.25428770739117906,-0.10444641410969685,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.04264433740849369,0.125,0.8323556625915063,0.7894436174233173,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.01,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,1,0.04264433740849369,0.125,0.8323556625915063,0.7894436174233173,-0.6591667999078046,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.04264433740849369,0.03125,0.9261056625915063,0.45291318402163255,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.01,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,1,0.04264433740849369,0.03125,0.9261056625915063,0.45291318402163255,-0.30796300968164275,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.04264433740849369,0.25,0.7073556625915063,1.047414495400544,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.01,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,4,0.04264433740849369,0.25,0.7073556625915063,1.047414495400544,-0.936702153651001,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.04264433740849369,0.5,0.4573556625915063,1.210272684910168,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.01,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,8,0.04264433740849369,0.5,0.4573556625915063,1.210272684910168,-1.138689294692564,0,0,0
+raw,24,16777216,16777216,16777216,,,0.02,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,24,16777216,16777216,16777216,,,0.02,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.32064119877636915,0.15651580612775665,,,,,,,1,0,1
+raw,24,16777216,16777216,16777216,,,0.02,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,24,16777216,16777216,16777216,,,0.02,0,joint,1,1,restricted rank plus correlation,1,0.0,0.32064119877636915,0.15651580612775665,,,,,,,1,0,1
+wrapped,24,16777216,16777216,16777216,0,8,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.08406426478847448,0.0,0.9159357352115255,0.4163404259657279,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.02,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,0,0.08406426478847448,0.0,0.9159357352115255,0.4163404259657279,-0.27298200600787653,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.08406426478847448,0.125,0.7909357352115255,0.9429351542262212,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.02,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,1,0.08406426478847448,0.125,0.7909357352115255,0.9429351542262212,-0.8191412100343394,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.08406426478847448,0.03125,0.8846857352115255,0.6129378490417596,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.02,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,1,0.08406426478847448,0.03125,0.8846857352115255,0.6129378490417596,-0.4744705480254007,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.08406426478847448,0.25,0.6659357352115255,1.1909094804232145,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.02,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,4,0.08406426478847448,0.25,0.6659357352115255,1.1909094804232145,-1.0866800119973024,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.08406426478847448,0.5,0.4159357352115255,1.3267028444433637,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.02,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,8,0.08406426478847448,0.5,0.4159357352115255,1.3267028444433637,-1.2616023275493906,0,0,0
+raw,24,16777216,16777216,16777216,,,0.1,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,24,16777216,16777216,16777216,,,0.1,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.32064119877636915,0.15651580612775665,,,,,,,1,0,1
+raw,24,16777216,16777216,16777216,,,0.1,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,24,16777216,16777216,16777216,,,0.1,0,joint,1,1,restricted rank plus correlation,1,0.0,0.32064119877636915,0.15651580612775665,,,,,,,1,0,1
+wrapped,24,16777216,16777216,16777216,0,8,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.37851162325372983,0.0,0.6214883767462702,0.9569840421498861,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.1,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,0,0.37851162325372983,0.0,0.6214883767462702,0.9569840421498861,-0.8597112878644126,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.37851162325372983,0.125,0.4964883767462702,1.407055038086822,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.1,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,1,0.37851162325372983,0.125,0.4964883767462702,1.407055038086822,-1.3293467595673183,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.37851162325372983,0.03125,0.5902383767462702,1.1357215262150666,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.1,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,1,0.37851162325372983,0.03125,0.5902383767462702,1.1357215262150666,-1.0433398908710856,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.37851162325372983,0.25,0.3714883767462702,1.5612306821901911,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.1,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,4,0.37851162325372983,0.25,0.3714883767462702,1.5612306821901911,-1.503086879436657,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.37851162325372983,0.5,0.12148837674627022,1.3999777856940119,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.1,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,8,0.37851162325372983,0.5,0.12148837674627022,1.3999777856940119,-1.3809629344724168,0,0,0
+raw,24,16777216,16777216,16777216,,,0.3,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,24,16777216,16777216,16777216,,,0.3,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.32064119877636915,0.15651580612775665,,,,,,,1,0,1
+raw,24,16777216,16777216,16777216,,,0.3,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,24,16777216,16777216,16777216,,,0.3,0,joint,1,1,restricted rank plus correlation,1,0.0,0.32064119877636915,0.15651580612775665,,,,,,,1,0,1
+wrapped,24,16777216,16777216,16777216,0,8,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.925999418556223,0.0,0.07400058144377697,0.3806787323068834,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.3,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,0,0.925999418556223,0.0,0.07400058144377697,0.3806787323068834,-0.36909647164828796,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.925999418556223,0.125,-0.05099941855622303,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.3,0,joint,1,1,abstain: theta <= 0,0,,,0.15651580612775665,1,0.925999418556223,0.125,-0.05099941855622303,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.925999418556223,0.03125,0.04275058144377697,0.45338478772534285,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.3,0,joint,1,1,two-error inequality,0,,,0.15651580612775665,1,0.925999418556223,0.03125,0.04275058144377697,0.45338478772534285,-0.4466936460082398,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.925999418556223,0.25,-0.17599941855622303,,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.3,0,joint,1,1,abstain: theta <= 0,0,,,0.15651580612775665,4,0.925999418556223,0.25,-0.17599941855622303,,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.925999418556223,0.5,-0.42599941855622303,,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.3,0,joint,1,1,abstain: theta <= 0,0,,,0.15651580612775665,8,0.925999418556223,0.5,-0.42599941855622303,,,0,0,0
+raw,24,16777216,16777216,16777216,,,0.5,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,24,16777216,16777216,16777216,,,0.5,0,geometry,1,0,restricted rank plus correlation,0,0.0,0.32064119877636915,0.15651580612775665,,,,,,,0,0,0
+raw,24,16777216,16777216,16777216,,,0.5,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,0,0
+raw,24,16777216,16777216,16777216,,,0.5,0,joint,1,1,restricted rank plus correlation,0,0.0,0.32064119877636915,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,1.3219280948873624,0.0,-0.3219280948873624,,,0,0,0
+wrapped,24,16777216,16777216,16777216,0,8,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.15651580612775665,0,1.3219280948873624,0.0,-0.3219280948873624,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,1.3219280948873624,0.125,-0.4469280948873624,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,7,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.15651580612775665,1,1.3219280948873624,0.125,-0.4469280948873624,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,1.3219280948873624,0.03125,-0.3531780948873624,,,0,0,0
+wrapped,24,16777216,16777216,16777216,1,31,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.15651580612775665,1,1.3219280948873624,0.03125,-0.3531780948873624,,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,1.3219280948873624,0.25,-0.5719280948873624,,,0,0,0
+wrapped,24,16777216,16777216,16777216,4,12,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.15651580612775665,4,1.3219280948873624,0.25,-0.5719280948873624,,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.15651580612775665,,,,,,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,1.3219280948873624,0.5,-0.8219280948873624,,,0,0,0
+wrapped,24,16777216,16777216,16777216,8,8,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.15651580612775665,8,1.3219280948873624,0.5,-0.8219280948873624,,,0,0,0
+raw,32,4294967296,4294967296,4294967296,,,0.0,1,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,32,4294967296,4294967296,4294967296,,,0.0,1,geometry,1,0,restricted rank plus correlation,1,0.0,0.5596355208759815,0.5420210748370089,,,,,,,1,0,1
+raw,32,4294967296,4294967296,4294967296,,,0.0,1,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,32,4294967296,4294967296,4294967296,,,0.0,1,joint,1,1,restricted rank plus correlation,1,0.0,0.5596355208759815,0.5420210748370089,,,,,,,1,0,1
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.0,1,joint,1,1,two-error inequality,1,,,0.5420210748370089,0,0.0,0.0,1.0,-0.0,0.5420210748370089,1,1,1
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.0,1,joint,1,1,two-error inequality,1,,,0.5420210748370089,0,0.0,0.0,1.0,-0.0,0.5420210748370089,1,1,1
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.0,1,joint,1,1,two-error inequality,1,,,0.5420210748370089,0,0.0,0.0,1.0,-0.0,0.5420210748370089,1,1,1
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.0,1,joint,1,1,two-error inequality,1,,,0.5420210748370089,0,0.0,0.0,1.0,-0.0,0.5420210748370089,1,1,1
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.0,1,joint,1,1,two-error inequality,1,,,0.5420210748370089,0,0.0,0.0,1.0,-0.0,0.5420210748370089,1,1,1
+raw,32,4294967296,4294967296,4294967296,,,0.004,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,32,4294967296,4294967296,4294967296,,,0.004,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.5596355208759815,0.5420210748370089,,,,,,,1,0,1
+raw,32,4294967296,4294967296,4294967296,,,0.004,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,32,4294967296,4294967296,4294967296,,,0.004,0,joint,1,1,restricted rank plus correlation,1,0.0,0.5596355208759815,0.5420210748370089,,,,,,,1,0,1
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.017209290032223084,0.0,0.982790709967777,0.12547083307842616,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.004,0,joint,1,1,two-error inequality,1,,,0.5420210748370089,0,0.017209290032223084,0.0,0.982790709967777,0.12547083307842616,0.4072224438781354,1,1,1
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.017209290032223084,0.125,0.857790709967777,0.6656890916842729,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.004,0,joint,1,1,two-error inequality,0,,,0.5420210748370089,1,0.017209290032223084,0.125,0.857790709967777,0.6656890916842729,-0.20074844908233752,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.017209290032223084,0.03125,0.951540709967777,0.32529793558318437,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.004,0,joint,1,1,two-error inequality,1,,,0.5420210748370089,1,0.017209290032223084,0.03125,0.951540709967777,0.32529793558318437,0.19045718278472062,1,1,1
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.017209290032223084,0.25,0.732790709967777,0.9295342776379911,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.004,0,joint,1,1,two-error inequality,0,,,0.5420210748370089,4,0.017209290032223084,0.25,0.732790709967777,0.9295342776379911,-0.5323462693906817,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.017209290032223084,0.5,0.48279070996777695,1.1080441570294992,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.004,0,joint,1,1,two-error inequality,0,,,0.5420210748370089,8,0.017209290032223084,0.5,0.48279070996777695,1.1080441570294992,-0.8463614174914421,0,0,0
+raw,32,4294967296,4294967296,4294967296,,,0.01,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,32,4294967296,4294967296,4294967296,,,0.01,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.5596355208759815,0.5420210748370089,,,,,,,1,0,1
+raw,32,4294967296,4294967296,4294967296,,,0.01,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,32,4294967296,4294967296,4294967296,,,0.01,0,joint,1,1,restricted rank plus correlation,1,0.0,0.5596355208759815,0.5420210748370089,,,,,,,1,0,1
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.04264433740849369,0.0,0.9573556625915063,0.25428770739117906,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.01,0,joint,1,1,two-error inequality,1,,,0.5420210748370089,0,0.04264433740849369,0.0,0.9573556625915063,0.25428770739117906,0.264619237847966,1,1,1
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.04264433740849369,0.125,0.8323556625915063,0.7894436174233173,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.01,0,joint,1,1,two-error inequality,0,,,0.5420210748370089,1,0.04264433740849369,0.125,0.8323556625915063,0.7894436174233173,-0.3382893065387983,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.04264433740849369,0.03125,0.9261056625915063,0.45291318402163255,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.01,0,joint,1,1,two-error inequality,1,,,0.5420210748370089,1,0.04264433740849369,0.03125,0.9261056625915063,0.45291318402163255,0.04905560262885594,1,1,1
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.04264433740849369,0.25,0.7073556625915063,1.047414495400544,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.01,0,joint,1,1,two-error inequality,0,,,0.5420210748370089,4,0.04264433740849369,0.25,0.7073556625915063,1.047414495400544,-0.6640128188706511,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.04264433740849369,0.5,0.4573556625915063,1.210272684910168,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.01,0,joint,1,1,two-error inequality,0,,,0.5420210748370089,8,0.04264433740849369,0.5,0.4573556625915063,1.210272684910168,-0.9623762770895273,0,0,0
+raw,32,4294967296,4294967296,4294967296,,,0.02,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,32,4294967296,4294967296,4294967296,,,0.02,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.5596355208759815,0.5420210748370089,,,,,,,1,0,1
+raw,32,4294967296,4294967296,4294967296,,,0.02,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,32,4294967296,4294967296,4294967296,,,0.02,0,joint,1,1,restricted rank plus correlation,1,0.0,0.5596355208759815,0.5420210748370089,,,,,,,1,0,1
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.08406426478847448,0.0,0.9159357352115255,0.4163404259657279,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.02,0,joint,1,1,two-error inequality,1,,,0.5420210748370089,0,0.08406426478847448,0.0,0.9159357352115255,0.4163404259657279,0.0801160457152491,1,1,1
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.08406426478847448,0.125,0.7909357352115255,0.9429351542262212,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.02,0,joint,1,1,two-error inequality,0,,,0.5420210748370089,1,0.08406426478847448,0.125,0.7909357352115255,0.9429351542262212,-0.5142313168998702,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.08406426478847448,0.03125,0.8846857352115255,0.6129378490417596,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.02,0,joint,1,1,two-error inequality,0,,,0.5420210748370089,1,0.08406426478847448,0.03125,0.8846857352115255,0.6129378490417596,-0.13341953594943912,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.08406426478847448,0.25,0.6659357352115255,1.1909094804232145,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.02,0,joint,1,1,two-error inequality,0,,,0.5420210748370089,4,0.08406426478847448,0.25,0.6659357352115255,1.1909094804232145,-0.8299582774514898,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.08406426478847448,0.5,0.4159357352115255,1.3267028444433637,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.02,0,joint,1,1,two-error inequality,0,,,0.5420210748370089,8,0.08406426478847448,0.5,0.4159357352115255,1.3267028444433637,-1.1012569101808911,0,0,0
+raw,32,4294967296,4294967296,4294967296,,,0.1,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,32,4294967296,4294967296,4294967296,,,0.1,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.5596355208759815,0.5420210748370089,,,,,,,1,0,1
+raw,32,4294967296,4294967296,4294967296,,,0.1,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,32,4294967296,4294967296,4294967296,,,0.1,0,joint,1,1,restricted rank plus correlation,1,0.0,0.5596355208759815,0.5420210748370089,,,,,,,1,0,1
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.37851162325372983,0.0,0.6214883767462702,0.9569840421498861,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.1,0,joint,1,1,two-error inequality,0,,,0.5420210748370089,0,0.37851162325372983,0.0,0.6214883767462702,0.9569840421498861,-0.6201242441871648,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.37851162325372983,0.125,0.4964883767462702,1.407055038086822,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.1,0,joint,1,1,two-error inequality,0,,,0.5420210748370089,1,0.37851162325372983,0.125,0.4964883767462702,1.407055038086822,-1.1379478744787268,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.37851162325372983,0.03125,0.5902383767462702,1.1357215262150666,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.1,0,joint,1,1,two-error inequality,0,,,0.5420210748370089,1,0.37851162325372983,0.03125,0.5902383767462702,1.1357215262150666,-0.8157998868410019,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.37851162325372983,0.25,0.3714883767462702,1.5612306821901911,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.1,0,joint,1,1,two-error inequality,0,,,0.5420210748370089,4,0.37851162325372983,0.25,0.3714883767462702,1.5612306821901911,-1.359876152936722,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.37851162325372983,0.5,0.12148837674627022,1.3999777856940119,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.1,0,joint,1,1,two-error inequality,0,,,0.5420210748370089,8,0.37851162325372983,0.5,0.12148837674627022,1.3999777856940119,-1.334128525149795,0,0,0
+raw,32,4294967296,4294967296,4294967296,,,0.3,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,32,4294967296,4294967296,4294967296,,,0.3,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.5596355208759815,0.5420210748370089,,,,,,,1,0,1
+raw,32,4294967296,4294967296,4294967296,,,0.3,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,32,4294967296,4294967296,4294967296,,,0.3,0,joint,1,1,restricted rank plus correlation,1,0.0,0.5596355208759815,0.5420210748370089,,,,,,,1,0,1
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.925999418556223,0.0,0.07400058144377697,0.3806787323068834,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.3,0,joint,1,1,two-error inequality,0,,,0.5420210748370089,0,0.925999418556223,0.0,0.07400058144377697,0.3806787323068834,-0.34056885761416383,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.925999418556223,0.125,-0.05099941855622303,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.3,0,joint,1,1,abstain: theta <= 0,0,,,0.5420210748370089,1,0.925999418556223,0.125,-0.05099941855622303,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.925999418556223,0.03125,0.04275058144377697,0.45338478772534285,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.3,0,joint,1,1,two-error inequality,0,,,0.5420210748370089,1,0.925999418556223,0.03125,0.04275058144377697,0.45338478772534285,-0.43021307162127975,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.925999418556223,0.25,-0.17599941855622303,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.3,0,joint,1,1,abstain: theta <= 0,0,,,0.5420210748370089,4,0.925999418556223,0.25,-0.17599941855622303,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.925999418556223,0.5,-0.42599941855622303,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.3,0,joint,1,1,abstain: theta <= 0,0,,,0.5420210748370089,8,0.925999418556223,0.5,-0.42599941855622303,,,0,0,0
+raw,32,4294967296,4294967296,4294967296,,,0.5,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,32,4294967296,4294967296,4294967296,,,0.5,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.5596355208759815,0.5420210748370089,,,,,,,1,0,1
+raw,32,4294967296,4294967296,4294967296,,,0.5,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,32,4294967296,4294967296,4294967296,,,0.5,0,joint,1,1,restricted rank plus correlation,1,0.0,0.5596355208759815,0.5420210748370089,,,,,,,1,0,1
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,1.3219280948873624,0.0,-0.3219280948873624,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,0,8,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.5420210748370089,0,1.3219280948873624,0.0,-0.3219280948873624,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,1.3219280948873624,0.125,-0.4469280948873624,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,7,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.5420210748370089,1,1.3219280948873624,0.125,-0.4469280948873624,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,1.3219280948873624,0.03125,-0.3531780948873624,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,1,31,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.5420210748370089,1,1.3219280948873624,0.03125,-0.3531780948873624,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,1.3219280948873624,0.25,-0.5719280948873624,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,4,12,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.5420210748370089,4,1.3219280948873624,0.25,-0.5719280948873624,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,0.5420210748370089,,,,,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,1.3219280948873624,0.5,-0.8219280948873624,,,0,0,0
+wrapped,32,4294967296,4294967296,4294967296,8,8,0.5,0,joint,1,1,abstain: theta <= 0,0,,,0.5420210748370089,8,1.3219280948873624,0.5,-0.8219280948873624,,,0,0,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.0,1,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.0,1,geometry,1,0,restricted rank plus correlation,1,0.0,0.7729978979790296,1.3130316122555132,,,,,,,1,0,1
+raw,48,281474976710656,281474976710656,281474976710656,,,0.0,1,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.0,1,joint,1,1,restricted rank plus correlation,1,0.0,0.7729978979790296,1.3130316122555132,,,,,,,1,0,1
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.0,1,joint,1,1,two-error inequality,1,,,1.3130316122555132,0,0.0,0.0,1.0,-0.0,1.3130316122555132,1,1,1
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.0,1,joint,1,1,two-error inequality,1,,,1.3130316122555132,0,0.0,0.0,1.0,-0.0,1.3130316122555132,1,1,1
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.0,1,joint,1,1,two-error inequality,1,,,1.3130316122555132,0,0.0,0.0,1.0,-0.0,1.3130316122555132,1,1,1
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.0,1,joint,1,1,two-error inequality,1,,,1.3130316122555132,0,0.0,0.0,1.0,-0.0,1.3130316122555132,1,1,1
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.0,1,joint,1,1,two-error inequality,1,,,1.3130316122555132,0,0.0,0.0,1.0,-0.0,1.3130316122555132,1,1,1
+raw,48,281474976710656,281474976710656,281474976710656,,,0.004,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.004,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.7729978979790296,1.3130316122555132,,,,,,,1,0,1
+raw,48,281474976710656,281474976710656,281474976710656,,,0.004,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.004,0,joint,1,1,restricted rank plus correlation,1,0.0,0.7729978979790296,1.3130316122555132,,,,,,,1,0,1
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.017209290032223084,0.0,0.982790709967777,0.12547083307842616,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.004,0,joint,1,1,two-error inequality,1,,,1.3130316122555132,0,0.017209290032223084,0.0,0.982790709967777,0.12547083307842616,1.1649644373403045,1,1,1
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.017209290032223084,0.125,0.857790709967777,0.6656890916842729,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.004,0,joint,1,1,two-error inequality,1,,,1.3130316122555132,1,0.017209290032223084,0.125,0.857790709967777,0.6656890916842729,0.4606172272025185,1,1,1
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.017209290032223084,0.03125,0.951540709967777,0.32529793558318437,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.004,0,joint,1,1,two-error inequality,1,,,1.3130316122555132,1,0.017209290032223084,0.03125,0.951540709967777,0.32529793558318437,0.9241050969525615,1,1,1
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.017209290032223084,0.25,0.732790709967777,0.9295342776379911,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.004,0,joint,1,1,two-error inequality,1,,,1.3130316122555132,4,0.017209290032223084,0.25,0.732790709967777,0.9295342776379911,0.03264308971686125,1,1,1
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.017209290032223084,0.5,0.48279070996777695,1.1080441570294992,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.004,0,joint,1,1,two-error inequality,0,,,1.3130316122555132,8,0.017209290032223084,0.5,0.48279070996777695,1.1080441570294992,-0.4741246927385252,0,0,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.01,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.01,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.7729978979790296,1.3130316122555132,,,,,,,1,0,1
+raw,48,281474976710656,281474976710656,281474976710656,,,0.01,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.01,0,joint,1,1,restricted rank plus correlation,1,0.0,0.7729978979790296,1.3130316122555132,,,,,,,1,0,1
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.04264433740849369,0.0,0.9573556625915063,0.25428770739117906,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.01,0,joint,1,1,two-error inequality,1,,,1.3130316122555132,0,0.04264433740849369,0.0,0.9573556625915063,0.25428770739117906,1.0027505417632916,1,1,1
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.04264433740849369,0.125,0.8323556625915063,0.7894436174233173,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.01,0,joint,1,1,two-error inequality,1,,,1.3130316122555132,1,0.04264433740849369,0.125,0.8323556625915063,0.7894436174233173,0.30346568019921416,1,1,1
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.04264433740849369,0.03125,0.9261056625915063,0.45291318402163255,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.01,0,joint,1,1,two-error inequality,1,,,1.3130316122555132,1,0.04264433740849369,0.03125,0.9261056625915063,0.45291318402163255,0.7630928272498534,1,1,1
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.04264433740849369,0.25,0.7073556625915063,1.047414495400544,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.01,0,joint,1,1,two-error inequality,0,,,1.3130316122555132,4,0.04264433740849369,0.25,0.7073556625915063,1.047414495400544,-0.11863414930995164,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.04264433740849369,0.5,0.4573556625915063,1.210272684910168,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.01,0,joint,1,1,two-error inequality,0,,,1.3130316122555132,8,0.04264433740849369,0.5,0.4573556625915063,1.210272684910168,-0.609750241883454,0,0,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.02,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.02,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.7729978979790296,1.3130316122555132,,,,,,,1,0,1
+raw,48,281474976710656,281474976710656,281474976710656,,,0.02,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.02,0,joint,1,1,restricted rank plus correlation,1,0.0,0.7729978979790296,1.3130316122555132,,,,,,,1,0,1
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.08406426478847448,0.0,0.9159357352115255,0.4163404259657279,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.02,0,joint,1,1,two-error inequality,1,,,1.3130316122555132,0,0.08406426478847448,0.0,0.9159357352115255,0.4163404259657279,0.7863121491615002,1,1,1
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.08406426478847448,0.125,0.7909357352115255,0.9429351542262212,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.02,0,joint,1,1,two-error inequality,1,,,1.3130316122555132,1,0.08406426478847448,0.125,0.7909357352115255,0.9429351542262212,0.09558846936906784,1,1,1
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.08406426478847448,0.03125,0.8846857352115255,0.6129378490417596,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.02,0,joint,1,1,two-error inequality,1,,,1.3130316122555132,1,0.08406426478847448,0.03125,0.8846857352115255,0.6129378490417596,0.5486824882024837,1,1,1
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.08406426478847448,0.25,0.6659357352115255,1.1909094804232145,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.02,0,joint,1,1,two-error inequality,0,,,1.3130316122555132,4,0.08406426478847448,0.25,0.6659357352115255,1.1909094804232145,-0.3165148083598647,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.08406426478847448,0.5,0.4159357352115255,1.3267028444433637,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.02,0,joint,1,1,two-error inequality,0,,,1.3130316122555132,8,0.08406426478847448,0.5,0.4159357352115255,1.3267028444433637,-0.7805660754438921,0,0,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.1,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.1,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.7729978979790296,1.3130316122555132,,,,,,,1,0,1
+raw,48,281474976710656,281474976710656,281474976710656,,,0.1,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.1,0,joint,1,1,restricted rank plus correlation,1,0.0,0.7729978979790296,1.3130316122555132,,,,,,,1,0,1
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.37851162325372983,0.0,0.6214883767462702,0.9569840421498861,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.1,0,joint,1,1,two-error inequality,0,,,1.3130316122555132,0,0.37851162325372983,0.0,0.6214883767462702,0.9569840421498861,-0.1409501568326691,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.37851162325372983,0.125,0.4964883767462702,1.407055038086822,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.1,0,joint,1,1,two-error inequality,0,,,1.3130316122555132,1,0.37851162325372983,0.125,0.4964883767462702,1.407055038086822,-0.7551501043015443,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.37851162325372983,0.03125,0.5902383767462702,1.1357215262150666,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.1,0,joint,1,1,two-error inequality,0,,,1.3130316122555132,1,0.37851162325372983,0.03125,0.5902383767462702,1.1357215262150666,-0.36071987878083434,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.37851162325372983,0.25,0.3714883767462702,1.5612306821901911,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.1,0,joint,1,1,two-error inequality,0,,,1.3130316122555132,4,0.37851162325372983,0.25,0.3714883767462702,1.5612306821901911,-1.0734546999368524,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.37851162325372983,0.5,0.12148837674627022,1.3999777856940119,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.1,0,joint,1,1,two-error inequality,0,,,1.3130316122555132,8,0.37851162325372983,0.5,0.12148837674627022,1.3999777856940119,-1.2404597065045515,0,0,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.3,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.3,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.7729978979790296,1.3130316122555132,,,,,,,1,0,1
+raw,48,281474976710656,281474976710656,281474976710656,,,0.3,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.3,0,joint,1,1,restricted rank plus correlation,1,0.0,0.7729978979790296,1.3130316122555132,,,,,,,1,0,1
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.925999418556223,0.0,0.07400058144377697,0.3806787323068834,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.3,0,joint,1,1,two-error inequality,0,,,1.3130316122555132,0,0.925999418556223,0.0,0.07400058144377697,0.3806787323068834,-0.2835136295459155,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.925999418556223,0.125,-0.05099941855622303,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.3,0,joint,1,1,abstain: theta <= 0,0,,,1.3130316122555132,1,0.925999418556223,0.125,-0.05099941855622303,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.925999418556223,0.03125,0.04275058144377697,0.45338478772534285,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.3,0,joint,1,1,two-error inequality,0,,,1.3130316122555132,1,0.925999418556223,0.03125,0.04275058144377697,0.45338478772534285,-0.3972519228473598,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.925999418556223,0.25,-0.17599941855622303,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.3,0,joint,1,1,abstain: theta <= 0,0,,,1.3130316122555132,4,0.925999418556223,0.25,-0.17599941855622303,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.925999418556223,0.5,-0.42599941855622303,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.3,0,joint,1,1,abstain: theta <= 0,0,,,1.3130316122555132,8,0.925999418556223,0.5,-0.42599941855622303,,,0,0,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.5,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.5,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.7729978979790296,1.3130316122555132,,,,,,,1,0,1
+raw,48,281474976710656,281474976710656,281474976710656,,,0.5,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,48,281474976710656,281474976710656,281474976710656,,,0.5,0,joint,1,1,restricted rank plus correlation,1,0.0,0.7729978979790296,1.3130316122555132,,,,,,,1,0,1
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,1.3219280948873624,0.0,-0.3219280948873624,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,0,8,0.5,0,joint,1,1,abstain: theta <= 0,0,,,1.3130316122555132,0,1.3219280948873624,0.0,-0.3219280948873624,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,1.3219280948873624,0.125,-0.4469280948873624,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,7,0.5,0,joint,1,1,abstain: theta <= 0,0,,,1.3130316122555132,1,1.3219280948873624,0.125,-0.4469280948873624,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,1.3219280948873624,0.03125,-0.3531780948873624,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,1,31,0.5,0,joint,1,1,abstain: theta <= 0,0,,,1.3130316122555132,1,1.3219280948873624,0.03125,-0.3531780948873624,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,1.3219280948873624,0.25,-0.5719280948873624,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,4,12,0.5,0,joint,1,1,abstain: theta <= 0,0,,,1.3130316122555132,4,1.3219280948873624,0.25,-0.5719280948873624,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,1.3130316122555132,,,,,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,1.3219280948873624,0.5,-0.8219280948873624,,,0,0,0
+wrapped,48,281474976710656,281474976710656,281474976710656,8,8,0.5,0,joint,1,1,abstain: theta <= 0,0,,,1.3130316122555132,8,1.3219280948873624,0.5,-0.8219280948873624,,,0,0,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.0,1,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.0,1,geometry,1,0,restricted rank plus correlation,1,0.0,0.8741552082047175,2.084042149674018,,,,,,,1,0,1
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.0,1,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.0,1,joint,1,1,restricted rank plus correlation,1,0.0,0.8741552082047175,2.084042149674018,,,,,,,1,0,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.0,1,joint,1,1,two-error inequality,1,,,2.084042149674018,0,0.0,0.0,1.0,-0.0,2.084042149674018,1,1,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.0,1,joint,1,1,two-error inequality,1,,,2.084042149674018,0,0.0,0.0,1.0,-0.0,2.084042149674018,1,1,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.0,1,joint,1,1,two-error inequality,1,,,2.084042149674018,0,0.0,0.0,1.0,-0.0,2.084042149674018,1,1,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.0,1,joint,1,1,two-error inequality,1,,,2.084042149674018,0,0.0,0.0,1.0,-0.0,2.084042149674018,1,1,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.0,1,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.0,1,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.0,1,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.0,0.0,1.0,-0.0,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.0,1,joint,1,1,two-error inequality,1,,,2.084042149674018,0,0.0,0.0,1.0,-0.0,2.084042149674018,1,1,1
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.004,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.004,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.8741552082047175,2.084042149674018,,,,,,,1,0,1
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.004,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.004,0,joint,1,1,restricted rank plus correlation,1,0.0,0.8741552082047175,2.084042149674018,,,,,,,1,0,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.017209290032223084,0.0,0.982790709967777,0.12547083307842616,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.004,0,joint,1,1,two-error inequality,1,,,2.084042149674018,0,0.017209290032223084,0.0,0.982790709967777,0.12547083307842616,1.922706430802474,1,1,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.017209290032223084,0.125,0.857790709967777,0.6656890916842729,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.004,0,joint,1,1,two-error inequality,1,,,2.084042149674018,1,0.017209290032223084,0.125,0.857790709967777,0.6656890916842729,1.1219829034873747,1,1,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.017209290032223084,0.03125,0.951540709967777,0.32529793558318437,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.004,0,joint,1,1,two-error inequality,1,,,2.084042149674018,1,0.017209290032223084,0.03125,0.951540709967777,0.32529793558318437,1.6577530111204026,1,1,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.017209290032223084,0.25,0.732790709967777,0.9295342776379911,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.004,0,joint,1,1,two-error inequality,1,,,2.084042149674018,4,0.017209290032223084,0.25,0.732790709967777,0.9295342776379911,0.5976324488244045,1,1,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.004,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.004,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.004,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.017209290032223084,0.5,0.48279070996777695,1.1080441570294992,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.004,0,joint,1,1,two-error inequality,0,,,2.084042149674018,8,0.017209290032223084,0.5,0.48279070996777695,1.1080441570294992,-0.10188796798560817,0,0,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.01,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.01,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.8741552082047175,2.084042149674018,,,,,,,1,0,1
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.01,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.01,0,joint,1,1,restricted rank plus correlation,1,0.0,0.8741552082047175,2.084042149674018,,,,,,,1,0,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.04264433740849369,0.0,0.9573556625915063,0.25428770739117906,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.01,0,joint,1,1,two-error inequality,1,,,2.084042149674018,0,0.04264433740849369,0.0,0.9573556625915063,0.25428770739117906,1.7408818456786173,1,1,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.04264433740849369,0.125,0.8323556625915063,0.7894436174233173,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.01,0,joint,1,1,two-error inequality,1,,,2.084042149674018,1,0.04264433740849369,0.125,0.8323556625915063,0.7894436174233173,0.945220666937227,1,1,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.04264433740849369,0.03125,0.9261056625915063,0.45291318402163255,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.01,0,joint,1,1,two-error inequality,1,,,2.084042149674018,1,0.04264433740849369,0.03125,0.9261056625915063,0.45291318402163255,1.4771300518708508,1,1,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.04264433740849369,0.25,0.7073556625915063,1.047414495400544,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.01,0,joint,1,1,two-error inequality,1,,,2.084042149674018,4,0.04264433740849369,0.25,0.7073556625915063,1.047414495400544,0.42674452025074805,1,1,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.01,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.01,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.01,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.04264433740849369,0.5,0.4573556625915063,1.210272684910168,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.01,0,joint,1,1,two-error inequality,0,,,2.084042149674018,8,0.04264433740849369,0.5,0.4573556625915063,1.210272684910168,-0.25712420667738045,0,0,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.02,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.02,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.8741552082047175,2.084042149674018,,,,,,,1,0,1
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.02,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.02,0,joint,1,1,restricted rank plus correlation,1,0.0,0.8741552082047175,2.084042149674018,,,,,,,1,0,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.08406426478847448,0.0,0.9159357352115255,0.4163404259657279,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.02,0,joint,1,1,two-error inequality,1,,,2.084042149674018,0,0.08406426478847448,0.0,0.9159357352115255,0.4163404259657279,1.4925082526077516,1,1,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.08406426478847448,0.125,0.7909357352115255,0.9429351542262212,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.02,0,joint,1,1,two-error inequality,1,,,2.084042149674018,1,0.08406426478847448,0.125,0.7909357352115255,0.9429351542262212,0.7054082556380061,1,1,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.08406426478847448,0.03125,0.8846857352115255,0.6129378490417596,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.02,0,joint,1,1,two-error inequality,1,,,2.084042149674018,1,0.08406426478847448,0.03125,0.8846857352115255,0.6129378490417596,1.2307845123544068,1,1,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.08406426478847448,0.25,0.6659357352115255,1.1909094804232145,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.02,0,joint,1,1,two-error inequality,1,,,2.084042149674018,4,0.08406426478847448,0.25,0.6659357352115255,1.1909094804232145,0.19692866073176063,1,1,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.02,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.02,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.02,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.08406426478847448,0.5,0.4159357352115255,1.3267028444433637,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.02,0,joint,1,1,two-error inequality,0,,,2.084042149674018,8,0.08406426478847448,0.5,0.4159357352115255,1.3267028444433637,-0.4598752407068931,0,0,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.1,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.1,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.8741552082047175,2.084042149674018,,,,,,,1,0,1
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.1,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.1,0,joint,1,1,restricted rank plus correlation,1,0.0,0.8741552082047175,2.084042149674018,,,,,,,1,0,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.37851162325372983,0.0,0.6214883767462702,0.9569840421498861,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.1,0,joint,1,1,two-error inequality,1,,,2.084042149674018,0,0.37851162325372983,0.0,0.6214883767462702,0.9569840421498861,0.33822393052182687,1,1,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.37851162325372983,0.125,0.4964883767462702,1.407055038086822,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.1,0,joint,1,1,two-error inequality,0,,,2.084042149674018,1,0.37851162325372983,0.125,0.4964883767462702,1.407055038086822,-0.37235233412436153,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.37851162325372983,0.03125,0.5902383767462702,1.1357215262150666,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.1,0,joint,1,1,two-error inequality,1,,,2.084042149674018,1,0.37851162325372983,0.03125,0.5902383767462702,1.1357215262150666,0.09436012927933324,1,1,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.37851162325372983,0.25,0.3714883767462702,1.5612306821901911,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.1,0,joint,1,1,two-error inequality,0,,,2.084042149674018,4,0.37851162325372983,0.25,0.3714883767462702,1.5612306821901911,-0.7870332469369827,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.1,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.1,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.1,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.37851162325372983,0.5,0.12148837674627022,1.3999777856940119,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.1,0,joint,1,1,two-error inequality,0,,,2.084042149674018,8,0.37851162325372983,0.5,0.12148837674627022,1.3999777856940119,-1.146790887859308,0,0,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.3,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.3,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.8741552082047175,2.084042149674018,,,,,,,1,0,1
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.3,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.3,0,joint,1,1,restricted rank plus correlation,1,0.0,0.8741552082047175,2.084042149674018,,,,,,,1,0,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,0.925999418556223,0.0,0.07400058144377697,0.3806787323068834,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.3,0,joint,1,1,two-error inequality,0,,,2.084042149674018,0,0.925999418556223,0.0,0.07400058144377697,0.3806787323068834,-0.22645840147766724,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.925999418556223,0.125,-0.05099941855622303,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.3,0,joint,1,1,abstain: theta <= 0,0,,,2.084042149674018,1,0.925999418556223,0.125,-0.05099941855622303,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,0.925999418556223,0.03125,0.04275058144377697,0.45338478772534285,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.3,0,joint,1,1,two-error inequality,0,,,2.084042149674018,1,0.925999418556223,0.03125,0.04275058144377697,0.45338478772534285,-0.36429077407343974,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,0.925999418556223,0.25,-0.17599941855622303,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.3,0,joint,1,1,abstain: theta <= 0,0,,,2.084042149674018,4,0.925999418556223,0.25,-0.17599941855622303,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.3,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.3,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.3,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,0.925999418556223,0.5,-0.42599941855622303,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.3,0,joint,1,1,abstain: theta <= 0,0,,,2.084042149674018,8,0.925999418556223,0.5,-0.42599941855622303,,,0,0,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.5,0,off,0,0,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.5,0,geometry,1,0,restricted rank plus correlation,1,0.0,0.8741552082047175,2.084042149674018,,,,,,,1,0,1
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.5,0,arithmetic,0,1,restricted rank,0,0.0,,,,,,,,,0,1,0
+raw,64,18446744073709551616,18446744073709551616,18446744073709551616,,,0.5,0,joint,1,1,restricted rank plus correlation,1,0.0,0.8741552082047175,2.084042149674018,,,,,,,1,0,1
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,0,1.3219280948873624,0.0,-0.3219280948873624,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,0,8,0.5,0,joint,1,1,abstain: theta <= 0,0,,,2.084042149674018,0,1.3219280948873624,0.0,-0.3219280948873624,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,1.3219280948873624,0.125,-0.4469280948873624,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,7,0.5,0,joint,1,1,abstain: theta <= 0,0,,,2.084042149674018,1,1.3219280948873624,0.125,-0.4469280948873624,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,1,1.3219280948873624,0.03125,-0.3531780948873624,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,1,31,0.5,0,joint,1,1,abstain: theta <= 0,0,,,2.084042149674018,1,1.3219280948873624,0.03125,-0.3531780948873624,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,4,1.3219280948873624,0.25,-0.5719280948873624,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,4,12,0.5,0,joint,1,1,abstain: theta <= 0,0,,,2.084042149674018,4,1.3219280948873624,0.25,-0.5719280948873624,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.5,0,off,0,0,abstain: modular lifts allowed,0,,,,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.5,0,geometry,1,0,abstain: modular lifts allowed,0,,,2.084042149674018,,,,,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.5,0,arithmetic,0,1,abstain: no geometric gap supplied,0,,,,8,1.3219280948873624,0.5,-0.8219280948873624,,,0,0,0
+wrapped,64,18446744073709551616,18446744073709551616,18446744073709551616,8,8,0.5,0,joint,1,1,abstain: theta <= 0,0,,,2.084042149674018,8,1.3219280948873624,0.5,-0.8219280948873624,,,0,0,0

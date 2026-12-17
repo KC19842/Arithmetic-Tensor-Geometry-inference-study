@@ -1,0 +1,23 @@
+{
+  "primary": {
+    "timed_streams": 8100,
+    "summary_rows": 540,
+    "contrasts": 765,
+    "changed": 0,
+    "max_relative_l2": 2.0697276970857212e-07
+  },
+  "repeat": {
+    "timed_streams": 8100,
+    "summary_rows": 540,
+    "contrasts": 765,
+    "changed": 0,
+    "max_relative_l2": 2.1955499046664157e-07
+  },
+  "reuse": {
+    "timed_streams": 1920,
+    "summary_rows": 128,
+    "contrasts": 72,
+    "changed": 0,
+    "max_relative_l2": 1.3119722952805595e-07
+  }
+}

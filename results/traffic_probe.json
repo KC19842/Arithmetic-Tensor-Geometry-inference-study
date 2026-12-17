@@ -1,0 +1,33 @@
+{
+  "time": "2026-12-16T22:35:41-05:00",
+  "torch": "2.15.0+cu132",
+  "cuda": "13.2",
+  "ncu": null,
+  "nsys": null,
+  "hardware_dram_bytes": null,
+  "calls": [
+    {
+      "api": "cuptiProfilerInitialize",
+      "result": 0,
+      "description": "CUPTI_SUCCESS"
+    },
+    {
+      "api": "cuptiProfilerGetCounterAvailability",
+      "result": 0,
+      "description": "CUPTI_SUCCESS"
+    },
+    {
+      "api": "cuptiProfilerGetCounterAvailability",
+      "result": 35,
+      "description": "CUPTI_ERROR_INSUFFICIENT_PRIVILEGES"
+    },
+    {
+      "api": "cuptiProfilerDeInitialize",
+      "result": 0,
+      "description": "CUPTI_SUCCESS"
+    }
+  ],
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "cupti": "cupti64_2026.1.2.dll",
+  "status": "cuptiProfilerGetCounterAvailability returned 35 (CUPTI_ERROR_INSUFFICIENT_PRIVILEGES)"
+}

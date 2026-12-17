@@ -1,0 +1,37 @@
+run,case,wire_static,volume_static,same_static,wire_list,volume_list,same_list,wire_winner,volume_winner,same_winner,heldout_volume_over_wire
+fp32,Wide intermediate,(A(BC)),(A(BC)),1,(A(BC)) ((AB)C),(A(BC)) ((AB)C),1,(A(BC)),(A(BC)),1,1.0
+fp32,Reverse control,((AB)C),((AB)C),1,((AB)C) (A(BC)),((AB)C) (A(BC)),1,((AB)C),((AB)C),1,1.0
+fp32,Square control,(A(BC)),(A(BC)),1,((AB)C) (A(BC)),((AB)C) (A(BC)),1,((AB)C),((AB)C),1,1.0
+fp32,Traffic trade-off,(A(BC)),(A(BC)),1,((AB)C) (A(BC)),((AB)C) (A(BC)),1,((AB)C),((AB)C),1,1.0
+fp32,Four projections,(A(B(CD))),((AB)(CD)),0,((AB)(CD)) (A(B(CD))),((AB)(CD)) (A(B(CD))),1,((AB)(CD)),((AB)(CD)),1,1.0
+fp32,Five projections,((((AB)C)D)E),((AB)((CD)E)),0,((AB)((CD)E)) ((((AB)C)D)E),((AB)((CD)E)) (((AB)(CD))E),0,((AB)((CD)E)),((AB)((CD)E)),1,1.0
+fp32,"Five projections, reversed",(A(B(C(DE)))),((A(BC))(DE)),0,((A(BC))(DE)) (A(B(C(DE)))),((A(BC))(DE)) (A((BC)(DE))),0,((A(BC))(DE)),((A(BC))(DE)),1,1.0
+fp32,Branching chain,(A(B(C(DE)))),(A(B(C(DE)))),1,((AB)((CD)E)) (A(B((CD)E))),((AB)((CD)E)) ((AB)(C(DE))),0,((AB)((CD)E)),((AB)((CD)E)),1,1.0
+fp32,Batched linear attention,(A(BC)),(A(BC)),1,(A(BC)) ((AB)C),(A(BC)) ((AB)C),1,(A(BC)),(A(BC)),1,1.0
+repeat1730,Wide intermediate,(A(BC)),(A(BC)),1,(A(BC)) ((AB)C),(A(BC)) ((AB)C),1,(A(BC)),(A(BC)),1,1.0
+repeat1730,Reverse control,((AB)C),((AB)C),1,((AB)C) (A(BC)),((AB)C) (A(BC)),1,((AB)C),((AB)C),1,1.0
+repeat1730,Square control,(A(BC)),(A(BC)),1,((AB)C) (A(BC)),((AB)C) (A(BC)),1,((AB)C),((AB)C),1,1.0
+repeat1730,Traffic trade-off,(A(BC)),(A(BC)),1,((AB)C) (A(BC)),((AB)C) (A(BC)),1,((AB)C),((AB)C),1,1.0
+repeat1730,Four projections,(A(B(CD))),((AB)(CD)),0,((AB)(CD)) (A(B(CD))),((AB)(CD)) (A(B(CD))),1,((AB)(CD)),((AB)(CD)),1,1.0
+repeat1730,Five projections,((((AB)C)D)E),((AB)((CD)E)),0,((AB)((CD)E)) ((((AB)C)D)E),((AB)((CD)E)) (((AB)(CD))E),0,((AB)((CD)E)),((AB)((CD)E)),1,1.0
+repeat1730,"Five projections, reversed",(A(B(C(DE)))),((A(BC))(DE)),0,((A(BC))(DE)) (A(B(C(DE)))),((A(BC))(DE)) (A((BC)(DE))),0,((A(BC))(DE)),((A(BC))(DE)),1,1.0
+repeat1730,Branching chain,(A(B(C(DE)))),(A(B(C(DE)))),1,((AB)((CD)E)) (A(B((CD)E))),((AB)((CD)E)) ((AB)(C(DE))),0,((AB)((CD)E)),((AB)((CD)E)),1,1.0
+repeat1730,Batched linear attention,(A(BC)),(A(BC)),1,(A(BC)) ((AB)C),(A(BC)) ((AB)C),1,(A(BC)),(A(BC)),1,1.0
+repeat1731,Wide intermediate,(A(BC)),(A(BC)),1,(A(BC)) ((AB)C),(A(BC)) ((AB)C),1,(A(BC)),(A(BC)),1,1.0
+repeat1731,Reverse control,((AB)C),((AB)C),1,((AB)C) (A(BC)),((AB)C) (A(BC)),1,((AB)C),((AB)C),1,1.0
+repeat1731,Square control,(A(BC)),(A(BC)),1,((AB)C) (A(BC)),((AB)C) (A(BC)),1,((AB)C),((AB)C),1,1.0
+repeat1731,Traffic trade-off,(A(BC)),(A(BC)),1,((AB)C) (A(BC)),((AB)C) (A(BC)),1,((AB)C),((AB)C),1,1.0
+repeat1731,Four projections,(A(B(CD))),((AB)(CD)),0,((AB)(CD)) (A(B(CD))),((AB)(CD)) (A(B(CD))),1,((AB)(CD)),((AB)(CD)),1,1.0
+repeat1731,Five projections,((((AB)C)D)E),((AB)((CD)E)),0,((AB)((CD)E)) ((((AB)C)D)E),((AB)((CD)E)) (((AB)(CD))E),0,((AB)((CD)E)),((AB)((CD)E)),1,1.0
+repeat1731,"Five projections, reversed",(A(B(C(DE)))),((A(BC))(DE)),0,((A(BC))(DE)) (A(B(C(DE)))),((A(BC))(DE)) (A((BC)(DE))),0,((A(BC))(DE)),((A(BC))(DE)),1,1.0
+repeat1731,Branching chain,(A(B(C(DE)))),(A(B(C(DE)))),1,((AB)((CD)E)) (A(B((CD)E))),((AB)((CD)E)) ((AB)(C(DE))),0,((AB)((CD)E)),((AB)((CD)E)),1,1.0
+repeat1731,Batched linear attention,(A(BC)),(A(BC)),1,(A(BC)) ((AB)C),(A(BC)) ((AB)C),1,(A(BC)),(A(BC)),1,1.0
+fp16,Wide intermediate,(A(BC)),(A(BC)),1,(A(BC)) ((AB)C),(A(BC)) ((AB)C),1,(A(BC)),(A(BC)),1,1.0
+fp16,Reverse control,((AB)C),((AB)C),1,((AB)C) (A(BC)),((AB)C) (A(BC)),1,((AB)C),((AB)C),1,1.0
+fp16,Square control,(A(BC)),(A(BC)),1,((AB)C) (A(BC)),((AB)C) (A(BC)),1,((AB)C),((AB)C),1,1.0
+fp16,Traffic trade-off,(A(BC)),(A(BC)),1,((AB)C) (A(BC)),((AB)C) (A(BC)),1,(A(BC)),(A(BC)),1,1.0
+fp16,Four projections,(A(B(CD))),((AB)(CD)),0,((AB)(CD)) (A(B(CD))),((AB)(CD)) (A(B(CD))),1,((AB)(CD)),((AB)(CD)),1,1.0
+fp16,Five projections,((((AB)C)D)E),((AB)((CD)E)),0,((AB)((CD)E)) ((((AB)C)D)E),((AB)((CD)E)) (((AB)(CD))E),0,((AB)((CD)E)),(((AB)(CD))E),0,0.7652228664099048
+fp16,"Five projections, reversed",(A(B(C(DE)))),((A(BC))(DE)),0,((A(BC))(DE)) (A(B(C(DE)))),((A(BC))(DE)) (A((BC)(DE))),0,((A(BC))(DE)),((A(BC))(DE)),1,1.0
+fp16,Branching chain,(A(B(C(DE)))),(A(B(C(DE)))),1,((AB)((CD)E)) (A(B((CD)E))),((AB)((CD)E)) ((AB)(C(DE))),0,((AB)((CD)E)),((AB)((CD)E)),1,1.0
+fp16,Batched linear attention,(A(BC)),(A(BC)),1,(A(BC)) ((AB)C),(A(BC)) ((AB)C),1,(A(BC)),(A(BC)),1,1.0

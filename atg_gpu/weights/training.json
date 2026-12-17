@@ -1,0 +1,36 @@
+{
+  "conv": {
+    "seed": 1984,
+    "epochs": 5,
+    "train_count": 59000,
+    "validation_count": 1000,
+    "validation_correct": [
+      988,
+      985,
+      988,
+      992,
+      992
+    ],
+    "seconds": 4.747695900005056,
+    "batch_size": 256,
+    "torch": "2.15.0+cu132",
+    "device": "cuda:0"
+  },
+  "mlp": {
+    "seed": 1985,
+    "epochs": 5,
+    "train_count": 59000,
+    "validation_count": 1000,
+    "validation_correct": [
+      973,
+      977,
+      979,
+      978,
+      982
+    ],
+    "seconds": 1.8256366999994498,
+    "batch_size": 256,
+    "torch": "2.15.0+cu132",
+    "device": "cuda:0"
+  }
+}

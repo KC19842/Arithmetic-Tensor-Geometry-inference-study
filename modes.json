@@ -1,0 +1,17 @@
+{
+  "seed": 2927,
+  "train": 59000,
+  "validation": 1000,
+  "correct": [
+    961,
+    973,
+    975,
+    981,
+    980,
+    984
+  ],
+  "batch": 256,
+  "epochs": 6,
+  "torch": "2.15.0+cu132",
+  "sha256": "d789f05fe543bfd1ddbf3d485d923a185c3be84c1a58fa68f2ce88d3224d7fdb"
+}
