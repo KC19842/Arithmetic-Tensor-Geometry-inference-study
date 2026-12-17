@@ -1,0 +1,14 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "system": "Windows",
+  "python": "3.15.3",
+  "numpy": "2.5.5",
+  "torch": "2.15.0+cu132",
+  "cuda": "13.2",
+  "compile_and_load_ms": 125.616,
+  "warmups": 5,
+  "trials": 21,
+  "unroll": 64,
+  "order_seed": 2157,
+  "model_sha256": "e6e6bd94289a2863894818bac80a145ce6be64a58499364a1775929d93f4f37d"
+}

@@ -1,12 +1,24 @@
 # Arithmetic tensor geometry for repeated inference
 
-**Can arithmetic tensor geometry (ATG) save GPU work after conventional optimizations?** A bound reduced calibration work on one synthetic panel. We have yet to demonstrate an ATG-specific inference gain. Our latest study separates savings from modular arithmetic, factor representation and conventional GPU kernels.
+**Can arithmetic tensor geometry (ATG) save GPU work after conventional optimizations?** A bound reduced calibration work on one synthetic panel. We have yet to demonstrate an ATG-specific inference gain. The latest experiment tests a learned score whose values cannot be recovered from equality flags alone.
 
-[V4 factor study](majority/README.md) · [Working model](retrieval/README.md) · [Calibration study](calibration/README.md) · [Original inference](RESULTS.md) · [Versions and legacy snapshots](VERSIONS.md)
+[V5 learned scores](scores/README.md) · [V4 factors](majority/README.md) · [Working model](retrieval/README.md) · [Calibration study](calibration/README.md) · [Original inference](RESULTS.md) · [Versions and legacy snapshots](VERSIONS.md)
+
+## V5 · Learned scores for handwritten pairs
+
+We learned three small similarity tables and tested a score that rewards digit matches in the original order and penalizes swaps. Packing the tables into four bits per entry preserved every tested full-precision score. For 65,536 held-out queries with 24-bit codes, the resident CUDA kernel ran **2.37× faster** in the first comparison and **2.38× faster** in a second run. Gains were smaller for 21-bit and 27-bit codes. This is a conventional storage optimization measured on one RTX 4060 Laptop GPU.
+
+For a separate two-bank representation problem, the geometric bound excluded **31 additional cases out of 108** at 26-bit output precision beyond the basic rank control. All require the complete code space. The extra exclusions disappeared on the observed test catalogs and under the tested feature-rank limits. The ordinary no-wrap geometry also covered those 31 cases when modular lifts were forbidden.
+
+![V5 mathematical exclusions and direct CUDA timings](scores/results/overview.svg)
+
+[Report and limitations](scores/README.md) · [Derivation](scores/THEORY.md) · [Reproduction](scores/METHOD.md) · [Raw results](scores/results)
+
+Run `python -B scores/verify.py` with NumPy to replay the decisions, expected GPU outputs and paired timing analysis offline.
 
 ## V4 · Exact modular factors
 
-The new construction allows many active channels per pair. At 21 bits and modulus 128, each bank needs **26,500,051,729 logical channels** for the specified split. That is 41.49× fewer than the V3 exact construction. This is a mathematical comparison. The dense GPU measurements use smaller fields.
+The V4 construction allows many active channels per pair. At 21 bits and modulus 128, each bank needs **26,500,051,729 logical channels** for the specified split. That is 41.49× fewer than the V3 exact construction. This is a mathematical comparison. The dense GPU measurements use smaller fields.
 
 On broad 7-bit parity inputs, reducing both banks from 1,156 to 576 channels gave **1.15–1.23×** faster dense lookups when both methods used packed bits. Direct equality remained faster. The factor savings come from conventional modular algebra. The ATG screen did not select these factors.
 

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 496" width="1040" height="496">
+<rect width="1040" height="496" fill="#fafbfc"/>
+<style>text{font-family:Arial,sans-serif;fill:#182f43;font-size:15px}.title{font-size:21px;font-weight:bold}.note{font-size:14px;fill:#486074}</style>
+<text x="32" y="42" class="title" text-anchor="start">Which total widths can be ruled out?</text>
+<text x="32" y="71" class="note" text-anchor="start">Full code space, exact 26-bit score. Each cell tests K / d.</text>
+<text x="33" y="173" class="" text-anchor="start">21 bits</text>
+<rect x="97" y="145" width="42" height="46" rx="3" fill="#425f81"/>
+<text x="118" y="130" class="" text-anchor="middle">0.5</text>
+<rect x="144" y="145" width="42" height="46" rx="3" fill="#007c73"/>
+<text x="165" y="130" class="" text-anchor="middle">1</text>
+<rect x="191" y="145" width="42" height="46" rx="3" fill="#007c73"/>
+<text x="212" y="130" class="" text-anchor="middle">1.5</text>
+<rect x="238" y="145" width="42" height="46" rx="3" fill="#dce4eb"/>
+<text x="259" y="130" class="" text-anchor="middle">2</text>
+<rect x="285" y="145" width="42" height="46" rx="3" fill="#dce4eb"/>
+<text x="306" y="130" class="" text-anchor="middle">3</text>
+<rect x="332" y="145" width="42" height="46" rx="3" fill="#dce4eb"/>
+<text x="353" y="130" class="" text-anchor="middle">4</text>
+<rect x="379" y="145" width="42" height="46" rx="3" fill="#dce4eb"/>
+<text x="400" y="130" class="" text-anchor="middle">5</text>
+<rect x="426" y="145" width="42" height="46" rx="3" fill="#dce4eb"/>
+<text x="447" y="130" class="" text-anchor="middle">6</text>
+<rect x="473" y="145" width="42" height="46" rx="3" fill="#dce4eb"/>
+<text x="494" y="130" class="" text-anchor="middle">8</text>
+<text x="33" y="239" class="" text-anchor="start">24 bits</text>
+<rect x="97" y="211" width="42" height="46" rx="3" fill="#425f81"/>
+<rect x="144" y="211" width="42" height="46" rx="3" fill="#007c73"/>
+<rect x="191" y="211" width="42" height="46" rx="3" fill="#007c73"/>
+<rect x="238" y="211" width="42" height="46" rx="3" fill="#007c73"/>
+<rect x="285" y="211" width="42" height="46" rx="3" fill="#007c73"/>
+<rect x="332" y="211" width="42" height="46" rx="3" fill="#dce4eb"/>
+<rect x="379" y="211" width="42" height="46" rx="3" fill="#dce4eb"/>
+<rect x="426" y="211" width="42" height="46" rx="3" fill="#dce4eb"/>
+<rect x="473" y="211" width="42" height="46" rx="3" fill="#dce4eb"/>
+<text x="33" y="305" class="" text-anchor="start">27 bits</text>
+<rect x="97" y="277" width="42" height="46" rx="3" fill="#425f81"/>
+<rect x="144" y="277" width="42" height="46" rx="3" fill="#007c73"/>
+<rect x="191" y="277" width="42" height="46" rx="3" fill="#007c73"/>
+<rect x="238" y="277" width="42" height="46" rx="3" fill="#007c73"/>
+<rect x="285" y="277" width="42" height="46" rx="3" fill="#007c73"/>
+<rect x="332" y="277" width="42" height="46" rx="3" fill="#007c73"/>
+<rect x="379" y="277" width="42" height="46" rx="3" fill="#007c73"/>
+<rect x="426" y="277" width="42" height="46" rx="3" fill="#dce4eb"/>
+<rect x="473" y="277" width="42" height="46" rx="3" fill="#dce4eb"/>
+<rect x="32" y="357" width="15" height="15" rx="3" fill="#425f81"/>
+<text x="54" y="370" class="" text-anchor="start">Rank</text>
+<rect x="138" y="357" width="15" height="15" rx="3" fill="#007c73"/>
+<text x="160" y="370" class="" text-anchor="start">Additional square exclusions</text>
+<rect x="412" y="357" width="15" height="15" rx="3" fill="#dce4eb"/>
+<text x="434" y="370" class="" text-anchor="start">Open</text>
+<text x="32" y="425" class="note" text-anchor="start">The extra exclusions disappear on the observed catalogs.</text>
+<text x="32" y="450" class="note" text-anchor="start">Width counts mathematical channels.</text>
+<path d="M540,25 L540,462" stroke="#d9e2ea" stroke-width="1"/>
+<text x="567" y="42" class="title" text-anchor="start">How long does the native score take?</text>
+<text x="567" y="71" class="note" text-anchor="start">26-bit score, held-out pairs. Median GPU time in µs.</text>
+<path d="M617,321.0 L992,321.0" stroke="#d9e2ea" stroke-width="1"/>
+<text x="608" y="326.0" class="" text-anchor="end">0</text>
+<path d="M617,268.75 L992,268.75" stroke="#d9e2ea" stroke-width="1"/>
+<text x="608" y="273.75" class="" text-anchor="end">25</text>
+<path d="M617,216.5 L992,216.5" stroke="#d9e2ea" stroke-width="1"/>
+<text x="608" y="221.5" class="" text-anchor="end">50</text>
+<path d="M617,164.25 L992,164.25" stroke="#d9e2ea" stroke-width="1"/>
+<text x="608" y="169.25" class="" text-anchor="end">75</text>
+<path d="M617,112.0 L992,112.0" stroke="#d9e2ea" stroke-width="1"/>
+<text x="608" y="117.0" class="" text-anchor="end">100</text>
+<text x="645" y="346" class="" text-anchor="middle">4,096</text>
+<text x="798" y="346" class="" text-anchor="middle">65,536</text>
+<text x="951" y="346" class="" text-anchor="middle">262,144</text>
+<rect x="618" y="371" width="15" height="15" rx="3" fill="#007c73"/>
+<text x="640" y="384" class="" text-anchor="start">21 bits</text>
+<path d="M635,316.83672 L635,316.722815" stroke="#007c73" stroke-width="2"/>
+<path d="M631,316.83672 L639,316.83672" stroke="#007c73" stroke-width="1"/>
+<path d="M631,316.722815 L639,316.722815" stroke="#007c73" stroke-width="1"/>
+<circle cx="635" cy="316.78656" r="4" fill="#007c73"/>
+<path d="M635,316.78656 L788,308.69408" stroke="#007c73" stroke-width="2"/>
+<path d="M788,308.76096 L788,308.611525" stroke="#007c73" stroke-width="2"/>
+<path d="M784,308.76096 L792,308.76096" stroke="#007c73" stroke-width="1"/>
+<path d="M784,308.611525 L792,308.611525" stroke="#007c73" stroke-width="1"/>
+<circle cx="788" cy="308.69408" r="4" fill="#007c73"/>
+<path d="M788,308.69408 L941,282.2096" stroke="#007c73" stroke-width="2"/>
+<path d="M941,282.29320209 L941,282.145855" stroke="#007c73" stroke-width="2"/>
+<path d="M937,282.29320209 L945,282.29320209" stroke="#007c73" stroke-width="1"/>
+<path d="M937,282.145855 L945,282.145855" stroke="#007c73" stroke-width="1"/>
+<circle cx="941" cy="282.2096" r="4" fill="#007c73"/>
+<rect x="748" y="371" width="15" height="15" rx="3" fill="#c55326"/>
+<text x="770" y="384" class="" text-anchor="start">24 bits</text>
+<path d="M645,315.7541 L645,315.54928" stroke="#c55326" stroke-width="2"/>
+<path d="M641,315.7541 L649,315.7541" stroke="#c55326" stroke-width="1"/>
+<path d="M641,315.54928 L649,315.54928" stroke="#c55326" stroke-width="1"/>
+<circle cx="645" cy="315.66632" r="4" fill="#c55326"/>
+<path d="M645,315.66632 L798,280.6718825" stroke="#c55326" stroke-width="2"/>
+<path d="M798,281.06010000000003 L798,280.18647791" stroke="#c55326" stroke-width="2"/>
+<path d="M794,281.06010000000003 L802,281.06010000000003" stroke="#c55326" stroke-width="1"/>
+<path d="M794,280.18647791 L802,280.18647791" stroke="#c55326" stroke-width="1"/>
+<circle cx="798" cy="280.6718825" r="4" fill="#c55326"/>
+<path d="M798,280.6718825 L951,169.34959791" stroke="#c55326" stroke-width="2"/>
+<path d="M951,170.08579623000003 L951,166.93983209" stroke="#c55326" stroke-width="2"/>
+<path d="M947,170.08579623000003 L955,170.08579623000003" stroke="#c55326" stroke-width="1"/>
+<path d="M947,166.93983209 L955,166.93983209" stroke="#c55326" stroke-width="1"/>
+<circle cx="951" cy="169.34959791" r="4" fill="#c55326"/>
+<rect x="878" y="371" width="15" height="15" rx="3" fill="#425f81"/>
+<text x="900" y="384" class="" text-anchor="start">27 bits</text>
+<path d="M655,315.28385 L655,315.08112" stroke="#425f81" stroke-width="2"/>
+<path d="M651,315.28385 L659,315.28385" stroke="#425f81" stroke-width="1"/>
+<path d="M651,315.08112 L659,315.08112" stroke="#425f81" stroke-width="1"/>
+<circle cx="655" cy="315.182485" r="4" fill="#425f81"/>
+<path d="M655,315.182485 L808,266.99858" stroke="#425f81" stroke-width="2"/>
+<path d="M808,267.13547291 L808,266.5769225" stroke="#425f81" stroke-width="2"/>
+<path d="M804,267.13547291 L812,267.13547291" stroke="#425f81" stroke-width="1"/>
+<path d="M804,266.5769225 L812,266.5769225" stroke="#425f81" stroke-width="1"/>
+<circle cx="808" cy="266.99858" r="4" fill="#425f81"/>
+<path d="M808,266.99858 L961,115.41714790999998" stroke="#425f81" stroke-width="2"/>
+<path d="M961,115.78028750000001 L961,114.64698499999997" stroke="#425f81" stroke-width="2"/>
+<path d="M957,115.78028750000001 L965,115.78028750000001" stroke="#425f81" stroke-width="1"/>
+<path d="M957,114.64698499999997 L965,114.64698499999997" stroke="#425f81" stroke-width="1"/>
+<circle cx="961" cy="115.41714790999998" r="4" fill="#425f81"/>
+<text x="567" y="425" class="note" text-anchor="start">Queries per replay. Bars show 95% bootstrap intervals.</text>
+<text x="567" y="450" class="note" text-anchor="start">All timings use the same direct CUDA algorithm.</text>
+</svg>

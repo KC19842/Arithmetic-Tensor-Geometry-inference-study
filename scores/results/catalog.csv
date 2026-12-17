@@ -1,0 +1,4 @@
+h,low,mid,high,full_rank2,prime_low,prime_mid,prime_high,catalog_codes,catalog_rank2,catalog_K,catalog_at_rank,table_bytes
+7,127,124,127,1999996,127,126,128,7322,7272,7272,open,49152
+8,256,255,256,16711680,256,255,256,8755,8746,8746,open,196608
+9,512,510,510,133171200,512,512,511,9514,9510,9510,open,786432
