@@ -1,0 +1,4 @@
+panel,workloads,candidates,pairs_per_mode,min_labels,max_labels,min_repetitions,min_exponent,group_log2_K,safe_log2_K,limit_panel,limit_case,limit_plan,pure_ties,mixed_ties,changed_pairs
+archived,170,1700,7650,5982,221099,84,20578,314,20555,confirm_large,7,g256,572,572,0
+new,384,3840,17280,5976,221136,78,20557,290,20535,new,62,g256,1296,1296,0
+swap,2,20,90,24300,220908,3072,66264,12266,66242,swap,0,g256,20,8,0

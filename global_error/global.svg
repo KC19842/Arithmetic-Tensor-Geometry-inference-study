@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 546" width="1120" height="546" role="img">
+<title>One global correction can change the best placement</title><desc>Two binary labels connect A to B and B to C. Only A moves. Lower price wins in each column.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1120" height="546" rx="16" fill="#ffffff" stroke="none"/>
+<text x="36" y="49" text-anchor="start" font-size="29" font-weight="700" fill="#112b3c">One global correction can change the best placement</text>
+<text x="36" y="81" text-anchor="start" font-size="18" font-weight="400" fill="#466271">Two binary labels connect A to B and B to C. Only A moves. Lower price wins in each column.</text>
+<rect x="28" y="109" width="510" height="338" rx="14" fill="#f3f7f8" stroke="none"/>
+<rect x="552" y="109" width="540" height="338" rx="14" fill="#f3f7f8" stroke="none"/>
+<text x="50" y="144" text-anchor="start" font-size="20" font-weight="700" fill="#112b3c">The same two connections</text>
+<text x="575" y="144" text-anchor="start" font-size="20" font-weight="700" fill="#112b3c">Two candidates, three objectives</text>
+<text x="50" y="237" text-anchor="start" font-size="20" font-weight="700" fill="#112b3c">P</text>
+<line x1="95" y1="231" x2="496" y2="231" stroke="#9eb5bf" stroke-width="2"/>
+<path d="M 111 226 Q 183.0 139 255 226" fill="none" stroke="#1d5aa6" stroke-width="3"/>
+<path d="M 255 236 Q 339.0 295 423 236" fill="none" stroke="#b24a18" stroke-width="3"/>
+<circle cx="111" cy="231" r="6" fill="#112b3c"/>
+<text x="111" y="255" text-anchor="middle" font-size="15" font-weight="700" fill="#112b3c">A -6</text>
+<circle cx="255" cy="231" r="6" fill="#112b3c"/>
+<text x="277" y="215" text-anchor="middle" font-size="15" font-weight="700" fill="#112b3c">B 0</text>
+<circle cx="423" cy="231" r="6" fill="#112b3c"/>
+<text x="423" y="215" text-anchor="middle" font-size="15" font-weight="700" fill="#112b3c">C 7</text>
+<text x="50" y="384" text-anchor="start" font-size="20" font-weight="700" fill="#112b3c">Q</text>
+<line x1="95" y1="378" x2="496" y2="378" stroke="#9eb5bf" stroke-width="2"/>
+<path d="M 471 373 Q 363.0 286 255 373" fill="none" stroke="#1d5aa6" stroke-width="3"/>
+<path d="M 255 383 Q 339.0 442 423 383" fill="none" stroke="#b24a18" stroke-width="3"/>
+<circle cx="471" cy="378" r="6" fill="#112b3c"/>
+<text x="471" y="402" text-anchor="middle" font-size="15" font-weight="700" fill="#112b3c">A 9</text>
+<circle cx="255" cy="378" r="6" fill="#112b3c"/>
+<text x="233" y="362" text-anchor="middle" font-size="15" font-weight="700" fill="#112b3c">B 0</text>
+<circle cx="423" cy="378" r="6" fill="#112b3c"/>
+<text x="405" y="362" text-anchor="middle" font-size="15" font-weight="700" fill="#112b3c">C 7</text>
+<text x="695" y="197" text-anchor="middle" font-size="16" font-weight="600" fill="#466271">Exact</text>
+<rect x="633" y="214" width="124" height="40" rx="8" fill="#dcefe9" stroke="none"/>
+<text x="695" y="241" text-anchor="middle" font-size="19" font-weight="700" fill="#006953">13.0000</text>
+<text x="695" y="300" text-anchor="middle" font-size="19" font-weight="700" fill="#112b3c">16.0000</text>
+<text x="840" y="197" text-anchor="middle" font-size="16" font-weight="600" fill="#466271">Joint price</text>
+<text x="840" y="241" text-anchor="middle" font-size="19" font-weight="700" fill="#112b3c">13.0000</text>
+<rect x="778" y="273" width="124" height="40" rx="8" fill="#dcefe9" stroke="none"/>
+<text x="840" y="300" text-anchor="middle" font-size="19" font-weight="700" fill="#006953">12.9661</text>
+<text x="1002" y="197" text-anchor="middle" font-size="16" font-weight="600" fill="#466271">Joint path</text>
+<rect x="940" y="214" width="124" height="40" rx="8" fill="#dcefe9" stroke="none"/>
+<text x="1002" y="241" text-anchor="middle" font-size="19" font-weight="700" fill="#006953">13.0000</text>
+<text x="1002" y="300" text-anchor="middle" font-size="19" font-weight="700" fill="#112b3c">13.0947</text>
+<text x="585" y="241" text-anchor="start" font-size="18" font-weight="700" fill="#112b3c">P</text>
+<text x="585" y="300" text-anchor="start" font-size="18" font-weight="700" fill="#112b3c">Q</text>
+<text x="577" y="363" text-anchor="start" font-size="18" font-weight="700" fill="#006953">Q wins with the joint spectral price.</text>
+<text x="577" y="397" text-anchor="start" font-size="17" font-weight="400" fill="#112b3c">The conventional path cost still favors P.</text>
+<text x="36" y="483" text-anchor="start" font-size="18" font-weight="700" fill="#112b3c">On all 556 trace inputs, allowing one global correction preserves every ranking.</text>
+<text x="36" y="516" text-anchor="start" font-size="17" font-weight="400" fill="#466271">The small example shows mathematical separability. Neither price represents measured GPU time.</text>
+</svg>

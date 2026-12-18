@@ -1,5 +1,17 @@
 # Arithmetic tensor geometry for repeated inference
 
+## V10 · One global error budget
+
+**All 25,020 plan pairs keep their order on 556 trace inputs.** This includes the two inputs that changed winners with independent local decoding in V9. The proof covers a bounded number of numerical corrections across the entire tensor, with arbitrary modular terms. It leaves dense relative errors open.
+
+Small tensors behave differently. One correction reverses a three-site placement, and the optimum of the joint spectral price can disagree with a conventional path optimizer. A conventional calculation targeting the same objective reproduces the optimum.
+
+[Study and limits](global_error/README.md) · [Global bound](global_error/BOUND.md) · [Two-label proof](global_error/TWO_LABELS.md) · [Review guide](global_error/REVIEW.md) · [Versions](VERSIONS.md)
+
+![One correction can reverse a small placement without changing the trace rankings](global_error/global.svg)
+
+Run `python -B global_error/run.py` for the full CPU study or `python -B global_error/independent.py` to check the trace bounds using standard-library Python. The V6 baseline remains unchanged. There is no demonstrated arithmetic GPU speedup.
+
 ## V9 · Can arithmetic change the plan on a V6 input?
 
 **A single swap of two rows changes the joint planner’s winner while all ten V6 feature vectors stay identical.** This requires a different error contract with independent local decoding. A fitted conventional rule also reproduces the switch. On 384 additional workloads, a simpler rule frozen before the test matched all 17,280 pair comparisons in both scoring modes. The original exact V6 arithmetic and Euclidean scores remain identical.

@@ -1,0 +1,108 @@
+{
+  "bounds": {
+    "plans": 5560,
+    "workloads": 556,
+    "pairs_per_mode": 25020,
+    "group_log2_K": 290,
+    "safe_log2_K": 20535,
+    "panels": [
+      {
+        "panel": "archived",
+        "workloads": 170,
+        "candidates": 1700,
+        "pairs_per_mode": 7650,
+        "min_labels": 5982,
+        "max_labels": 221099,
+        "min_repetitions": 84,
+        "min_exponent": 20578,
+        "group_log2_K": 314,
+        "safe_log2_K": 20555,
+        "limit_panel": "confirm_large",
+        "limit_case": 7,
+        "limit_plan": "g256",
+        "pure_ties": 572,
+        "mixed_ties": 572,
+        "changed_pairs": 0
+      },
+      {
+        "panel": "new",
+        "workloads": 384,
+        "candidates": 3840,
+        "pairs_per_mode": 17280,
+        "min_labels": 5976,
+        "max_labels": 221136,
+        "min_repetitions": 78,
+        "min_exponent": 20557,
+        "group_log2_K": 290,
+        "safe_log2_K": 20535,
+        "limit_panel": "new",
+        "limit_case": 62,
+        "limit_plan": "g256",
+        "pure_ties": 1296,
+        "mixed_ties": 1296,
+        "changed_pairs": 0
+      },
+      {
+        "panel": "swap",
+        "workloads": 2,
+        "candidates": 20,
+        "pairs_per_mode": 90,
+        "min_labels": 24300,
+        "max_labels": 220908,
+        "min_repetitions": 3072,
+        "min_exponent": 66264,
+        "group_log2_K": 12266,
+        "safe_log2_K": 66242,
+        "limit_panel": "swap",
+        "limit_case": 0,
+        "limit_plan": "g256",
+        "pure_ties": 20,
+        "mixed_ties": 8,
+        "changed_pairs": 0
+      }
+    ],
+    "min_support_exponent": 23904,
+    "unit_power": 92,
+    "min_rounding_gap_units": 5542837475268077766
+  },
+  "independent": {
+    "plans": 5560,
+    "pairs_per_mode": 25020,
+    "pure_ties": 1888,
+    "mixed_ties": 1876,
+    "safe_log2_K": 20535,
+    "group_log2_K": 290
+  },
+  "search": {
+    "limit": 16,
+    "classes": 135,
+    "pairs": 9045,
+    "first": 6,
+    "first_reversal_disagreeing_with_path": 13,
+    "final": {
+      "max_span": 16,
+      "normalized_triples": 720,
+      "classes": 135,
+      "class_pairs": 9045,
+      "reversals": 235,
+      "path_disagreements": 15,
+      "reversals_disagreeing_with_path": 6
+    }
+  },
+  "examples": 7,
+  "scaling": 13,
+  "integer_check": {
+    "pair_signs": 9045,
+    "examples": 7,
+    "root_bits": 42
+  },
+  "small": {
+    "lifts": {
+      "matrices": 2162688,
+      "rank3_product": 2168,
+      "rank3_other": 5704,
+      "rank4": 2154816
+    },
+    "patterns": 19166
+  }
+}
