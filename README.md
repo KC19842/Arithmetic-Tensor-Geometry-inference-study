@@ -1,6 +1,6 @@
 # Arithmetic tensor geometry for repeated inference
 
-This independent branch studies conventional memory layouts, full score preservation and candidate filtering. The separate planner study is on [V6B](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/research/v6b-planning).
+**Did arithmetic tensor geometry (ATG) improve GPU inference?** We found no measurable advantage over the strongest conventional controls in Phase II. The practical improvements came from conventional storage and search choices. [Read the concise research report](PHASE_II.md).
 
 [Run the score evaluator](phase2/README.md) · [Research branches and legacy snapshots](VERSIONS.md)
 
@@ -13,6 +13,14 @@ Four-bit packing was most effective with 24-bit codes. In 24 cases at this depth
 ![Kernel and transfer-inclusive ratios across batch sizes](packing/overview.svg)
 
 [Packing and scaling](packing/README.md) · [Candidate recall and verification cost](packing/MATCHING.md) · [Raw layout results](packing/adaptive)
+
+## Branch B · ATG-guided placement and execution
+
+After a synthetic pilot, we tested ten packed CUDA plans with identical output precision. The combined rule and a conventional check for duplicate requests both finished within 5% of the fastest plan in **87 of 96** fresh cases. Projecting the geometric price onto a line reproduced a weighted count of distinct cells. The arithmetic and Euclidean rules agreed on every exact-score ranking.
+
+![Held-out planning quality and measured startup](planning/overview.svg)
+
+[Planner report](planning/README.md) · [Mathematical audit](planning/AUDIT.md) · [Related work](planning/RELATED.md) · [Model and limitations](planning/MODEL.md) · [Live startup results](planning/results/live)
 
 ## Earlier studies
 

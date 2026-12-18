@@ -1,0 +1,9 @@
+variant,rule,cases,changed_first,changed_set,changed_decision,ratio
+standard,geometry,96,0,0,0,1.0184
+standard,combined,96,0,0,0,1.014462
+line,geometry,96,53,49,31,1.025534
+line,combined,96,29,38,23,1.017816
+double,geometry,96,12,47,23,1.030877
+double,combined,96,12,32,13,1.021367
+shuffle,geometry,96,1,15,8,1.021159
+shuffle,combined,96,1,2,0,1.014462
