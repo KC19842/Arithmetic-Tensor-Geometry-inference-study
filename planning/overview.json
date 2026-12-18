@@ -1,0 +1,155 @@
+{
+  "neural": {
+    "neural": {
+      "images": {
+        "gpu_us": 81314.479828,
+        "host_us": 83537.85,
+        "gpu_ratio": 1.0,
+        "host_ratio": 1.0,
+        "cases": 12
+      },
+      "catalog": {
+        "gpu_us": 29.023999,
+        "host_us": 84.95,
+        "gpu_ratio": 1.0,
+        "host_ratio": 1.0,
+        "cases": 12
+      },
+      "catalog_build_us": 25141.92009,
+      "event_count": 1470
+    },
+    "neural32": {
+      "images": {
+        "gpu_us": 5520.351887,
+        "host_us": 7631.6,
+        "gpu_ratio": 1.0,
+        "host_ratio": 1.0,
+        "cases": 12
+      },
+      "catalog": {
+        "gpu_us": 31.519998,
+        "host_us": 90.55,
+        "gpu_ratio": 1.0,
+        "host_ratio": 1.0,
+        "cases": 12
+      },
+      "catalog_build_us": 1684.479952,
+      "event_count": 1470
+    }
+  },
+  "compiler": {
+    "records": 252,
+    "targets": 12,
+    "spills": 0,
+    "registers": {
+      "memo_far": [
+        32,
+        36
+      ],
+      "memo_near": [
+        32,
+        36
+      ],
+      "tile32": [
+        32,
+        52
+      ],
+      "tile64": [
+        32,
+        52
+      ],
+      "tile8": [
+        32,
+        42
+      ],
+      "two_far": [
+        29,
+        36
+      ],
+      "two_near": [
+        29,
+        36
+      ]
+    }
+  },
+  "combined": [
+    {
+      "rule": "combined",
+      "against": "packed",
+      "metric": "gpu_us",
+      "ratio": "1.059048",
+      "lo": "1.024299",
+      "hi": "1.104419",
+      "pattern_lo": "1.016894",
+      "pattern_hi": "1.132402",
+      "wins": "46",
+      "ties": "30",
+      "losses": "20"
+    },
+    {
+      "rule": "combined",
+      "against": "hardware",
+      "metric": "gpu_us",
+      "ratio": "1.099236",
+      "lo": "1.039539",
+      "hi": "1.172813",
+      "pattern_lo": "1.027507",
+      "pattern_hi": "1.218827",
+      "wins": "43",
+      "ties": "40",
+      "losses": "13"
+    },
+    {
+      "rule": "combined",
+      "against": "guard",
+      "metric": "gpu_us",
+      "ratio": "0.99938",
+      "lo": "0.995504",
+      "hi": "1.003662",
+      "pattern_lo": "0.994287",
+      "pattern_hi": "1.006043",
+      "wins": "8",
+      "ties": "74",
+      "losses": "14"
+    },
+    {
+      "rule": "combined",
+      "against": "replacement",
+      "metric": "gpu_us",
+      "ratio": "1.003307",
+      "lo": "0.999884",
+      "hi": "1.00698",
+      "pattern_lo": "1.000476",
+      "pattern_hi": "1.007307",
+      "wins": "12",
+      "ties": "73",
+      "losses": "11"
+    },
+    {
+      "rule": "combined",
+      "against": "prior",
+      "metric": "gpu_us",
+      "ratio": "1.003963",
+      "lo": "0.999785",
+      "hi": "1.008352",
+      "pattern_lo": "0.999992",
+      "pattern_hi": "1.008161",
+      "wins": "17",
+      "ties": "64",
+      "losses": "15"
+    },
+    {
+      "rule": "combined",
+      "against": "geometry",
+      "metric": "gpu_us",
+      "ratio": "1.003882",
+      "lo": "0.999897",
+      "hi": "1.007882",
+      "pattern_lo": "0.999238",
+      "pattern_hi": "1.008571",
+      "wins": "19",
+      "ties": "72",
+      "losses": "5"
+    }
+  ]
+}

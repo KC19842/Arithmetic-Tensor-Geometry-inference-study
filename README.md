@@ -1,6 +1,20 @@
 # Arithmetic tensor geometry for repeated inference
 
-**Can arithmetic tensor geometry (ATG) save GPU work after conventional optimizations?** A bound reduced calibration work on one synthetic panel. We have yet to demonstrate an ATG-specific inference gain. The latest experiment tests a learned score whose values cannot be recovered from equality flags alone.
+This independent branch studies placement and pre-compilation screening with fixed four-bit packing. The separate layout study is on [V6A](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/research/v6a-packing).
+
+[Run the score evaluator](phase2/README.md) · [Research branches and legacy snapshots](VERSIONS.md)
+
+Use `python -B phase2/verify.py` with NumPy to replay the new evidence offline. Add `--legacy` to check all earlier versions.
+
+## Branch B · ATG-guided placement and execution
+
+After a synthetic pilot, we tested ten packed CUDA plans with identical output precision. The combined rule and a conventional check for duplicate requests both finished within 5% of the fastest plan in **87 of 96** fresh cases. Projecting the geometric price onto a line reproduced a weighted count of distinct cells. The arithmetic and Euclidean rules agreed on every exact-score ranking.
+
+![Held-out planning quality and measured startup](planning/overview.svg)
+
+[Planner report](planning/README.md) · [Mathematical audit](planning/AUDIT.md) · [Related work](planning/RELATED.md) · [Model and limitations](planning/MODEL.md) · [Live startup results](planning/results/live)
+
+## Earlier studies
 
 [V5 learned scores](scores/README.md) · [V4 factors](majority/README.md) · [Working model](retrieval/README.md) · [Calibration study](calibration/README.md) · [Original inference](RESULTS.md) · [Versions and legacy snapshots](VERSIONS.md)
 

@@ -1,0 +1,52 @@
+{
+  "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "major": 8,
+  "minor": 9,
+  "total_memory": 8585216000,
+  "multi_processor_count": 24,
+  "warp_size": 32,
+  "max_threads_per_block": 1024,
+  "max_threads_per_multi_processor": 1536,
+  "regs_per_multiprocessor": 65536,
+  "shared_memory_per_block": 49152,
+  "shared_memory_per_multiprocessor": 102400,
+  "L2_cache_size": 33554432,
+  "memory_clock_rate": 8001000,
+  "memory_bus_width": 128,
+  "python": "3.15.3",
+  "system": "Windows",
+  "numpy": "2.5.5",
+  "cuda": "13.2",
+  "torch": "2.15.0+cu132",
+  "counter_probe": {
+    "calls": [
+      {
+        "api": "cuptiProfilerInitialize",
+        "result": 0,
+        "description": "CUPTI_SUCCESS"
+      },
+      {
+        "api": "cuptiProfilerGetCounterAvailability",
+        "result": 0,
+        "description": "CUPTI_SUCCESS"
+      },
+      {
+        "api": "cuptiProfilerGetCounterAvailability",
+        "result": 35,
+        "description": "CUPTI_ERROR_INSUFFICIENT_PRIVILEGES"
+      },
+      {
+        "api": "cuptiProfilerDeInitialize",
+        "result": 0,
+        "description": "CUPTI_SUCCESS"
+      }
+    ],
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "cupti": "cupti64_2026.1.2.dll",
+    "status": "cuptiProfilerGetCounterAvailability returned 35 (CUPTI_ERROR_INSUFFICIENT_PRIVILEGES)"
+  },
+  "branch": "planning",
+  "trials": 15,
+  "warmups": 3,
+  "order": 9166
+}

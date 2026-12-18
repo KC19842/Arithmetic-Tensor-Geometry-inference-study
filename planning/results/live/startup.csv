@@ -1,0 +1,433 @@
+case,slot,method,choices,selected,log_key,entries,ranking_us,jit_load_us,tune_execute_us,total_us,output_sha
+24,0,guard,g256 packed g64,g256,sm9_packed9,1,124.8,44529.4,31215.7,75869.9,61aa75561dabe9917c16e26186e6bbbd5d0e993dd8011f8f8b09e8743fd3213e
+24,1,random,tile32 g64 two_near,g64,sm9_packed9_tile32_two_near,3,114.3,140234.5,12857.2,153206.0,61aa75561dabe9917c16e26186e6bbbd5d0e993dd8011f8f8b09e8743fd3213e
+24,2,geometry,g64 two_near memo_near,g64,sm9_memo_near_packed9_two_near,3,65974.3,107377.5,14297.9,187649.7,61aa75561dabe9917c16e26186e6bbbd5d0e993dd8011f8f8b09e8743fd3213e
+24,3,packed,packed,packed,sm9_packed9,1,3.0,52353.1,220.4,52576.5,61aa75561dabe9917c16e26186e6bbbd5d0e993dd8011f8f8b09e8743fd3213e
+24,4,cut5,g256 two_near memo_near packed two_far,g256,sm9_memo_near_packed9_two_far_two_near,4,5022.2,160039.8,21745.8,186807.8,61aa75561dabe9917c16e26186e6bbbd5d0e993dd8011f8f8b09e8743fd3213e
+24,5,prior5,g256 packed memo_far two_far g64,g256,sm9_memo_far_packed9_two_far,3,10.2,105469.5,21917.1,127396.8,61aa75561dabe9917c16e26186e6bbbd5d0e993dd8011f8f8b09e8743fd3213e
+24,6,combined,g64 packed two_far,g64,sm9_packed9_two_far,2,40657.8,98460.9,12121.8,151240.5,61aa75561dabe9917c16e26186e6bbbd5d0e993dd8011f8f8b09e8743fd3213e
+24,7,replacement,g256 packed two_far,packed,sm9_packed9_two_far,2,45223.8,100036.6,12272.0,157532.4,61aa75561dabe9917c16e26186e6bbbd5d0e993dd8011f8f8b09e8743fd3213e
+24,8,hardware,packed g64 g256,g256,sm9_packed9,1,67982.2,51997.9,13533.3,133513.4,61aa75561dabe9917c16e26186e6bbbd5d0e993dd8011f8f8b09e8743fd3213e
+24,9,byte,byte,byte,sm9_full9,1,1.9,51587.1,267.2,51856.2,61aa75561dabe9917c16e26186e6bbbd5d0e993dd8011f8f8b09e8743fd3213e
+24,10,prior,g256 packed memo_far,g256,sm9_memo_far_packed9,2,16.8,98080.8,13128.4,111226.0,61aa75561dabe9917c16e26186e6bbbd5d0e993dd8011f8f8b09e8743fd3213e
+24,11,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,g256,sm9_memo_far_memo_near_packed9_tile32_tile64_tile8_two_far_two_near,8,5.3,302323.4,45610.0,347938.7,61aa75561dabe9917c16e26186e6bbbd5d0e993dd8011f8f8b09e8743fd3213e
+11,0,prior,g256 packed memo_far,packed,sm7_memo_far_packed7,2,11.6,79647.5,4119.7,83778.8,6be797c448951935ff95e6ea48d7d4e8e97b52f1114db60340e03b20b9b0371f
+11,1,hardware,memo_far tile64 tile32,memo_far,sm7_memo_far_tile32_tile64,3,38479.6,134959.3,6540.7,179979.6,6be797c448951935ff95e6ea48d7d4e8e97b52f1114db60340e03b20b9b0371f
+11,2,prior5,g256 packed memo_far two_far g64,packed,sm7_memo_far_packed7_two_far,3,10.1,112406.0,6230.5,118646.6,6be797c448951935ff95e6ea48d7d4e8e97b52f1114db60340e03b20b9b0371f
+11,3,combined,memo_far g256 two_near,memo_far,sm7_memo_far_packed7_two_near,3,39222.0,110456.4,4284.9,153963.3,6be797c448951935ff95e6ea48d7d4e8e97b52f1114db60340e03b20b9b0371f
+11,4,guard,memo_far g256 packed,packed,sm7_memo_far_packed7,2,121.6,97963.9,7449.4,105534.9,6be797c448951935ff95e6ea48d7d4e8e97b52f1114db60340e03b20b9b0371f
+11,5,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,packed,sm7_memo_far_memo_near_packed7_tile32_tile64_tile8_two_far_two_near,8,4.7,299875.8,18329.9,318210.4,6be797c448951935ff95e6ea48d7d4e8e97b52f1114db60340e03b20b9b0371f
+11,6,geometry,memo_far g256 two_near,memo_far,sm7_memo_far_packed7_two_near,3,37942.8,139020.7,3743.7,180707.2,6be797c448951935ff95e6ea48d7d4e8e97b52f1114db60340e03b20b9b0371f
+11,7,byte,byte,byte,sm7_full7,1,1.6,39852.6,175.2,40029.4,6be797c448951935ff95e6ea48d7d4e8e97b52f1114db60340e03b20b9b0371f
+11,8,random,two_far g256 memo_near,two_far,sm7_memo_near_packed7_two_far,3,52.2,114873.1,4109.4,119034.7,6be797c448951935ff95e6ea48d7d4e8e97b52f1114db60340e03b20b9b0371f
+11,9,replacement,memo_far g256 two_near,g256,sm7_memo_far_packed7_two_near,3,39491.6,105640.6,4060.2,149192.4,6be797c448951935ff95e6ea48d7d4e8e97b52f1114db60340e03b20b9b0371f
+11,10,packed,packed,packed,sm7_packed7,1,1.7,53460.6,153.7,53616.0,6be797c448951935ff95e6ea48d7d4e8e97b52f1114db60340e03b20b9b0371f
+11,11,cut5,g256 memo_far two_near memo_near tile8,memo_far,sm7_memo_far_memo_near_packed7_tile8_two_near,5,2065.6,155004.3,8957.6,166027.5,6be797c448951935ff95e6ea48d7d4e8e97b52f1114db60340e03b20b9b0371f
+32,0,geometry,g256 two_near memo_near,g256,sm9_memo_near_packed9_two_near,3,43432.7,123697.1,4902.2,172032.0,73316b64effa26adf4b6dfe36fe1de7a7b19a2582c34ba1375ec0b5bbbbbb426
+32,1,combined,tile8 g256 packed,packed,sm9_packed9_tile8,2,44227.3,99186.1,6070.0,149483.4,73316b64effa26adf4b6dfe36fe1de7a7b19a2582c34ba1375ec0b5bbbbbb426
+32,2,random,two_far g256 memo_near,two_far,sm9_memo_near_packed9_two_far,3,74.3,121928.2,7503.0,129505.5,73316b64effa26adf4b6dfe36fe1de7a7b19a2582c34ba1375ec0b5bbbbbb426
+32,3,byte,byte,byte,sm9_full9,1,2.2,51566.6,206.4,51775.2,73316b64effa26adf4b6dfe36fe1de7a7b19a2582c34ba1375ec0b5bbbbbb426
+32,4,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,two_far,sm9_memo_far_memo_near_packed9_tile32_tile64_tile8_two_far_two_near,8,3.6,311172.1,16499.1,327674.8,73316b64effa26adf4b6dfe36fe1de7a7b19a2582c34ba1375ec0b5bbbbbb426
+32,5,packed,packed,packed,sm9_packed9,1,1.7,42306.1,148.5,42456.3,73316b64effa26adf4b6dfe36fe1de7a7b19a2582c34ba1375ec0b5bbbbbb426
+32,6,prior,g256 packed memo_far,g256,sm9_memo_far_packed9,2,5.8,95484.7,5198.6,100689.1,73316b64effa26adf4b6dfe36fe1de7a7b19a2582c34ba1375ec0b5bbbbbb426
+32,7,prior5,g256 packed memo_far two_far g64,packed,sm9_memo_far_packed9_two_far,3,6.1,109902.2,5789.2,115697.5,73316b64effa26adf4b6dfe36fe1de7a7b19a2582c34ba1375ec0b5bbbbbb426
+32,8,guard,g256 packed g64,packed,sm9_packed9,1,141.0,42657.5,3851.7,46650.2,73316b64effa26adf4b6dfe36fe1de7a7b19a2582c34ba1375ec0b5bbbbbb426
+32,9,replacement,tile8 g256 packed,packed,sm9_packed9_tile8,2,35433.9,87413.2,4802.9,127650.0,73316b64effa26adf4b6dfe36fe1de7a7b19a2582c34ba1375ec0b5bbbbbb426
+32,10,hardware,tile8 tile32 tile64,tile8,sm9_tile32_tile64_tile8,3,36457.5,164488.7,8853.0,209799.2,73316b64effa26adf4b6dfe36fe1de7a7b19a2582c34ba1375ec0b5bbbbbb426
+32,11,cut5,g256 two_near memo_near packed two_far,packed,sm9_memo_near_packed9_two_far_two_near,4,4581.8,154919.2,8174.3,167675.3,73316b64effa26adf4b6dfe36fe1de7a7b19a2582c34ba1375ec0b5bbbbbb426
+15,0,random,tile32 g64 two_near,two_near,sm8_packed8_tile32_two_near,3,55.6,124025.3,11974.8,136055.7,6d2b8d99e04b402f0a4a12fb72226c3b3f67df86b2af9c766b31f9dc1624f6f1
+15,1,guard,memo_far g256 packed,memo_far,sm8_memo_far_packed8,2,55.3,91639.8,10266.7,101961.8,6d2b8d99e04b402f0a4a12fb72226c3b3f67df86b2af9c766b31f9dc1624f6f1
+15,2,replacement,memo_far g256 two_near,memo_far,sm8_memo_far_packed8_two_near,3,38044.6,99549.9,7321.9,144916.4,6d2b8d99e04b402f0a4a12fb72226c3b3f67df86b2af9c766b31f9dc1624f6f1
+15,3,cut5,g256 memo_far two_near memo_near tile8,memo_far,sm8_memo_far_memo_near_packed8_tile8_two_near,5,2202.1,175587.3,16944.0,194733.4,6d2b8d99e04b402f0a4a12fb72226c3b3f67df86b2af9c766b31f9dc1624f6f1
+15,4,geometry,memo_far g256 two_near,memo_far,sm8_memo_far_packed8_two_near,3,37802.1,101152.5,7333.7,146288.3,6d2b8d99e04b402f0a4a12fb72226c3b3f67df86b2af9c766b31f9dc1624f6f1
+15,5,combined,memo_far g256 two_near,memo_far,sm8_memo_far_packed8_two_near,3,35858.6,121584.8,7327.2,164770.6,6d2b8d99e04b402f0a4a12fb72226c3b3f67df86b2af9c766b31f9dc1624f6f1
+15,6,prior,g256 packed memo_far,memo_far,sm8_memo_far_packed8,2,57.2,74558.3,7829.3,82444.8,6d2b8d99e04b402f0a4a12fb72226c3b3f67df86b2af9c766b31f9dc1624f6f1
+15,7,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,memo_far,sm8_memo_far_memo_near_packed8_tile32_tile64_tile8_two_far_two_near,8,3.4,262544.7,33949.2,296497.3,6d2b8d99e04b402f0a4a12fb72226c3b3f67df86b2af9c766b31f9dc1624f6f1
+15,8,byte,byte,byte,sm8_full8,1,2.0,40092.5,361.6,40456.1,6d2b8d99e04b402f0a4a12fb72226c3b3f67df86b2af9c766b31f9dc1624f6f1
+15,9,hardware,memo_far tile8 packed,memo_far,sm8_memo_far_packed8_tile8,3,37365.6,121699.6,9311.5,168376.7,6d2b8d99e04b402f0a4a12fb72226c3b3f67df86b2af9c766b31f9dc1624f6f1
+15,10,packed,packed,packed,sm8_packed8,1,1.5,47313.2,278.8,47593.5,6d2b8d99e04b402f0a4a12fb72226c3b3f67df86b2af9c766b31f9dc1624f6f1
+15,11,prior5,g256 packed memo_far two_far g64,memo_far,sm8_memo_far_packed8_two_far,3,12.9,99371.3,14388.4,113772.6,6d2b8d99e04b402f0a4a12fb72226c3b3f67df86b2af9c766b31f9dc1624f6f1
+31,0,packed,packed,packed,sm9_packed9,1,3.3,54654.0,157.6,54814.9,d00d2825d7a02aef340aa26a43b60420bb1f1da3eea3c8ac2e9fa80872a3831d
+31,1,prior,g256 packed memo_far,packed,sm9_memo_far_packed9,2,5.6,76932.6,4304.9,81243.1,d00d2825d7a02aef340aa26a43b60420bb1f1da3eea3c8ac2e9fa80872a3831d
+31,2,byte,byte,byte,sm9_full9,1,2.9,54468.8,194.7,54666.4,d00d2825d7a02aef340aa26a43b60420bb1f1da3eea3c8ac2e9fa80872a3831d
+31,3,random,tile64 packed tile8,packed,sm9_packed9_tile64_tile8,3,80.1,140248.9,4994.7,145323.7,d00d2825d7a02aef340aa26a43b60420bb1f1da3eea3c8ac2e9fa80872a3831d
+31,4,hardware,tile8 tile32 tile64,tile8,sm9_tile32_tile64_tile8,3,44383.7,178245.4,4094.7,226723.8,d00d2825d7a02aef340aa26a43b60420bb1f1da3eea3c8ac2e9fa80872a3831d
+31,5,geometry,g256 two_near memo_near,g256,sm9_memo_near_packed9_two_near,3,39990.9,96101.1,3581.9,139673.9,d00d2825d7a02aef340aa26a43b60420bb1f1da3eea3c8ac2e9fa80872a3831d
+31,6,cut5,g256 two_near memo_near packed two_far,two_far,sm9_memo_near_packed9_two_far_two_near,4,3709.2,138598.6,6356.8,148664.6,d00d2825d7a02aef340aa26a43b60420bb1f1da3eea3c8ac2e9fa80872a3831d
+31,7,combined,tile8 g256 packed,packed,sm9_packed9_tile8,2,29725.7,91466.0,4003.2,125194.9,d00d2825d7a02aef340aa26a43b60420bb1f1da3eea3c8ac2e9fa80872a3831d
+31,8,replacement,tile8 g256 packed,packed,sm9_packed9_tile8,2,40197.3,95021.8,3076.3,138295.4,d00d2825d7a02aef340aa26a43b60420bb1f1da3eea3c8ac2e9fa80872a3831d
+31,9,guard,g256 packed g64,packed,sm9_packed9,1,50.4,45478.4,4240.6,49769.4,d00d2825d7a02aef340aa26a43b60420bb1f1da3eea3c8ac2e9fa80872a3831d
+31,10,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,g64,sm9_memo_far_memo_near_packed9_tile32_tile64_tile8_two_far_two_near,8,2.6,294847.1,16634.8,311484.5,d00d2825d7a02aef340aa26a43b60420bb1f1da3eea3c8ac2e9fa80872a3831d
+31,11,prior5,g256 packed memo_far two_far g64,g64,sm9_memo_far_packed9_two_far,3,7.5,111747.4,4846.2,116601.1,d00d2825d7a02aef340aa26a43b60420bb1f1da3eea3c8ac2e9fa80872a3831d
+10,0,combined,memo_far g256 two_near,memo_far,sm7_memo_far_packed7_two_near,3,38616.0,113573.8,7454.6,159644.4,3931af30d51487d66edc3b4650d2e1908dda56add34c89cc6129aa5b07f703c0
+10,1,cut5,g256 memo_far two_near memo_near tile8,g256,sm7_memo_far_memo_near_packed7_tile8_two_near,5,2037.9,171468.0,14179.0,187684.9,3931af30d51487d66edc3b4650d2e1908dda56add34c89cc6129aa5b07f703c0
+10,2,packed,packed,packed,sm7_packed7,1,1.8,48857.0,204.1,49062.9,3931af30d51487d66edc3b4650d2e1908dda56add34c89cc6129aa5b07f703c0
+10,3,random,tile64 packed tile8,packed,sm7_packed7_tile64_tile8,3,104.6,139794.1,8383.4,148282.1,3931af30d51487d66edc3b4650d2e1908dda56add34c89cc6129aa5b07f703c0
+10,4,replacement,memo_far g256 two_near,g256,sm7_memo_far_packed7_two_near,3,48967.5,110484.2,8440.6,167892.3,3931af30d51487d66edc3b4650d2e1908dda56add34c89cc6129aa5b07f703c0
+10,5,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,g256,sm7_memo_far_memo_near_packed7_tile32_tile64_tile8_two_far_two_near,8,5.2,272926.1,31744.7,304676.0,3931af30d51487d66edc3b4650d2e1908dda56add34c89cc6129aa5b07f703c0
+10,6,hardware,memo_far tile64 tile32,memo_far,sm7_memo_far_tile32_tile64,3,36019.5,131599.9,10036.4,177655.8,3931af30d51487d66edc3b4650d2e1908dda56add34c89cc6129aa5b07f703c0
+10,7,byte,byte,byte,sm7_full7,1,3.1,49779.8,160.7,49943.6,3931af30d51487d66edc3b4650d2e1908dda56add34c89cc6129aa5b07f703c0
+10,8,prior,g256 packed memo_far,g256,sm7_memo_far_packed7,2,9.0,89407.4,8978.2,98394.6,3931af30d51487d66edc3b4650d2e1908dda56add34c89cc6129aa5b07f703c0
+10,9,geometry,memo_far g256 two_near,memo_far,sm7_memo_far_packed7_two_near,3,36962.0,115816.6,8656.1,161434.7,3931af30d51487d66edc3b4650d2e1908dda56add34c89cc6129aa5b07f703c0
+10,10,prior5,g256 packed memo_far two_far g64,packed,sm7_memo_far_packed7_two_far,3,15.3,95265.2,15427.5,110708.0,3931af30d51487d66edc3b4650d2e1908dda56add34c89cc6129aa5b07f703c0
+10,11,guard,memo_far g256 packed,packed,sm7_memo_far_packed7,2,53.3,77224.9,8039.0,85317.2,3931af30d51487d66edc3b4650d2e1908dda56add34c89cc6129aa5b07f703c0
+2,0,geometry,g256 packed two_far,two_far,sm7_packed7_two_far,2,46068.9,73106.0,8695.3,127870.2,ab2521ee10ed70e84e7e971024641f6ae5b9a34f2a60f46508a3da4c9a55782d
+2,1,replacement,g256 packed two_far,packed,sm7_packed7_two_far,2,46723.1,100645.8,8643.3,156012.2,ab2521ee10ed70e84e7e971024641f6ae5b9a34f2a60f46508a3da4c9a55782d
+2,2,random,two_far g256 memo_near,two_far,sm7_memo_near_packed7_two_far,3,60.2,135577.9,8661.5,144299.6,ab2521ee10ed70e84e7e971024641f6ae5b9a34f2a60f46508a3da4c9a55782d
+2,3,prior,g256 packed memo_far,g256,sm7_memo_far_packed7,2,9.2,95250.6,8757.1,104016.9,ab2521ee10ed70e84e7e971024641f6ae5b9a34f2a60f46508a3da4c9a55782d
+2,4,packed,packed,packed,sm7_packed7,1,2.6,54347.2,190.6,54540.4,ab2521ee10ed70e84e7e971024641f6ae5b9a34f2a60f46508a3da4c9a55782d
+2,5,byte,byte,byte,sm7_full7,1,1.4,48261.0,256.9,48519.3,ab2521ee10ed70e84e7e971024641f6ae5b9a34f2a60f46508a3da4c9a55782d
+2,6,combined,g256 packed two_far,packed,sm7_packed7_two_far,2,34376.0,106128.3,8654.9,149159.2,ab2521ee10ed70e84e7e971024641f6ae5b9a34f2a60f46508a3da4c9a55782d
+2,7,hardware,tile64 tile32 tile8,tile32,sm7_tile32_tile64_tile8,3,32806.6,126116.5,12385.8,171308.9,ab2521ee10ed70e84e7e971024641f6ae5b9a34f2a60f46508a3da4c9a55782d
+2,8,prior5,g256 packed memo_far two_far g64,g64,sm7_memo_far_packed7_two_far,3,16.0,117426.6,12792.3,130234.9,ab2521ee10ed70e84e7e971024641f6ae5b9a34f2a60f46508a3da4c9a55782d
+2,9,cut5,g256 packed two_far memo_far two_near,two_far,sm7_memo_far_packed7_two_far_two_near,4,3456.2,154174.4,14419.6,172050.2,ab2521ee10ed70e84e7e971024641f6ae5b9a34f2a60f46508a3da4c9a55782d
+2,10,guard,g256 packed g64,g256,sm7_packed7,1,83.6,56785.9,9212.1,66081.6,ab2521ee10ed70e84e7e971024641f6ae5b9a34f2a60f46508a3da4c9a55782d
+2,11,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,packed,sm7_memo_far_memo_near_packed7_tile32_tile64_tile8_two_far_two_near,8,4.3,311190.6,26323.3,337518.2,ab2521ee10ed70e84e7e971024641f6ae5b9a34f2a60f46508a3da4c9a55782d
+4,0,combined,memo_far g256 two_near,memo_far,sm7_memo_far_packed7_two_near,3,44820.0,140488.0,5152.9,190460.9,855e29a90540ec51849535401b86e9d49335caf883e335e1dbb9b7e867c56bb5
+4,1,cut5,g256 memo_far two_near memo_near tile8,memo_far,sm7_memo_far_memo_near_packed7_tile8_two_near,5,3304.2,199628.4,6966.7,209899.3,855e29a90540ec51849535401b86e9d49335caf883e335e1dbb9b7e867c56bb5
+4,2,random,tile64 packed tile8,packed,sm7_packed7_tile64_tile8,3,48.3,111756.5,3994.8,115799.6,855e29a90540ec51849535401b86e9d49335caf883e335e1dbb9b7e867c56bb5
+4,3,hardware,memo_far tile64 tile32,memo_far,sm7_memo_far_tile32_tile64,3,41025.4,128796.8,4095.1,173917.3,855e29a90540ec51849535401b86e9d49335caf883e335e1dbb9b7e867c56bb5
+4,4,guard,memo_far g256 packed,memo_far,sm7_memo_far_packed7,2,60.7,91091.2,4521.2,95673.1,855e29a90540ec51849535401b86e9d49335caf883e335e1dbb9b7e867c56bb5
+4,5,geometry,memo_far g256 two_near,memo_far,sm7_memo_far_packed7_two_near,3,30943.9,102201.2,3763.5,136908.6,855e29a90540ec51849535401b86e9d49335caf883e335e1dbb9b7e867c56bb5
+4,6,packed,packed,packed,sm7_packed7,1,2.8,39228.5,138.5,39369.8,855e29a90540ec51849535401b86e9d49335caf883e335e1dbb9b7e867c56bb5
+4,7,prior,g256 packed memo_far,memo_far,sm7_memo_far_packed7,2,6.5,82128.4,4651.1,86786.0,855e29a90540ec51849535401b86e9d49335caf883e335e1dbb9b7e867c56bb5
+4,8,byte,byte,byte,sm7_full7,1,2.1,40815.4,183.7,41001.2,855e29a90540ec51849535401b86e9d49335caf883e335e1dbb9b7e867c56bb5
+4,9,prior5,g256 packed memo_far two_far g64,memo_far,sm7_memo_far_packed7_two_far,3,8.3,102434.3,11510.7,113953.3,855e29a90540ec51849535401b86e9d49335caf883e335e1dbb9b7e867c56bb5
+4,10,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,memo_far,sm7_memo_far_memo_near_packed7_tile32_tile64_tile8_two_far_two_near,8,2.7,276118.2,14446.7,290567.6,855e29a90540ec51849535401b86e9d49335caf883e335e1dbb9b7e867c56bb5
+4,11,replacement,memo_far g256 two_near,memo_far,sm7_memo_far_packed7_two_near,3,36042.8,120009.3,5004.7,161056.8,855e29a90540ec51849535401b86e9d49335caf883e335e1dbb9b7e867c56bb5
+26,0,packed,packed,packed,sm9_packed9,1,16.5,40920.8,191.5,41128.8,7edd88c4ad19e2994a3d9a97aac522d8861995bf09d2f616f0a1c874b1b240bf
+26,1,prior,g256 packed memo_far,g256,sm9_memo_far_packed9,2,5.4,87231.3,24763.4,112000.1,7edd88c4ad19e2994a3d9a97aac522d8861995bf09d2f616f0a1c874b1b240bf
+26,2,geometry,g64 two_near memo_near,g64,sm9_memo_near_packed9_two_near,3,63751.8,109525.0,24680.4,197957.2,7edd88c4ad19e2994a3d9a97aac522d8861995bf09d2f616f0a1c874b1b240bf
+26,3,guard,g256 packed g64,g256,sm9_packed9,1,54.5,62396.9,25157.6,87609.0,7edd88c4ad19e2994a3d9a97aac522d8861995bf09d2f616f0a1c874b1b240bf
+26,4,random,two_far g256 memo_near,g256,sm9_memo_near_packed9_two_far,3,51.7,103473.3,23921.5,127446.5,7edd88c4ad19e2994a3d9a97aac522d8861995bf09d2f616f0a1c874b1b240bf
+26,5,cut5,g256 two_near memo_near packed two_far,g256,sm9_memo_near_packed9_two_far_two_near,4,3255.3,148710.9,41307.2,193273.4,7edd88c4ad19e2994a3d9a97aac522d8861995bf09d2f616f0a1c874b1b240bf
+26,6,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,g256,sm9_memo_far_memo_near_packed9_tile32_tile64_tile8_two_far_two_near,8,2.9,320098.2,84321.2,404422.3,7edd88c4ad19e2994a3d9a97aac522d8861995bf09d2f616f0a1c874b1b240bf
+26,7,combined,g64 packed two_far,g64,sm9_packed9_two_far,2,54235.6,85876.7,24450.2,164562.5,7edd88c4ad19e2994a3d9a97aac522d8861995bf09d2f616f0a1c874b1b240bf
+26,8,hardware,packed g64 g256,g256,sm9_packed9,1,46988.5,51764.5,23896.3,122649.3,7edd88c4ad19e2994a3d9a97aac522d8861995bf09d2f616f0a1c874b1b240bf
+26,9,byte,byte,byte,sm9_full9,1,1.8,36066.0,291.2,36359.0,7edd88c4ad19e2994a3d9a97aac522d8861995bf09d2f616f0a1c874b1b240bf
+26,10,prior5,g256 packed memo_far two_far g64,g256,sm9_memo_far_packed9_two_far,3,5.8,109189.6,41206.3,150401.7,7edd88c4ad19e2994a3d9a97aac522d8861995bf09d2f616f0a1c874b1b240bf
+26,11,replacement,g256 packed two_far,g256,sm9_packed9_two_far,2,55231.3,76307.6,28447.4,159986.3,7edd88c4ad19e2994a3d9a97aac522d8861995bf09d2f616f0a1c874b1b240bf
+13,0,prior5,g256 packed memo_far two_far g64,g256,sm8_memo_far_packed8_two_far,3,12.4,99695.7,8359.4,108067.5,1ea8c4206dd8e89df63d519a7837f45d26058c1a2849de183500ade089132090
+13,1,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,g256,sm8_memo_far_memo_near_packed8_tile32_tile64_tile8_two_far_two_near,8,4.4,311589.7,23168.1,334762.2,1ea8c4206dd8e89df63d519a7837f45d26058c1a2849de183500ade089132090
+13,2,random,tile64 packed tile8,packed,sm8_packed8_tile64_tile8,3,56.3,121661.5,8697.5,130415.3,1ea8c4206dd8e89df63d519a7837f45d26058c1a2849de183500ade089132090
+13,3,byte,byte,byte,sm8_full8,1,4.9,51218.9,596.3,51820.1,1ea8c4206dd8e89df63d519a7837f45d26058c1a2849de183500ade089132090
+13,4,prior,g256 packed memo_far,g256,sm8_memo_far_packed8,2,13.0,85424.3,5418.7,90856.0,1ea8c4206dd8e89df63d519a7837f45d26058c1a2849de183500ade089132090
+13,5,guard,g256 packed g64,g256,sm8_packed8,1,98.1,68472.0,5395.6,73965.7,1ea8c4206dd8e89df63d519a7837f45d26058c1a2849de183500ade089132090
+13,6,geometry,g256 g64 two_near,g256,sm8_packed8_two_near,2,60269.3,72646.9,6563.5,139479.7,1ea8c4206dd8e89df63d519a7837f45d26058c1a2849de183500ade089132090
+13,7,combined,g256 g64 packed,g256,sm8_packed8,1,41427.7,47025.0,5038.2,93490.9,1ea8c4206dd8e89df63d519a7837f45d26058c1a2849de183500ade089132090
+13,8,packed,packed,packed,sm8_packed8,1,2.3,57374.5,183.5,57560.3,1ea8c4206dd8e89df63d519a7837f45d26058c1a2849de183500ade089132090
+13,9,replacement,g256 packed two_far,g256,sm8_packed8_two_far,2,54064.0,90497.0,10232.6,154793.6,1ea8c4206dd8e89df63d519a7837f45d26058c1a2849de183500ade089132090
+13,10,hardware,packed g64 g256,g256,sm8_packed8,1,47596.8,58101.9,7038.7,112737.4,1ea8c4206dd8e89df63d519a7837f45d26058c1a2849de183500ade089132090
+13,11,cut5,g256 two_near memo_near packed two_far,two_far,sm8_memo_near_packed8_two_far_two_near,4,3303.3,151177.6,10938.8,165419.7,1ea8c4206dd8e89df63d519a7837f45d26058c1a2849de183500ade089132090
+20,0,prior5,g256 packed memo_far two_far g64,g64,sm8_memo_far_packed8_two_far,3,8.4,110792.2,8702.6,119503.2,7afe7f4f2c0f67320fda822e41d2bcd12d6e2cc6df97d13b1a1ef75091d712d7
+20,1,prior,g256 packed memo_far,packed,sm8_memo_far_packed8,2,12.1,85511.0,3062.0,88585.1,7afe7f4f2c0f67320fda822e41d2bcd12d6e2cc6df97d13b1a1ef75091d712d7
+20,2,geometry,tile8 g256 packed,packed,sm8_packed8_tile8,2,42781.9,80648.2,3814.5,127244.6,7afe7f4f2c0f67320fda822e41d2bcd12d6e2cc6df97d13b1a1ef75091d712d7
+20,3,guard,g256 packed g64,packed,sm8_packed8,1,60.4,46213.9,3593.1,49867.4,7afe7f4f2c0f67320fda822e41d2bcd12d6e2cc6df97d13b1a1ef75091d712d7
+20,4,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,g64,sm8_memo_far_memo_near_packed8_tile32_tile64_tile8_two_far_two_near,8,4.3,340911.8,10748.6,351664.7,7afe7f4f2c0f67320fda822e41d2bcd12d6e2cc6df97d13b1a1ef75091d712d7
+20,5,replacement,tile8 g256 packed,packed,sm8_packed8_tile8,2,43510.9,114261.6,5016.0,162788.5,7afe7f4f2c0f67320fda822e41d2bcd12d6e2cc6df97d13b1a1ef75091d712d7
+20,6,combined,tile8 g256 packed,packed,sm8_packed8_tile8,2,48189.9,90134.4,4923.8,143248.1,7afe7f4f2c0f67320fda822e41d2bcd12d6e2cc6df97d13b1a1ef75091d712d7
+20,7,byte,byte,byte,sm8_full8,1,2.5,61350.7,163.2,61516.4,7afe7f4f2c0f67320fda822e41d2bcd12d6e2cc6df97d13b1a1ef75091d712d7
+20,8,packed,packed,packed,sm8_packed8,1,1.5,56327.3,134.8,56463.6,7afe7f4f2c0f67320fda822e41d2bcd12d6e2cc6df97d13b1a1ef75091d712d7
+20,9,cut5,tile8 g256 packed two_far memo_far,packed,sm8_memo_far_packed8_tile8_two_far,4,3327.7,142395.3,5469.2,151192.2,7afe7f4f2c0f67320fda822e41d2bcd12d6e2cc6df97d13b1a1ef75091d712d7
+20,10,random,two_far g256 memo_near,two_far,sm8_memo_near_packed8_two_far,3,76.0,92765.2,3800.4,96641.6,7afe7f4f2c0f67320fda822e41d2bcd12d6e2cc6df97d13b1a1ef75091d712d7
+20,11,hardware,tile8 tile32 tile64,tile8,sm8_tile32_tile64_tile8,3,43368.1,170708.4,3690.8,217767.3,7afe7f4f2c0f67320fda822e41d2bcd12d6e2cc6df97d13b1a1ef75091d712d7
+16,0,packed,packed,packed,sm8_packed8,1,16.3,43241.4,241.7,43499.4,9a835ca31a8c1920996761100aee6cf42876e8137e9332391735b4e63b25ac12
+16,1,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,memo_far,sm8_memo_far_memo_near_packed8_tile32_tile64_tile8_two_far_two_near,8,2.5,313498.7,42367.1,355868.3,9a835ca31a8c1920996761100aee6cf42876e8137e9332391735b4e63b25ac12
+16,2,combined,memo_far g256 two_near,memo_far,sm8_memo_far_packed8_two_near,3,45759.6,129717.6,9860.5,185337.7,9a835ca31a8c1920996761100aee6cf42876e8137e9332391735b4e63b25ac12
+16,3,random,tile64 packed tile8,packed,sm8_packed8_tile64_tile8,3,74.5,156103.4,21648.7,177826.6,9a835ca31a8c1920996761100aee6cf42876e8137e9332391735b4e63b25ac12
+16,4,replacement,memo_far g256 two_near,memo_far,sm8_memo_far_packed8_two_near,3,47038.0,102703.0,11454.5,161195.5,9a835ca31a8c1920996761100aee6cf42876e8137e9332391735b4e63b25ac12
+16,5,prior5,g256 packed memo_far two_far g64,memo_far,sm8_memo_far_packed8_two_far,3,8.9,124723.7,17410.1,142142.7,9a835ca31a8c1920996761100aee6cf42876e8137e9332391735b4e63b25ac12
+16,6,hardware,memo_far tile8 packed,memo_far,sm8_memo_far_packed8_tile8,3,50999.0,123495.5,10873.3,185367.8,9a835ca31a8c1920996761100aee6cf42876e8137e9332391735b4e63b25ac12
+16,7,geometry,memo_far g256 two_near,memo_far,sm8_memo_far_packed8_two_near,3,33493.1,109535.8,10548.5,153577.4,9a835ca31a8c1920996761100aee6cf42876e8137e9332391735b4e63b25ac12
+16,8,cut5,g256 memo_far two_near memo_near tile8,memo_far,sm8_memo_far_memo_near_packed8_tile8_two_near,5,2077.6,207402.6,17531.3,227011.5,9a835ca31a8c1920996761100aee6cf42876e8137e9332391735b4e63b25ac12
+16,9,guard,memo_far g256 packed,memo_far,sm8_memo_far_packed8,2,67.7,82900.6,19459.1,102427.4,9a835ca31a8c1920996761100aee6cf42876e8137e9332391735b4e63b25ac12
+16,10,byte,byte,byte,sm8_full8,1,3.3,44337.6,317.5,44658.4,9a835ca31a8c1920996761100aee6cf42876e8137e9332391735b4e63b25ac12
+16,11,prior,g256 packed memo_far,memo_far,sm8_memo_far_packed8,2,6.8,84261.6,20282.2,104550.6,9a835ca31a8c1920996761100aee6cf42876e8137e9332391735b4e63b25ac12
+6,0,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,memo_far,sm7_memo_far_memo_near_packed7_tile32_tile64_tile8_two_far_two_near,8,3.6,350103.8,16953.0,367060.4,b9fea9cb163eae00fade2e88e09d92edce786195d32629c90c050197d312afea
+6,1,guard,g256 packed g64,packed,sm7_packed7,1,75.3,56177.1,3333.0,59585.4,b9fea9cb163eae00fade2e88e09d92edce786195d32629c90c050197d312afea
+6,2,random,tile32 g64 two_near,g64,sm7_packed7_tile32_two_near,3,66.5,139347.5,3958.0,143372.0,b9fea9cb163eae00fade2e88e09d92edce786195d32629c90c050197d312afea
+6,3,replacement,tile8 tile32 g256,g256,sm7_packed7_tile32_tile8,3,48280.8,139587.6,4960.7,192829.1,b9fea9cb163eae00fade2e88e09d92edce786195d32629c90c050197d312afea
+6,4,prior,g256 packed memo_far,g256,sm7_memo_far_packed7,2,9.4,92096.2,3613.1,95718.7,b9fea9cb163eae00fade2e88e09d92edce786195d32629c90c050197d312afea
+6,5,geometry,tile8 g256 two_near,g256,sm7_packed7_tile8_two_near,3,31198.6,126022.1,8819.4,166040.1,b9fea9cb163eae00fade2e88e09d92edce786195d32629c90c050197d312afea
+6,6,prior5,g256 packed memo_far two_far g64,two_far,sm7_memo_far_packed7_two_far,3,8.1,140364.0,5683.1,146055.2,b9fea9cb163eae00fade2e88e09d92edce786195d32629c90c050197d312afea
+6,7,combined,tile8 tile32 g256,g256,sm7_packed7_tile32_tile8,3,52495.4,132412.2,3563.1,188470.7,b9fea9cb163eae00fade2e88e09d92edce786195d32629c90c050197d312afea
+6,8,hardware,tile8 tile32 tile64,tile8,sm7_tile32_tile64_tile8,3,49420.4,145987.7,3710.8,199118.9,b9fea9cb163eae00fade2e88e09d92edce786195d32629c90c050197d312afea
+6,9,byte,byte,byte,sm7_full7,1,1.5,51738.6,162.7,51902.8,b9fea9cb163eae00fade2e88e09d92edce786195d32629c90c050197d312afea
+6,10,packed,packed,packed,sm7_packed7,1,2.8,45702.7,155.3,45860.8,b9fea9cb163eae00fade2e88e09d92edce786195d32629c90c050197d312afea
+6,11,cut5,tile8 g256 packed two_far memo_far,packed,sm7_memo_far_packed7_tile8_two_far,4,2793.4,142642.3,11096.6,156532.3,b9fea9cb163eae00fade2e88e09d92edce786195d32629c90c050197d312afea
+35,0,byte,byte,byte,sm9_full9,1,4.2,39469.6,209.1,39682.9,400bb6cb7ad49196aed3bda1cff68fa9b6d4a9c8a7de1a7c62cf3aaccc8a9f25
+35,1,prior5,g256 packed memo_far two_far g64,g256,sm9_memo_far_packed9_two_far,3,6.0,98018.6,45983.0,144007.6,400bb6cb7ad49196aed3bda1cff68fa9b6d4a9c8a7de1a7c62cf3aaccc8a9f25
+35,2,replacement,memo_far g256 two_near,g256,sm9_memo_far_packed9_two_near,3,42927.5,114849.2,29225.6,187002.3,400bb6cb7ad49196aed3bda1cff68fa9b6d4a9c8a7de1a7c62cf3aaccc8a9f25
+35,3,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,packed,sm9_memo_far_memo_near_packed9_tile32_tile64_tile8_two_far_two_near,8,2.9,286454.3,96549.1,383006.3,400bb6cb7ad49196aed3bda1cff68fa9b6d4a9c8a7de1a7c62cf3aaccc8a9f25
+35,4,guard,memo_far g256 packed,g256,sm9_memo_far_packed9,2,58.2,93324.5,26926.1,120308.8,400bb6cb7ad49196aed3bda1cff68fa9b6d4a9c8a7de1a7c62cf3aaccc8a9f25
+35,5,packed,packed,packed,sm9_packed9,1,3.2,53971.9,223.3,54198.4,400bb6cb7ad49196aed3bda1cff68fa9b6d4a9c8a7de1a7c62cf3aaccc8a9f25
+35,6,cut5,g256 memo_far two_near memo_near packed,g256,sm9_memo_far_memo_near_packed9_two_near,4,2021.2,153833.0,42431.5,198285.7,400bb6cb7ad49196aed3bda1cff68fa9b6d4a9c8a7de1a7c62cf3aaccc8a9f25
+35,7,combined,memo_far g256 two_near,g256,sm9_memo_far_packed9_two_near,3,50802.4,130185.0,26348.0,207335.4,400bb6cb7ad49196aed3bda1cff68fa9b6d4a9c8a7de1a7c62cf3aaccc8a9f25
+35,8,geometry,memo_far two_near memo_near,memo_far,sm9_memo_far_memo_near_two_near,3,42239.4,127563.4,26259.1,196061.9,400bb6cb7ad49196aed3bda1cff68fa9b6d4a9c8a7de1a7c62cf3aaccc8a9f25
+35,9,prior,g256 packed memo_far,g256,sm9_memo_far_packed9,2,15.7,84838.9,25620.7,110475.3,400bb6cb7ad49196aed3bda1cff68fa9b6d4a9c8a7de1a7c62cf3aaccc8a9f25
+35,10,hardware,memo_far packed g64,memo_far,sm9_memo_far_packed9,2,64123.2,89652.2,25284.0,179059.4,400bb6cb7ad49196aed3bda1cff68fa9b6d4a9c8a7de1a7c62cf3aaccc8a9f25
+35,11,random,two_far g256 memo_near,g256,sm9_memo_near_packed9_two_far,3,66.9,108678.9,25959.0,134704.8,400bb6cb7ad49196aed3bda1cff68fa9b6d4a9c8a7de1a7c62cf3aaccc8a9f25
+14,0,hardware,packed g64 g256,g256,sm8_packed8,1,53645.0,57455.7,6479.3,117580.0,6e3897155a243c27b229166a38e178bcff61bb97e225527a37b04ab59ebb29d2
+14,1,random,two_far g256 memo_near,g256,sm8_memo_near_packed8_two_far,3,70.0,120537.5,7132.4,127739.9,6e3897155a243c27b229166a38e178bcff61bb97e225527a37b04ab59ebb29d2
+14,2,geometry,g64 g256 packed,g256,sm8_packed8,1,42124.3,55352.1,6290.0,103766.4,6e3897155a243c27b229166a38e178bcff61bb97e225527a37b04ab59ebb29d2
+14,3,guard,g256 packed g64,g256,sm8_packed8,1,75.9,52243.3,7385.6,59704.8,6e3897155a243c27b229166a38e178bcff61bb97e225527a37b04ab59ebb29d2
+14,4,combined,g64 g256 packed,g256,sm8_packed8,1,52385.8,45042.5,6540.7,103969.0,6e3897155a243c27b229166a38e178bcff61bb97e225527a37b04ab59ebb29d2
+14,5,prior,g256 packed memo_far,g256,sm8_memo_far_packed8,2,5.5,101936.5,7770.9,109712.9,6e3897155a243c27b229166a38e178bcff61bb97e225527a37b04ab59ebb29d2
+14,6,replacement,g256 packed two_far,g256,sm8_packed8_two_far,2,45825.0,91318.3,5985.5,143128.8,6e3897155a243c27b229166a38e178bcff61bb97e225527a37b04ab59ebb29d2
+14,7,packed,packed,packed,sm8_packed8,1,1.6,66450.5,373.1,66825.2,6e3897155a243c27b229166a38e178bcff61bb97e225527a37b04ab59ebb29d2
+14,8,cut5,g256 packed two_far memo_far two_near,g256,sm8_memo_far_packed8_two_far_two_near,4,3823.5,133755.6,8253.1,145832.2,6e3897155a243c27b229166a38e178bcff61bb97e225527a37b04ab59ebb29d2
+14,9,prior5,g256 packed memo_far two_far g64,g256,sm8_memo_far_packed8_two_far,3,9.2,107972.2,9830.3,117811.7,6e3897155a243c27b229166a38e178bcff61bb97e225527a37b04ab59ebb29d2
+14,10,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,g256,sm8_memo_far_memo_near_packed8_tile32_tile64_tile8_two_far_two_near,8,6.1,318956.0,23777.6,342739.7,6e3897155a243c27b229166a38e178bcff61bb97e225527a37b04ab59ebb29d2
+14,11,byte,byte,byte,sm8_full8,1,2.0,43077.4,187.7,43267.1,6e3897155a243c27b229166a38e178bcff61bb97e225527a37b04ab59ebb29d2
+25,0,cut5,g256 two_near memo_near packed two_far,g256,sm9_memo_near_packed9_two_far_two_near,4,3521.5,140005.5,19920.6,163447.6,184b79211fa244f8482b95ed1b1b367743808b1c2a738a29718505c6a97fc9ff
+25,1,prior,g256 packed memo_far,g256,sm9_memo_far_packed9,2,6.5,88723.1,12357.5,101087.1,184b79211fa244f8482b95ed1b1b367743808b1c2a738a29718505c6a97fc9ff
+25,2,hardware,packed g64 g256,g256,sm9_packed9,1,47369.7,58090.2,12090.1,117550.0,184b79211fa244f8482b95ed1b1b367743808b1c2a738a29718505c6a97fc9ff
+25,3,random,tile64 packed tile8,packed,sm9_packed9_tile64_tile8,3,59.0,149717.3,17713.5,167489.8,184b79211fa244f8482b95ed1b1b367743808b1c2a738a29718505c6a97fc9ff
+25,4,guard,g256 packed g64,g256,sm9_packed9,1,51.8,62649.8,13203.0,75904.6,184b79211fa244f8482b95ed1b1b367743808b1c2a738a29718505c6a97fc9ff
+25,5,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,packed,sm9_memo_far_memo_near_packed9_tile32_tile64_tile8_two_far_two_near,8,4.2,305139.2,50318.5,355461.9,184b79211fa244f8482b95ed1b1b367743808b1c2a738a29718505c6a97fc9ff
+25,6,geometry,g64 two_near memo_near,g64,sm9_memo_near_packed9_two_near,3,48647.7,106949.4,13956.5,169553.6,184b79211fa244f8482b95ed1b1b367743808b1c2a738a29718505c6a97fc9ff
+25,7,prior5,g256 packed memo_far two_far g64,packed,sm9_memo_far_packed9_two_far,3,6.6,110744.7,21294.3,132045.6,184b79211fa244f8482b95ed1b1b367743808b1c2a738a29718505c6a97fc9ff
+25,8,packed,packed,packed,sm9_packed9,1,2.8,49226.7,220.8,49450.3,184b79211fa244f8482b95ed1b1b367743808b1c2a738a29718505c6a97fc9ff
+25,9,byte,byte,byte,sm9_full9,1,3.1,43481.9,165.5,43650.5,184b79211fa244f8482b95ed1b1b367743808b1c2a738a29718505c6a97fc9ff
+25,10,combined,g64 g256 packed,g256,sm9_packed9,1,59720.1,57020.2,13481.0,130221.3,184b79211fa244f8482b95ed1b1b367743808b1c2a738a29718505c6a97fc9ff
+25,11,replacement,g256 packed two_far,g256,sm9_packed9_two_far,2,45635.0,109430.0,12935.5,168000.5,184b79211fa244f8482b95ed1b1b367743808b1c2a738a29718505c6a97fc9ff
+1,0,combined,g256 packed two_far,packed,sm7_packed7_two_far,2,43134.2,101425.1,5722.9,150282.2,5459887af25413ee66ab3df1635eb6fd325767586eb7a039f6805ead148124c3
+1,1,random,tile64 packed tile8,packed,sm7_packed7_tile64_tile8,3,83.6,143388.1,5602.1,149073.8,5459887af25413ee66ab3df1635eb6fd325767586eb7a039f6805ead148124c3
+1,2,guard,g256 packed g64,packed,sm7_packed7,1,145.3,49997.7,5280.5,55423.5,5459887af25413ee66ab3df1635eb6fd325767586eb7a039f6805ead148124c3
+1,3,cut5,g256 two_near memo_near packed two_far,packed,sm7_memo_near_packed7_two_far_two_near,4,4496.9,147331.2,6400.2,158228.3,5459887af25413ee66ab3df1635eb6fd325767586eb7a039f6805ead148124c3
+1,4,replacement,g256 packed two_far,packed,sm7_packed7_two_far,2,40429.0,70622.9,6613.6,117665.5,5459887af25413ee66ab3df1635eb6fd325767586eb7a039f6805ead148124c3
+1,5,prior,g256 packed memo_far,packed,sm7_memo_far_packed7,2,8.2,72994.5,3619.1,76621.8,5459887af25413ee66ab3df1635eb6fd325767586eb7a039f6805ead148124c3
+1,6,byte,byte,byte,sm7_full7,1,1.5,52363.0,141.7,52506.2,5459887af25413ee66ab3df1635eb6fd325767586eb7a039f6805ead148124c3
+1,7,prior5,g256 packed memo_far two_far g64,memo_far,sm7_memo_far_packed7_two_far,3,7.1,120478.9,7063.6,127549.6,5459887af25413ee66ab3df1635eb6fd325767586eb7a039f6805ead148124c3
+1,8,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,g256,sm7_memo_far_memo_near_packed7_tile32_tile64_tile8_two_far_two_near,8,3.4,269465.9,15735.8,285205.1,5459887af25413ee66ab3df1635eb6fd325767586eb7a039f6805ead148124c3
+1,9,geometry,g256 two_near memo_near,g256,sm7_memo_near_packed7_two_near,3,42692.3,111084.6,4131.7,157908.6,5459887af25413ee66ab3df1635eb6fd325767586eb7a039f6805ead148124c3
+1,10,hardware,tile64 tile32 tile8,tile32,sm7_tile32_tile64_tile8,3,46912.8,130250.3,5328.3,182491.4,5459887af25413ee66ab3df1635eb6fd325767586eb7a039f6805ead148124c3
+1,11,packed,packed,packed,sm7_packed7,1,4.7,41985.8,137.1,42127.6,5459887af25413ee66ab3df1635eb6fd325767586eb7a039f6805ead148124c3
+0,0,byte,byte,byte,sm7_full7,1,2.9,45540.6,138.5,45682.0,c64af9789ed68a898a39049188dfe6561c3dd6c41fbf723b73549c7cb085d583
+0,1,guard,g256 packed g64,g64,sm7_packed7,1,69.1,44485.0,4347.5,48901.6,c64af9789ed68a898a39049188dfe6561c3dd6c41fbf723b73549c7cb085d583
+0,2,combined,g256 packed two_far,packed,sm7_packed7_two_far,2,37429.1,80478.8,5248.8,123156.7,c64af9789ed68a898a39049188dfe6561c3dd6c41fbf723b73549c7cb085d583
+0,3,packed,packed,packed,sm7_packed7,1,2.2,51522.5,273.4,51798.1,c64af9789ed68a898a39049188dfe6561c3dd6c41fbf723b73549c7cb085d583
+0,4,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,g64,sm7_memo_far_memo_near_packed7_tile32_tile64_tile8_two_far_two_near,8,3.1,299938.2,13744.4,313685.7,c64af9789ed68a898a39049188dfe6561c3dd6c41fbf723b73549c7cb085d583
+0,5,prior,g256 packed memo_far,packed,sm7_memo_far_packed7,2,5.9,77910.7,5101.3,83017.9,c64af9789ed68a898a39049188dfe6561c3dd6c41fbf723b73549c7cb085d583
+0,6,geometry,g256 two_near memo_near,g256,sm7_memo_near_packed7_two_near,3,37401.6,113719.0,5670.5,156791.1,c64af9789ed68a898a39049188dfe6561c3dd6c41fbf723b73549c7cb085d583
+0,7,hardware,tile64 tile32 tile8,tile32,sm7_tile32_tile64_tile8,3,47429.0,138087.5,4971.2,190487.7,c64af9789ed68a898a39049188dfe6561c3dd6c41fbf723b73549c7cb085d583
+0,8,random,tile32 g64 two_near,g64,sm7_packed7_tile32_two_near,3,77.2,114964.0,3914.3,118955.5,c64af9789ed68a898a39049188dfe6561c3dd6c41fbf723b73549c7cb085d583
+0,9,prior5,g256 packed memo_far two_far g64,packed,sm7_memo_far_packed7_two_far,3,6.5,147737.8,9502.4,157246.7,c64af9789ed68a898a39049188dfe6561c3dd6c41fbf723b73549c7cb085d583
+0,10,replacement,g256 packed two_far,g256,sm7_packed7_two_far,2,36104.0,95184.0,4923.6,136211.6,c64af9789ed68a898a39049188dfe6561c3dd6c41fbf723b73549c7cb085d583
+0,11,cut5,g256 two_near memo_near packed two_far,packed,sm7_memo_near_packed7_two_far_two_near,4,4138.0,159992.4,8881.6,173012.0,c64af9789ed68a898a39049188dfe6561c3dd6c41fbf723b73549c7cb085d583
+3,0,packed,packed,packed,sm7_packed7,1,4.1,63318.1,218.6,63540.8,d114f7c9e84eb848d19a0bf419aff33938ac25480eafcd43ac0e61e43c1366f6
+3,1,hardware,memo_far tile64 tile32,memo_far,sm7_memo_far_tile32_tile64,3,44711.0,134397.3,8878.2,187986.5,d114f7c9e84eb848d19a0bf419aff33938ac25480eafcd43ac0e61e43c1366f6
+3,2,combined,memo_far g256 two_near,memo_far,sm7_memo_far_packed7_two_near,3,37173.4,127547.1,10234.2,174954.7,d114f7c9e84eb848d19a0bf419aff33938ac25480eafcd43ac0e61e43c1366f6
+3,3,geometry,memo_far g256 two_near,memo_far,sm7_memo_far_packed7_two_near,3,36346.8,129858.0,13589.1,179793.9,d114f7c9e84eb848d19a0bf419aff33938ac25480eafcd43ac0e61e43c1366f6
+3,4,prior5,g256 packed memo_far two_far g64,memo_far,sm7_memo_far_packed7_two_far,3,12.1,126343.0,15410.2,141765.3,d114f7c9e84eb848d19a0bf419aff33938ac25480eafcd43ac0e61e43c1366f6
+3,5,byte,byte,byte,sm7_full7,1,2.5,47128.4,237.3,47368.2,d114f7c9e84eb848d19a0bf419aff33938ac25480eafcd43ac0e61e43c1366f6
+3,6,cut5,g256 memo_far two_near memo_near tile8,memo_far,sm7_memo_far_memo_near_packed7_tile8_two_near,5,1878.0,188883.4,12578.5,203339.9,d114f7c9e84eb848d19a0bf419aff33938ac25480eafcd43ac0e61e43c1366f6
+3,7,replacement,memo_far g256 two_near,memo_far,sm7_memo_far_packed7_two_near,3,32699.9,130006.2,8589.3,171295.4,d114f7c9e84eb848d19a0bf419aff33938ac25480eafcd43ac0e61e43c1366f6
+3,8,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,memo_far,sm7_memo_far_memo_near_packed7_tile32_tile64_tile8_two_far_two_near,8,3.8,310698.4,29716.5,340418.7,d114f7c9e84eb848d19a0bf419aff33938ac25480eafcd43ac0e61e43c1366f6
+3,9,guard,memo_far g256 packed,memo_far,sm7_memo_far_packed7,2,110.7,98219.7,7343.2,105673.6,d114f7c9e84eb848d19a0bf419aff33938ac25480eafcd43ac0e61e43c1366f6
+3,10,random,tile32 g64 two_near,g64,sm7_packed7_tile32_two_near,3,129.4,128469.9,9107.6,137706.9,d114f7c9e84eb848d19a0bf419aff33938ac25480eafcd43ac0e61e43c1366f6
+3,11,prior,g256 packed memo_far,memo_far,sm7_memo_far_packed7,2,8.4,92919.0,14754.7,107682.1,d114f7c9e84eb848d19a0bf419aff33938ac25480eafcd43ac0e61e43c1366f6
+34,0,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,memo_far,sm9_memo_far_memo_near_packed9_tile32_tile64_tile8_two_far_two_near,8,4.7,319945.3,106262.6,426212.6,fa831efaf6466f5182ee9cdd645cd08dcc25ab4b6c41b8f54f8ca0ad386d6019
+34,1,packed,packed,packed,sm9_packed9,1,2.6,54632.9,203.8,54839.3,fa831efaf6466f5182ee9cdd645cd08dcc25ab4b6c41b8f54f8ca0ad386d6019
+34,2,cut5,g256 memo_far two_near memo_near packed,g256,sm9_memo_far_memo_near_packed9_two_near,4,4622.8,144450.8,48919.3,197992.9,fa831efaf6466f5182ee9cdd645cd08dcc25ab4b6c41b8f54f8ca0ad386d6019
+34,3,prior5,g256 packed memo_far two_far g64,g256,sm9_memo_far_packed9_two_far,3,6.7,128172.5,49340.9,177520.1,fa831efaf6466f5182ee9cdd645cd08dcc25ab4b6c41b8f54f8ca0ad386d6019
+34,4,byte,byte,byte,sm9_full9,1,2.9,41957.9,221.0,42181.8,fa831efaf6466f5182ee9cdd645cd08dcc25ab4b6c41b8f54f8ca0ad386d6019
+34,5,guard,memo_far g256 packed,packed,sm9_memo_far_packed9,2,54.1,77664.9,30586.4,108305.4,fa831efaf6466f5182ee9cdd645cd08dcc25ab4b6c41b8f54f8ca0ad386d6019
+34,6,replacement,memo_far g256 two_near,g256,sm9_memo_far_packed9_two_near,3,50391.6,109208.0,30401.5,190001.1,fa831efaf6466f5182ee9cdd645cd08dcc25ab4b6c41b8f54f8ca0ad386d6019
+34,7,prior,g256 packed memo_far,g256,sm9_memo_far_packed9,2,20.5,79503.9,30981.1,110505.5,fa831efaf6466f5182ee9cdd645cd08dcc25ab4b6c41b8f54f8ca0ad386d6019
+34,8,random,tile64 packed tile8,packed,sm9_packed9_tile64_tile8,3,48.0,166842.0,34060.2,200950.2,fa831efaf6466f5182ee9cdd645cd08dcc25ab4b6c41b8f54f8ca0ad386d6019
+34,9,geometry,memo_far two_near memo_near,memo_far,sm9_memo_far_memo_near_two_near,3,53070.1,113096.7,31195.8,197362.6,fa831efaf6466f5182ee9cdd645cd08dcc25ab4b6c41b8f54f8ca0ad386d6019
+34,10,combined,memo_far g256 two_near,g256,sm9_memo_far_packed9_two_near,3,52218.4,122952.7,41383.6,216554.7,fa831efaf6466f5182ee9cdd645cd08dcc25ab4b6c41b8f54f8ca0ad386d6019
+34,11,hardware,memo_far packed g64,packed,sm9_memo_far_packed9,2,56209.4,78490.7,42923.0,177623.1,fa831efaf6466f5182ee9cdd645cd08dcc25ab4b6c41b8f54f8ca0ad386d6019
+5,0,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,memo_far,sm7_memo_far_memo_near_packed7_tile32_tile64_tile8_two_far_two_near,8,5.7,268625.0,13370.1,282000.8,eb606d54fc273bf744d0afe4c05aec208f1248f6978738dbfa6fb4d09249fdc7
+5,1,hardware,memo_far tile64 tile32,memo_far,sm7_memo_far_tile32_tile64,3,30451.5,138490.7,4779.3,173721.5,eb606d54fc273bf744d0afe4c05aec208f1248f6978738dbfa6fb4d09249fdc7
+5,2,prior,g256 packed memo_far,memo_far,sm7_memo_far_packed7,2,11.2,81348.9,3439.2,84799.3,eb606d54fc273bf744d0afe4c05aec208f1248f6978738dbfa6fb4d09249fdc7
+5,3,geometry,memo_far g256 two_near,memo_far,sm7_memo_far_packed7_two_near,3,38190.9,125976.5,3311.3,167478.7,eb606d54fc273bf744d0afe4c05aec208f1248f6978738dbfa6fb4d09249fdc7
+5,4,random,two_far g256 memo_near,two_far,sm7_memo_near_packed7_two_far,3,45.8,129071.5,4034.6,133151.9,eb606d54fc273bf744d0afe4c05aec208f1248f6978738dbfa6fb4d09249fdc7
+5,5,replacement,memo_far g256 two_near,memo_far,sm7_memo_far_packed7_two_near,3,42473.1,135457.6,4337.5,182268.2,eb606d54fc273bf744d0afe4c05aec208f1248f6978738dbfa6fb4d09249fdc7
+5,6,guard,memo_far g256 packed,memo_far,sm7_memo_far_packed7,2,56.2,78740.1,3282.3,82078.6,eb606d54fc273bf744d0afe4c05aec208f1248f6978738dbfa6fb4d09249fdc7
+5,7,combined,memo_far g256 two_near,memo_far,sm7_memo_far_packed7_two_near,3,31316.5,105142.7,3814.6,140273.8,eb606d54fc273bf744d0afe4c05aec208f1248f6978738dbfa6fb4d09249fdc7
+5,8,prior5,g256 packed memo_far two_far g64,memo_far,sm7_memo_far_packed7_two_far,3,6.2,115862.5,11232.7,127101.4,eb606d54fc273bf744d0afe4c05aec208f1248f6978738dbfa6fb4d09249fdc7
+5,9,packed,packed,packed,sm7_packed7,1,4.5,60909.2,198.0,61111.7,eb606d54fc273bf744d0afe4c05aec208f1248f6978738dbfa6fb4d09249fdc7
+5,10,cut5,g256 memo_far two_near memo_near tile8,memo_far,sm7_memo_far_memo_near_packed7_tile8_two_near,5,3920.4,190695.2,6021.0,200636.6,eb606d54fc273bf744d0afe4c05aec208f1248f6978738dbfa6fb4d09249fdc7
+5,11,byte,byte,byte,sm7_full7,1,2.4,43432.2,140.1,43574.7,eb606d54fc273bf744d0afe4c05aec208f1248f6978738dbfa6fb4d09249fdc7
+12,0,replacement,g256 packed two_far,g256,sm8_packed8_two_far,2,39347.0,73867.0,12133.5,125347.5,36ade72d0fdd1b0a46e985875bcf26374cc9a32db2a7f9a6a486eaf06868c811
+12,1,hardware,packed g64 g256,g256,sm8_packed8,1,32617.2,38864.5,11587.1,83068.8,36ade72d0fdd1b0a46e985875bcf26374cc9a32db2a7f9a6a486eaf06868c811
+12,2,packed,packed,packed,sm8_packed8,1,1.9,46856.7,310.3,47168.9,36ade72d0fdd1b0a46e985875bcf26374cc9a32db2a7f9a6a486eaf06868c811
+12,3,combined,g64 g256 packed,g256,sm8_packed8,1,36629.2,52851.1,11158.3,100638.6,36ade72d0fdd1b0a46e985875bcf26374cc9a32db2a7f9a6a486eaf06868c811
+12,4,random,tile32 g64 two_near,g64,sm8_packed8_tile32_two_near,3,43.2,131585.0,20419.3,152047.5,36ade72d0fdd1b0a46e985875bcf26374cc9a32db2a7f9a6a486eaf06868c811
+12,5,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,g256,sm8_memo_far_memo_near_packed8_tile32_tile64_tile8_two_far_two_near,8,3.3,305854.6,55770.4,361628.3,36ade72d0fdd1b0a46e985875bcf26374cc9a32db2a7f9a6a486eaf06868c811
+12,6,byte,byte,byte,sm8_full8,1,2.1,65346.7,321.2,65670.0,36ade72d0fdd1b0a46e985875bcf26374cc9a32db2a7f9a6a486eaf06868c811
+12,7,guard,g256 packed g64,g256,sm8_packed8,1,94.8,62332.8,13680.3,76107.9,36ade72d0fdd1b0a46e985875bcf26374cc9a32db2a7f9a6a486eaf06868c811
+12,8,geometry,g64 g256 two_near,g256,sm8_packed8_two_near,2,62160.0,102961.8,14377.9,179499.7,36ade72d0fdd1b0a46e985875bcf26374cc9a32db2a7f9a6a486eaf06868c811
+12,9,prior,g256 packed memo_far,g256,sm8_memo_far_packed8,2,13.3,83397.9,12283.2,95694.4,36ade72d0fdd1b0a46e985875bcf26374cc9a32db2a7f9a6a486eaf06868c811
+12,10,prior5,g256 packed memo_far two_far g64,g256,sm8_memo_far_packed8_two_far,3,13.3,113598.8,24836.4,138448.5,36ade72d0fdd1b0a46e985875bcf26374cc9a32db2a7f9a6a486eaf06868c811
+12,11,cut5,g256 two_near memo_near packed two_far,g256,sm8_memo_near_packed8_two_far_two_near,4,2841.8,137823.4,20192.1,160857.3,36ade72d0fdd1b0a46e985875bcf26374cc9a32db2a7f9a6a486eaf06868c811
+33,0,byte,byte,byte,sm9_full9,1,3.5,48949.4,222.9,49175.8,6bd28f9066749bbf0601692de24f8cf0a8289a95ca4b56eaa5dabd0203c3b06b
+33,1,geometry,memo_far two_near memo_near,memo_far,sm9_memo_far_memo_near_two_near,3,57350.6,131342.6,13229.2,201922.4,6bd28f9066749bbf0601692de24f8cf0a8289a95ca4b56eaa5dabd0203c3b06b
+33,2,prior5,g256 packed memo_far two_far g64,g256,sm9_memo_far_packed9_two_far,3,6.8,116462.0,26043.1,142511.9,6bd28f9066749bbf0601692de24f8cf0a8289a95ca4b56eaa5dabd0203c3b06b
+33,3,random,tile32 g64 two_near,g64,sm9_packed9_tile32_two_near,3,103.9,126924.7,14423.7,141452.3,6bd28f9066749bbf0601692de24f8cf0a8289a95ca4b56eaa5dabd0203c3b06b
+33,4,packed,packed,packed,sm9_packed9,1,2.7,44492.4,255.5,44750.6,6bd28f9066749bbf0601692de24f8cf0a8289a95ca4b56eaa5dabd0203c3b06b
+33,5,combined,memo_far g256 two_near,g256,sm9_memo_far_packed9_two_near,3,49784.9,109749.5,13230.3,172764.7,6bd28f9066749bbf0601692de24f8cf0a8289a95ca4b56eaa5dabd0203c3b06b
+33,6,hardware,memo_far packed g64,packed,sm9_memo_far_packed9,2,48153.2,90920.5,13369.9,152443.6,6bd28f9066749bbf0601692de24f8cf0a8289a95ca4b56eaa5dabd0203c3b06b
+33,7,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,g256,sm9_memo_far_memo_near_packed9_tile32_tile64_tile8_two_far_two_near,8,4.3,289613.4,43487.2,333104.9,6bd28f9066749bbf0601692de24f8cf0a8289a95ca4b56eaa5dabd0203c3b06b
+33,8,prior,g256 packed memo_far,memo_far,sm9_memo_far_packed9,2,10.5,99560.7,14050.8,113622.0,6bd28f9066749bbf0601692de24f8cf0a8289a95ca4b56eaa5dabd0203c3b06b
+33,9,cut5,g256 memo_far two_near memo_near packed,g256,sm9_memo_far_memo_near_packed9_two_near,4,2668.6,163762.8,24071.8,190503.2,6bd28f9066749bbf0601692de24f8cf0a8289a95ca4b56eaa5dabd0203c3b06b
+33,10,guard,memo_far g256 packed,memo_far,sm9_memo_far_packed9,2,60.0,88172.4,13130.2,101362.6,6bd28f9066749bbf0601692de24f8cf0a8289a95ca4b56eaa5dabd0203c3b06b
+33,11,replacement,memo_far g256 two_near,memo_far,sm9_memo_far_packed9_two_near,3,40922.1,109721.8,13238.2,163882.1,6bd28f9066749bbf0601692de24f8cf0a8289a95ca4b56eaa5dabd0203c3b06b
+17,0,guard,memo_far g256 packed,memo_far,sm8_memo_far_packed8,2,64.6,87136.5,5606.9,92808.0,1b4645b2dc3e25f45763209da85db4c28b067f7dfadd08c055a1c9acf576d58a
+17,1,cut5,g256 memo_far two_near memo_near tile8,memo_far,sm8_memo_far_memo_near_packed8_tile8_two_near,5,3712.0,199836.7,9651.9,213200.6,1b4645b2dc3e25f45763209da85db4c28b067f7dfadd08c055a1c9acf576d58a
+17,2,prior5,g256 packed memo_far two_far g64,memo_far,sm8_memo_far_packed8_two_far,3,6.1,111276.6,10068.3,121351.0,1b4645b2dc3e25f45763209da85db4c28b067f7dfadd08c055a1c9acf576d58a
+17,3,packed,packed,packed,sm8_packed8,1,3.3,50565.6,152.9,50721.8,1b4645b2dc3e25f45763209da85db4c28b067f7dfadd08c055a1c9acf576d58a
+17,4,random,two_far g256 memo_near,g256,sm8_memo_near_packed8_two_far,3,66.3,129449.1,6266.8,135782.2,1b4645b2dc3e25f45763209da85db4c28b067f7dfadd08c055a1c9acf576d58a
+17,5,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,memo_far,sm8_memo_far_memo_near_packed8_tile32_tile64_tile8_two_far_two_near,8,4.1,294933.1,21781.7,316718.9,1b4645b2dc3e25f45763209da85db4c28b067f7dfadd08c055a1c9acf576d58a
+17,6,byte,byte,byte,sm8_full8,1,2.6,56947.1,227.8,57177.5,1b4645b2dc3e25f45763209da85db4c28b067f7dfadd08c055a1c9acf576d58a
+17,7,combined,memo_far g256 two_near,memo_far,sm8_memo_far_packed8_two_near,3,43064.2,114271.6,5442.5,162778.3,1b4645b2dc3e25f45763209da85db4c28b067f7dfadd08c055a1c9acf576d58a
+17,8,replacement,memo_far g256 two_near,memo_far,sm8_memo_far_packed8_two_near,3,49891.3,115785.2,4269.5,169946.0,1b4645b2dc3e25f45763209da85db4c28b067f7dfadd08c055a1c9acf576d58a
+17,9,hardware,memo_far packed g64,memo_far,sm8_memo_far_packed8,2,51948.2,72790.6,4967.1,129705.9,1b4645b2dc3e25f45763209da85db4c28b067f7dfadd08c055a1c9acf576d58a
+17,10,geometry,memo_far g256 two_near,memo_far,sm8_memo_far_packed8_two_near,3,43031.1,109248.3,7607.4,159886.8,1b4645b2dc3e25f45763209da85db4c28b067f7dfadd08c055a1c9acf576d58a
+17,11,prior,g256 packed memo_far,memo_far,sm8_memo_far_packed8,2,8.7,96422.1,5945.7,102376.5,1b4645b2dc3e25f45763209da85db4c28b067f7dfadd08c055a1c9acf576d58a
+27,0,hardware,memo_far packed g64,memo_far,sm9_memo_far_packed9,2,46788.9,82332.7,10684.5,139806.1,2a3ce8adc46e5ac54a86835d6d0c025356a2c86dcc0777f427cdcd50bc50a8f1
+27,1,combined,memo_far g256 two_near,memo_far,sm9_memo_far_packed9_two_near,3,48592.2,120411.6,8725.4,177729.2,2a3ce8adc46e5ac54a86835d6d0c025356a2c86dcc0777f427cdcd50bc50a8f1
+27,2,byte,byte,byte,sm9_full9,1,2.7,56573.4,325.4,56901.5,2a3ce8adc46e5ac54a86835d6d0c025356a2c86dcc0777f427cdcd50bc50a8f1
+27,3,random,tile32 g64 two_near,two_near,sm9_packed9_tile32_two_near,3,164.1,138548.7,11651.9,150364.7,2a3ce8adc46e5ac54a86835d6d0c025356a2c86dcc0777f427cdcd50bc50a8f1
+27,4,geometry,memo_far two_near memo_near,memo_far,sm9_memo_far_memo_near_two_near,3,43300.0,147564.9,8994.0,199858.9,2a3ce8adc46e5ac54a86835d6d0c025356a2c86dcc0777f427cdcd50bc50a8f1
+27,5,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,memo_far,sm9_memo_far_memo_near_packed9_tile32_tile64_tile8_two_far_two_near,8,4.0,349485.0,38341.5,387830.5,2a3ce8adc46e5ac54a86835d6d0c025356a2c86dcc0777f427cdcd50bc50a8f1
+27,6,prior5,g256 packed memo_far two_far g64,memo_far,sm9_memo_far_packed9_two_far,3,9.3,118034.3,16317.8,134361.4,2a3ce8adc46e5ac54a86835d6d0c025356a2c86dcc0777f427cdcd50bc50a8f1
+27,7,prior,g256 packed memo_far,memo_far,sm9_memo_far_packed9,2,6.8,95950.4,9877.9,105835.1,2a3ce8adc46e5ac54a86835d6d0c025356a2c86dcc0777f427cdcd50bc50a8f1
+27,8,replacement,memo_far g256 two_near,memo_far,sm9_memo_far_packed9_two_near,3,55472.7,104852.5,8703.1,169028.3,2a3ce8adc46e5ac54a86835d6d0c025356a2c86dcc0777f427cdcd50bc50a8f1
+27,9,guard,memo_far g256 packed,memo_far,sm9_memo_far_packed9,2,70.0,83976.6,10816.1,94862.7,2a3ce8adc46e5ac54a86835d6d0c025356a2c86dcc0777f427cdcd50bc50a8f1
+27,10,cut5,g256 memo_far two_near memo_near packed,memo_far,sm9_memo_far_memo_near_packed9_two_near,4,2299.2,135018.0,30888.9,168206.1,2a3ce8adc46e5ac54a86835d6d0c025356a2c86dcc0777f427cdcd50bc50a8f1
+27,11,packed,packed,packed,sm9_packed9,1,2.1,45619.6,208.7,45830.4,2a3ce8adc46e5ac54a86835d6d0c025356a2c86dcc0777f427cdcd50bc50a8f1
+21,0,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,g256,sm8_memo_far_memo_near_packed8_tile32_tile64_tile8_two_far_two_near,8,4.0,296003.2,26430.5,322437.7,0a546ad4fa6af0866bdffff4a2c85236f5bf411fbcbe7eb007de997a21666d92
+21,1,combined,memo_far g256 two_near,g256,sm8_memo_far_packed8_two_near,3,50832.8,123259.4,10588.8,184681.0,0a546ad4fa6af0866bdffff4a2c85236f5bf411fbcbe7eb007de997a21666d92
+21,2,byte,byte,byte,sm8_full8,1,3.9,39254.5,196.2,39454.6,0a546ad4fa6af0866bdffff4a2c85236f5bf411fbcbe7eb007de997a21666d92
+21,3,guard,memo_far g256 packed,g256,sm8_memo_far_packed8,2,54.5,89806.5,5404.8,95265.8,0a546ad4fa6af0866bdffff4a2c85236f5bf411fbcbe7eb007de997a21666d92
+21,4,prior,g256 packed memo_far,g256,sm8_memo_far_packed8,2,5.5,90465.9,4866.2,95337.6,0a546ad4fa6af0866bdffff4a2c85236f5bf411fbcbe7eb007de997a21666d92
+21,5,hardware,memo_far packed g64,packed,sm8_memo_far_packed8,2,43791.7,94618.8,7084.9,145495.4,0a546ad4fa6af0866bdffff4a2c85236f5bf411fbcbe7eb007de997a21666d92
+21,6,packed,packed,packed,sm8_packed8,1,2.3,42847.3,140.9,42990.5,0a546ad4fa6af0866bdffff4a2c85236f5bf411fbcbe7eb007de997a21666d92
+21,7,cut5,g256 memo_far two_near memo_near tile8,g256,sm8_memo_far_memo_near_packed8_tile8_two_near,5,1783.1,215013.0,10094.9,226891.0,0a546ad4fa6af0866bdffff4a2c85236f5bf411fbcbe7eb007de997a21666d92
+21,8,random,tile32 g64 two_near,g64,sm8_packed8_tile32_two_near,3,49.0,128068.2,7536.1,135653.3,0a546ad4fa6af0866bdffff4a2c85236f5bf411fbcbe7eb007de997a21666d92
+21,9,prior5,g256 packed memo_far two_far g64,g256,sm8_memo_far_packed8_two_far,3,7.0,108674.3,8771.1,117452.4,0a546ad4fa6af0866bdffff4a2c85236f5bf411fbcbe7eb007de997a21666d92
+21,10,geometry,memo_far g256 two_near,g256,sm8_memo_far_packed8_two_near,3,44387.4,112432.9,7719.0,164539.3,0a546ad4fa6af0866bdffff4a2c85236f5bf411fbcbe7eb007de997a21666d92
+21,11,replacement,memo_far g256 two_near,g256,sm8_memo_far_packed8_two_near,3,34022.4,117302.5,5805.4,157130.3,0a546ad4fa6af0866bdffff4a2c85236f5bf411fbcbe7eb007de997a21666d92
+18,0,random,tile32 g64 two_near,g64,sm8_packed8_tile32_two_near,3,60.5,111001.7,3952.0,115014.2,26c75f248dcb0f00aff8d9c05cd09abe3902d5f40fa058850141a8358730d5d7
+18,1,byte,byte,byte,sm8_full8,1,2.0,41800.2,165.9,41968.1,26c75f248dcb0f00aff8d9c05cd09abe3902d5f40fa058850141a8358730d5d7
+18,2,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,packed,sm8_memo_far_memo_near_packed8_tile32_tile64_tile8_two_far_two_near,8,2.9,264930.6,10663.6,275597.1,26c75f248dcb0f00aff8d9c05cd09abe3902d5f40fa058850141a8358730d5d7
+18,3,hardware,tile8 tile32 tile64,tile8,sm8_tile32_tile64_tile8,3,38701.6,167033.6,5481.7,211216.9,26c75f248dcb0f00aff8d9c05cd09abe3902d5f40fa058850141a8358730d5d7
+18,4,combined,tile8 g256 packed,packed,sm8_packed8_tile8,2,35501.4,86343.0,4533.4,126377.8,26c75f248dcb0f00aff8d9c05cd09abe3902d5f40fa058850141a8358730d5d7
+18,5,geometry,tile8 g256 two_near,g256,sm8_packed8_tile8_two_near,3,42703.2,107981.9,3683.7,154368.8,26c75f248dcb0f00aff8d9c05cd09abe3902d5f40fa058850141a8358730d5d7
+18,6,cut5,tile8 g256 two_near memo_near packed,packed,sm8_memo_near_packed8_tile8_two_near,4,2940.9,152622.7,6510.5,162074.1,26c75f248dcb0f00aff8d9c05cd09abe3902d5f40fa058850141a8358730d5d7
+18,7,guard,g256 packed g64,g64,sm8_packed8,1,64.5,62068.5,5339.4,67472.4,26c75f248dcb0f00aff8d9c05cd09abe3902d5f40fa058850141a8358730d5d7
+18,8,prior,g256 packed memo_far,packed,sm8_memo_far_packed8,2,8.4,81465.9,3219.4,84693.7,26c75f248dcb0f00aff8d9c05cd09abe3902d5f40fa058850141a8358730d5d7
+18,9,replacement,tile8 g256 packed,packed,sm8_packed8_tile8,2,43848.1,84132.2,3620.4,131600.7,26c75f248dcb0f00aff8d9c05cd09abe3902d5f40fa058850141a8358730d5d7
+18,10,packed,packed,packed,sm8_packed8,1,1.7,54534.9,150.3,54686.9,26c75f248dcb0f00aff8d9c05cd09abe3902d5f40fa058850141a8358730d5d7
+18,11,prior5,g256 packed memo_far two_far g64,packed,sm8_memo_far_packed8_two_far,3,9.9,122458.3,7531.8,130000.0,26c75f248dcb0f00aff8d9c05cd09abe3902d5f40fa058850141a8358730d5d7
+29,0,prior,g256 packed memo_far,memo_far,sm9_memo_far_packed9,2,10.8,70984.5,22244.0,93239.3,7fe014e76b06dde9ea7d5c3bbdf6c401546bbc6905bd3bf72f0e84785691ca84
+29,1,geometry,memo_far two_near memo_near,memo_far,sm9_memo_far_memo_near_two_near,3,42177.6,120173.2,21133.5,183484.3,7fe014e76b06dde9ea7d5c3bbdf6c401546bbc6905bd3bf72f0e84785691ca84
+29,2,byte,byte,byte,sm9_full9,1,1.6,51609.4,273.2,51884.2,7fe014e76b06dde9ea7d5c3bbdf6c401546bbc6905bd3bf72f0e84785691ca84
+29,3,cut5,g256 memo_far two_near memo_near packed,memo_far,sm9_memo_far_memo_near_packed9_two_near,4,2689.0,140025.3,40800.2,183514.5,7fe014e76b06dde9ea7d5c3bbdf6c401546bbc6905bd3bf72f0e84785691ca84
+29,4,replacement,memo_far g256 two_near,memo_far,sm9_memo_far_packed9_two_near,3,39192.5,127085.8,22526.6,188804.9,7fe014e76b06dde9ea7d5c3bbdf6c401546bbc6905bd3bf72f0e84785691ca84
+29,5,packed,packed,packed,sm9_packed9,1,4.0,64650.2,240.8,64895.0,7fe014e76b06dde9ea7d5c3bbdf6c401546bbc6905bd3bf72f0e84785691ca84
+29,6,random,two_far g256 memo_near,g256,sm9_memo_near_packed9_two_far,3,85.7,113180.1,30497.8,143763.6,7fe014e76b06dde9ea7d5c3bbdf6c401546bbc6905bd3bf72f0e84785691ca84
+29,7,guard,memo_far g256 packed,memo_far,sm9_memo_far_packed9,2,103.7,83855.0,23036.4,106995.1,7fe014e76b06dde9ea7d5c3bbdf6c401546bbc6905bd3bf72f0e84785691ca84
+29,8,prior5,g256 packed memo_far two_far g64,memo_far,sm9_memo_far_packed9_two_far,3,6.5,108441.9,41794.3,150242.7,7fe014e76b06dde9ea7d5c3bbdf6c401546bbc6905bd3bf72f0e84785691ca84
+29,9,hardware,memo_far packed g64,memo_far,sm9_memo_far_packed9,2,46598.5,80463.3,27043.4,154105.2,7fe014e76b06dde9ea7d5c3bbdf6c401546bbc6905bd3bf72f0e84785691ca84
+29,10,combined,memo_far g256 two_near,memo_far,sm9_memo_far_packed9_two_near,3,45993.8,96901.9,21398.2,164293.9,7fe014e76b06dde9ea7d5c3bbdf6c401546bbc6905bd3bf72f0e84785691ca84
+29,11,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,memo_far,sm9_memo_far_memo_near_packed9_tile32_tile64_tile8_two_far_two_near,8,2.5,300693.2,151868.3,452564.0,7fe014e76b06dde9ea7d5c3bbdf6c401546bbc6905bd3bf72f0e84785691ca84
+22,0,guard,memo_far g256 packed,g256,sm8_memo_far_packed8,2,175.4,103110.4,4879.9,108165.7,713e1b0f64adb14bcd39d346ba19384f92ec54b380019054897798f30d5ac953
+22,1,cut5,g256 memo_far two_near memo_near tile8,g256,sm8_memo_far_memo_near_packed8_tile8_two_near,5,6441.1,183897.0,10020.0,200358.1,713e1b0f64adb14bcd39d346ba19384f92ec54b380019054897798f30d5ac953
+22,2,hardware,memo_far packed g64,memo_far,sm8_memo_far_packed8,2,36343.3,77550.1,5787.1,119680.5,713e1b0f64adb14bcd39d346ba19384f92ec54b380019054897798f30d5ac953
+22,3,prior5,g256 packed memo_far two_far g64,g256,sm8_memo_far_packed8_two_far,3,5.8,114422.1,8401.0,122828.9,713e1b0f64adb14bcd39d346ba19384f92ec54b380019054897798f30d5ac953
+22,4,packed,packed,packed,sm8_packed8,1,3.2,58393.4,438.4,58835.0,713e1b0f64adb14bcd39d346ba19384f92ec54b380019054897798f30d5ac953
+22,5,prior,g256 packed memo_far,g256,sm8_memo_far_packed8,2,5.6,78324.4,4721.7,83051.7,713e1b0f64adb14bcd39d346ba19384f92ec54b380019054897798f30d5ac953
+22,6,replacement,memo_far g256 two_near,g256,sm8_memo_far_packed8_two_near,3,44306.4,122694.9,5504.3,172505.6,713e1b0f64adb14bcd39d346ba19384f92ec54b380019054897798f30d5ac953
+22,7,geometry,memo_far two_near memo_near,memo_far,sm8_memo_far_memo_near_two_near,3,36677.6,128536.2,6424.3,171638.1,713e1b0f64adb14bcd39d346ba19384f92ec54b380019054897798f30d5ac953
+22,8,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,g256,sm8_memo_far_memo_near_packed8_tile32_tile64_tile8_two_far_two_near,8,3.1,301961.0,21512.8,323476.9,713e1b0f64adb14bcd39d346ba19384f92ec54b380019054897798f30d5ac953
+22,9,byte,byte,byte,sm8_full8,1,1.8,37262.9,248.2,37512.9,713e1b0f64adb14bcd39d346ba19384f92ec54b380019054897798f30d5ac953
+22,10,combined,memo_far g256 two_near,g256,sm8_memo_far_packed8_two_near,3,36345.5,113216.4,6935.1,156497.0,713e1b0f64adb14bcd39d346ba19384f92ec54b380019054897798f30d5ac953
+22,11,random,tile64 packed tile8,packed,sm8_packed8_tile64_tile8,3,66.7,147487.2,8941.2,156495.1,713e1b0f64adb14bcd39d346ba19384f92ec54b380019054897798f30d5ac953
+8,0,hardware,tile8 tile32 tile64,tile8,sm7_tile32_tile64_tile8,3,34208.8,151601.3,7644.0,193454.1,0e03faba20fb87a32e33ac5942235191ba12df46f1202b0624e0124a21f7c192
+8,1,random,two_far g256 memo_near,two_far,sm7_memo_near_packed7_two_far,3,66.3,133548.0,5672.5,139286.8,0e03faba20fb87a32e33ac5942235191ba12df46f1202b0624e0124a21f7c192
+8,2,byte,byte,byte,sm7_full7,1,6.4,54246.9,277.6,54530.9,0e03faba20fb87a32e33ac5942235191ba12df46f1202b0624e0124a21f7c192
+8,3,packed,packed,packed,sm7_packed7,1,2.2,51465.2,204.4,51671.8,0e03faba20fb87a32e33ac5942235191ba12df46f1202b0624e0124a21f7c192
+8,4,guard,g256 packed g64,packed,sm7_packed7,1,57.1,46488.4,4305.0,50850.5,0e03faba20fb87a32e33ac5942235191ba12df46f1202b0624e0124a21f7c192
+8,5,combined,tile8 tile32 g256,g256,sm7_packed7_tile32_tile8,3,45050.0,125287.6,4850.0,175187.6,0e03faba20fb87a32e33ac5942235191ba12df46f1202b0624e0124a21f7c192
+8,6,replacement,tile8 tile32 g256,g256,sm7_packed7_tile32_tile8,3,40795.5,121024.1,5012.6,166832.2,0e03faba20fb87a32e33ac5942235191ba12df46f1202b0624e0124a21f7c192
+8,7,prior,g256 packed memo_far,packed,sm7_memo_far_packed7,2,6.2,66898.8,4198.9,71103.9,0e03faba20fb87a32e33ac5942235191ba12df46f1202b0624e0124a21f7c192
+8,8,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,two_far,sm7_memo_far_memo_near_packed7_tile32_tile64_tile8_two_far_two_near,8,4.4,271509.9,20289.2,291803.5,0e03faba20fb87a32e33ac5942235191ba12df46f1202b0624e0124a21f7c192
+8,9,geometry,tile8 g256 packed,packed,sm7_packed7_tile8,2,33583.2,92107.7,6091.0,131781.9,0e03faba20fb87a32e33ac5942235191ba12df46f1202b0624e0124a21f7c192
+8,10,cut5,tile8 g256 packed two_far memo_far,packed,sm7_memo_far_packed7_tile8_two_far,4,2430.7,154571.4,7861.6,164863.7,0e03faba20fb87a32e33ac5942235191ba12df46f1202b0624e0124a21f7c192
+8,11,prior5,g256 packed memo_far two_far g64,packed,sm7_memo_far_packed7_two_far,3,6.7,110319.5,6890.5,117216.7,0e03faba20fb87a32e33ac5942235191ba12df46f1202b0624e0124a21f7c192
+7,0,random,tile64 packed tile8,packed,sm7_packed7_tile64_tile8,3,51.1,115446.1,6742.0,122239.2,bb4ad8e655c080d85bcff3e69029b064cac375f0c7e1454f3b326705de562823
+7,1,hardware,tile8 tile32 tile64,tile8,sm7_tile32_tile64_tile8,3,34561.4,133365.5,3930.6,171857.5,bb4ad8e655c080d85bcff3e69029b064cac375f0c7e1454f3b326705de562823
+7,2,combined,tile8 tile32 g256,g256,sm7_packed7_tile32_tile8,3,38665.2,128430.2,4306.1,171401.5,bb4ad8e655c080d85bcff3e69029b064cac375f0c7e1454f3b326705de562823
+7,3,geometry,tile8 g256 two_near,two_near,sm7_packed7_tile8_two_near,3,52890.2,124786.8,6473.2,184150.2,bb4ad8e655c080d85bcff3e69029b064cac375f0c7e1454f3b326705de562823
+7,4,byte,byte,byte,sm7_full7,1,1.5,49412.9,192.1,49606.5,bb4ad8e655c080d85bcff3e69029b064cac375f0c7e1454f3b326705de562823
+7,5,cut5,tile8 g256 two_near memo_near packed,packed,sm7_memo_near_packed7_tile8_two_near,4,2472.8,158818.9,7808.2,169099.9,bb4ad8e655c080d85bcff3e69029b064cac375f0c7e1454f3b326705de562823
+7,6,packed,packed,packed,sm7_packed7,1,4.0,52593.3,151.1,52748.4,bb4ad8e655c080d85bcff3e69029b064cac375f0c7e1454f3b326705de562823
+7,7,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,packed,sm7_memo_far_memo_near_packed7_tile32_tile64_tile8_two_far_two_near,8,3.2,288619.9,11394.0,300017.1,bb4ad8e655c080d85bcff3e69029b064cac375f0c7e1454f3b326705de562823
+7,8,replacement,tile8 tile32 g256,g256,sm7_packed7_tile32_tile8,3,42025.8,120841.9,4667.9,167535.6,bb4ad8e655c080d85bcff3e69029b064cac375f0c7e1454f3b326705de562823
+7,9,prior5,g256 packed memo_far two_far g64,packed,sm7_memo_far_packed7_two_far,3,6.2,109618.8,4845.9,114470.9,bb4ad8e655c080d85bcff3e69029b064cac375f0c7e1454f3b326705de562823
+7,10,prior,g256 packed memo_far,g256,sm7_memo_far_packed7,2,6.4,80159.7,4180.4,84346.5,bb4ad8e655c080d85bcff3e69029b064cac375f0c7e1454f3b326705de562823
+7,11,guard,g256 packed g64,g64,sm7_packed7,1,61.7,47753.5,2865.8,50681.0,bb4ad8e655c080d85bcff3e69029b064cac375f0c7e1454f3b326705de562823
+19,0,hardware,tile8 tile32 tile64,tile8,sm8_tile32_tile64_tile8,3,38155.1,159319.3,10071.9,207546.3,ec219f751d2841fd0c760a0c3e3bb2dae6409c8e0df25fbb3bc87b5d76b5d38d
+19,1,prior5,g256 packed memo_far two_far g64,packed,sm8_memo_far_packed8_two_far,3,9.9,122421.5,11357.5,133788.9,ec219f751d2841fd0c760a0c3e3bb2dae6409c8e0df25fbb3bc87b5d76b5d38d
+19,2,combined,tile8 g256 packed,packed,sm8_packed8_tile8,2,46473.3,77860.9,9920.3,134254.5,ec219f751d2841fd0c760a0c3e3bb2dae6409c8e0df25fbb3bc87b5d76b5d38d
+19,3,geometry,tile8 g256 two_near,g256,sm8_packed8_tile8_two_near,3,42072.1,112992.8,8395.3,163460.2,ec219f751d2841fd0c760a0c3e3bb2dae6409c8e0df25fbb3bc87b5d76b5d38d
+19,4,cut5,tile8 g256 two_near memo_near packed,packed,sm8_memo_near_packed8_tile8_two_near,4,2955.8,152489.5,14343.6,169788.9,ec219f751d2841fd0c760a0c3e3bb2dae6409c8e0df25fbb3bc87b5d76b5d38d
+19,5,byte,byte,byte,sm8_full8,1,4.6,41468.6,421.3,41894.5,ec219f751d2841fd0c760a0c3e3bb2dae6409c8e0df25fbb3bc87b5d76b5d38d
+19,6,random,tile64 packed tile8,packed,sm8_packed8_tile64_tile8,3,74.9,111640.7,10065.4,121781.0,ec219f751d2841fd0c760a0c3e3bb2dae6409c8e0df25fbb3bc87b5d76b5d38d
+19,7,packed,packed,packed,sm8_packed8,1,2.3,45308.8,299.7,45610.8,ec219f751d2841fd0c760a0c3e3bb2dae6409c8e0df25fbb3bc87b5d76b5d38d
+19,8,replacement,tile8 g256 packed,packed,sm8_packed8_tile8,2,40207.0,93411.3,8298.9,141917.2,ec219f751d2841fd0c760a0c3e3bb2dae6409c8e0df25fbb3bc87b5d76b5d38d
+19,9,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,g64,sm8_memo_far_memo_near_packed8_tile32_tile64_tile8_two_far_two_near,8,4.0,293943.5,27896.7,321844.2,ec219f751d2841fd0c760a0c3e3bb2dae6409c8e0df25fbb3bc87b5d76b5d38d
+19,10,prior,g256 packed memo_far,packed,sm8_memo_far_packed8,2,9.1,87715.1,8833.0,96557.2,ec219f751d2841fd0c760a0c3e3bb2dae6409c8e0df25fbb3bc87b5d76b5d38d
+19,11,guard,g256 packed g64,packed,sm8_packed8,1,82.3,64297.9,7770.4,72150.6,ec219f751d2841fd0c760a0c3e3bb2dae6409c8e0df25fbb3bc87b5d76b5d38d
+23,0,guard,memo_far g256 packed,g256,sm8_memo_far_packed8,2,88.2,77684.6,14835.0,92607.8,980c5e19225b97f421697ee3d19321d73cfa434f520c2d8fb0b0c09a9b7c0736
+23,1,combined,memo_far g256 two_near,g256,sm8_memo_far_packed8_two_near,3,38343.6,113288.7,14219.0,165851.3,980c5e19225b97f421697ee3d19321d73cfa434f520c2d8fb0b0c09a9b7c0736
+23,2,prior,g256 packed memo_far,g256,sm8_memo_far_packed8,2,6.1,92131.6,14412.7,106550.4,980c5e19225b97f421697ee3d19321d73cfa434f520c2d8fb0b0c09a9b7c0736
+23,3,replacement,memo_far g256 two_near,g256,sm8_memo_far_packed8_two_near,3,42922.0,112410.7,14196.9,169529.6,980c5e19225b97f421697ee3d19321d73cfa434f520c2d8fb0b0c09a9b7c0736
+23,4,hardware,memo_far packed g64,g64,sm8_memo_far_packed8,2,46638.9,99788.3,17228.8,163656.0,980c5e19225b97f421697ee3d19321d73cfa434f520c2d8fb0b0c09a9b7c0736
+23,5,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,g256,sm8_memo_far_memo_near_packed8_tile32_tile64_tile8_two_far_two_near,8,3.7,279701.5,67177.7,346882.9,980c5e19225b97f421697ee3d19321d73cfa434f520c2d8fb0b0c09a9b7c0736
+23,6,geometry,memo_far g256 two_near,g256,sm8_memo_far_packed8_two_near,3,38735.4,122424.8,15181.4,176341.6,980c5e19225b97f421697ee3d19321d73cfa434f520c2d8fb0b0c09a9b7c0736
+23,7,byte,byte,byte,sm8_full8,1,2.2,37239.6,267.3,37509.1,980c5e19225b97f421697ee3d19321d73cfa434f520c2d8fb0b0c09a9b7c0736
+23,8,prior5,g256 packed memo_far two_far g64,g256,sm8_memo_far_packed8_two_far,3,13.4,117735.3,24996.0,142744.7,980c5e19225b97f421697ee3d19321d73cfa434f520c2d8fb0b0c09a9b7c0736
+23,9,packed,packed,packed,sm8_packed8,1,4.6,60394.6,437.7,60836.9,980c5e19225b97f421697ee3d19321d73cfa434f520c2d8fb0b0c09a9b7c0736
+23,10,cut5,g256 memo_far two_near memo_near tile8,g256,sm8_memo_far_memo_near_packed8_tile8_two_near,5,1842.4,158285.4,30383.1,190510.9,980c5e19225b97f421697ee3d19321d73cfa434f520c2d8fb0b0c09a9b7c0736
+23,11,random,two_far g256 memo_near,g256,sm8_memo_near_packed8_two_far,3,157.0,132126.3,15553.6,147836.9,980c5e19225b97f421697ee3d19321d73cfa434f520c2d8fb0b0c09a9b7c0736
+9,0,cut5,g256 memo_far two_near memo_near tile8,g256,sm7_memo_far_memo_near_packed7_tile8_two_near,5,5563.7,180043.4,7314.1,192921.2,fc83e29227257e868b392f64bbcf7eaa640919e1c03f677a633588ff5a642fd5
+9,1,byte,byte,byte,sm7_full7,1,2.4,53949.5,242.7,54194.6,fc83e29227257e868b392f64bbcf7eaa640919e1c03f677a633588ff5a642fd5
+9,2,packed,packed,packed,sm7_packed7,1,1.7,48456.6,151.8,48610.1,fc83e29227257e868b392f64bbcf7eaa640919e1c03f677a633588ff5a642fd5
+9,3,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,packed,sm7_memo_far_memo_near_packed7_tile32_tile64_tile8_two_far_two_near,8,2.9,318090.0,13496.7,331589.6,fc83e29227257e868b392f64bbcf7eaa640919e1c03f677a633588ff5a642fd5
+9,4,hardware,memo_far tile64 tile32,memo_far,sm7_memo_far_tile32_tile64,3,32454.4,134460.0,4480.3,171394.7,fc83e29227257e868b392f64bbcf7eaa640919e1c03f677a633588ff5a642fd5
+9,5,random,tile32 g64 two_near,g64,sm7_packed7_tile32_two_near,3,45.9,109069.5,6394.9,115510.3,fc83e29227257e868b392f64bbcf7eaa640919e1c03f677a633588ff5a642fd5
+9,6,geometry,memo_far g256 two_near,memo_far,sm7_memo_far_packed7_two_near,3,35577.3,123308.8,3680.0,162566.1,fc83e29227257e868b392f64bbcf7eaa640919e1c03f677a633588ff5a642fd5
+9,7,prior,g256 packed memo_far,packed,sm7_memo_far_packed7,2,10.8,76810.8,4212.5,81034.1,fc83e29227257e868b392f64bbcf7eaa640919e1c03f677a633588ff5a642fd5
+9,8,guard,memo_far g256 packed,memo_far,sm7_memo_far_packed7,2,107.8,81387.7,3858.6,85354.1,fc83e29227257e868b392f64bbcf7eaa640919e1c03f677a633588ff5a642fd5
+9,9,combined,memo_far g256 two_near,g256,sm7_memo_far_packed7_two_near,3,38669.1,116845.3,4287.4,159801.8,fc83e29227257e868b392f64bbcf7eaa640919e1c03f677a633588ff5a642fd5
+9,10,replacement,memo_far g256 two_near,memo_far,sm7_memo_far_packed7_two_near,3,35656.5,114603.9,3707.0,153967.4,fc83e29227257e868b392f64bbcf7eaa640919e1c03f677a633588ff5a642fd5
+9,11,prior5,g256 packed memo_far two_far g64,g64,sm7_memo_far_packed7_two_far,3,9.6,114530.9,6390.8,120931.3,fc83e29227257e868b392f64bbcf7eaa640919e1c03f677a633588ff5a642fd5
+30,0,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,g64,sm9_memo_far_memo_near_packed9_tile32_tile64_tile8_two_far_two_near,8,4.9,340769.2,15817.2,356591.3,29718597f67bbad8719d855c0f20866aa8bc6edb8a60276a57a62a4c23fbf250
+30,1,packed,packed,packed,sm9_packed9,1,2.1,46612.9,180.2,46795.2,29718597f67bbad8719d855c0f20866aa8bc6edb8a60276a57a62a4c23fbf250
+30,2,geometry,g256 packed two_far,two_far,sm9_packed9_two_far,2,33867.8,85960.9,4674.3,124503.0,29718597f67bbad8719d855c0f20866aa8bc6edb8a60276a57a62a4c23fbf250
+30,3,byte,byte,byte,sm9_full9,1,2.2,39325.1,140.5,39467.8,29718597f67bbad8719d855c0f20866aa8bc6edb8a60276a57a62a4c23fbf250
+30,4,replacement,tile8 g256 packed,packed,sm9_packed9_tile8,2,37643.1,90984.1,5414.3,134041.5,29718597f67bbad8719d855c0f20866aa8bc6edb8a60276a57a62a4c23fbf250
+30,5,prior,g256 packed memo_far,packed,sm9_memo_far_packed9,2,9.0,80688.5,4515.8,85213.3,29718597f67bbad8719d855c0f20866aa8bc6edb8a60276a57a62a4c23fbf250
+30,6,random,tile32 g64 two_near,g64,sm9_packed9_tile32_two_near,3,55.0,118300.5,5212.5,123568.0,29718597f67bbad8719d855c0f20866aa8bc6edb8a60276a57a62a4c23fbf250
+30,7,cut5,g256 packed two_far memo_far two_near,packed,sm9_memo_far_packed9_two_far_two_near,4,2926.9,127457.9,11024.4,141409.2,29718597f67bbad8719d855c0f20866aa8bc6edb8a60276a57a62a4c23fbf250
+30,8,prior5,g256 packed memo_far two_far g64,g64,sm9_memo_far_packed9_two_far,3,9.1,130134.2,8746.4,138889.7,29718597f67bbad8719d855c0f20866aa8bc6edb8a60276a57a62a4c23fbf250
+30,9,hardware,tile8 tile32 tile64,tile8,sm9_tile32_tile64_tile8,3,48049.7,161306.6,5473.2,214829.5,29718597f67bbad8719d855c0f20866aa8bc6edb8a60276a57a62a4c23fbf250
+30,10,guard,g256 packed g64,packed,sm9_packed9,1,81.8,65316.1,3834.0,69231.9,29718597f67bbad8719d855c0f20866aa8bc6edb8a60276a57a62a4c23fbf250
+30,11,combined,tile8 g256 packed,packed,sm9_packed9_tile8,2,45803.2,89638.0,3810.5,139251.7,29718597f67bbad8719d855c0f20866aa8bc6edb8a60276a57a62a4c23fbf250
+28,0,replacement,memo_far g256 two_near,memo_far,sm9_memo_far_packed9_two_near,3,37381.6,136064.9,22076.5,195523.0,54beff2e5537b4021dd33020a646e89b4ac4a05296d4bb23928e69ddd8b09b23
+28,1,cut5,g256 memo_far two_near memo_near packed,memo_far,sm9_memo_far_memo_near_packed9_two_near,4,3570.0,143473.8,39117.2,186161.0,54beff2e5537b4021dd33020a646e89b4ac4a05296d4bb23928e69ddd8b09b23
+28,2,combined,memo_far g256 two_near,memo_far,sm9_memo_far_packed9_two_near,3,58952.5,134210.7,22445.6,215608.8,54beff2e5537b4021dd33020a646e89b4ac4a05296d4bb23928e69ddd8b09b23
+28,3,guard,memo_far g256 packed,memo_far,sm9_memo_far_packed9,2,71.6,97092.3,22772.9,119936.8,54beff2e5537b4021dd33020a646e89b4ac4a05296d4bb23928e69ddd8b09b23
+28,4,byte,byte,byte,sm9_full9,1,5.3,42749.8,500.4,43255.5,54beff2e5537b4021dd33020a646e89b4ac4a05296d4bb23928e69ddd8b09b23
+28,5,tune10,packed g64 g256 two_near two_far memo_near memo_far tile8 tile32 tile64,memo_far,sm9_memo_far_memo_near_packed9_tile32_tile64_tile8_two_far_two_near,8,5.4,311893.7,91658.4,403557.5,54beff2e5537b4021dd33020a646e89b4ac4a05296d4bb23928e69ddd8b09b23
+28,6,hardware,memo_far packed g64,memo_far,sm9_memo_far_packed9,2,47193.9,90880.6,26122.1,164196.6,54beff2e5537b4021dd33020a646e89b4ac4a05296d4bb23928e69ddd8b09b23
+28,7,random,tile64 packed tile8,packed,sm9_packed9_tile64_tile8,3,47.4,123614.6,30587.5,154249.5,54beff2e5537b4021dd33020a646e89b4ac4a05296d4bb23928e69ddd8b09b23
+28,8,prior5,g256 packed memo_far two_far g64,memo_far,sm9_memo_far_packed9_two_far,3,5.4,112375.6,43206.7,155587.7,54beff2e5537b4021dd33020a646e89b4ac4a05296d4bb23928e69ddd8b09b23
+28,9,packed,packed,packed,sm9_packed9,1,4.1,47939.0,246.8,48189.9,54beff2e5537b4021dd33020a646e89b4ac4a05296d4bb23928e69ddd8b09b23
+28,10,geometry,memo_far two_near memo_near,memo_far,sm9_memo_far_memo_near_two_near,3,39599.2,130309.4,23109.5,193018.1,54beff2e5537b4021dd33020a646e89b4ac4a05296d4bb23928e69ddd8b09b23
+28,11,prior,g256 packed memo_far,memo_far,sm9_memo_far_packed9,2,16.2,92142.6,22773.7,114932.5,54beff2e5537b4021dd33020a646e89b4ac4a05296d4bb23928e69ddd8b09b23
