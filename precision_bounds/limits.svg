@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 566" width="1120" height="566" role="img">
+<title>How much precision would preserve the planned rank?</title><desc>Minimum fractional bits for the target rank across the source cut. The modulus is fixed at 2²⁶.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1120" height="566" rx="16" fill="#ffffff" stroke="none"/>
+<text x="36" y="49" text-anchor="start" font-size="29" font-weight="700" fill="#112b3c">How much precision would preserve the planned rank?</text>
+<text x="36" y="81" text-anchor="start" font-size="18" font-weight="400" fill="#466271">Minimum fractional bits for the target rank across the source cut. The modulus is fixed at 2²⁶.</text>
+<rect x="28" y="104" width="592" height="388" rx="14" fill="#f3f7f8" stroke="none"/>
+<rect x="640" y="104" width="452" height="388" rx="14" fill="#f3f7f8" stroke="none"/>
+<text x="46" y="140" text-anchor="start" font-size="20" font-weight="700" fill="#112b3c">Bounds for 11 to 17 corrected labels</text>
+<circle cx="55" cy="172" r="5" fill="#b24a18"/>
+<text x="67" y="178" text-anchor="start" font-size="16" font-weight="600" fill="#112b3c">ATG lower</text>
+<circle cx="210" cy="172" r="5" fill="#1d5aa6"/>
+<text x="222" y="178" text-anchor="start" font-size="16" font-weight="600" fill="#112b3c">Combined lower</text>
+<circle cx="416" cy="172" r="5" fill="#006953"/>
+<text x="428" y="178" text-anchor="start" font-size="16" font-weight="600" fill="#112b3c">Construction</text>
+<line x1="130" y1="208" x2="130" y2="438" stroke="#d6e2e8" stroke-width="1"/>
+<text x="130" y="461" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">25</text>
+<line x1="210" y1="208" x2="210" y2="438" stroke="#d6e2e8" stroke-width="1"/>
+<text x="210" y="461" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">30</text>
+<line x1="290" y1="208" x2="290" y2="438" stroke="#d6e2e8" stroke-width="1"/>
+<text x="290" y="461" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">35</text>
+<line x1="370" y1="208" x2="370" y2="438" stroke="#d6e2e8" stroke-width="1"/>
+<text x="370" y="461" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">40</text>
+<line x1="450" y1="208" x2="450" y2="438" stroke="#d6e2e8" stroke-width="1"/>
+<text x="450" y="461" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">45</text>
+<line x1="530" y1="208" x2="530" y2="438" stroke="#d6e2e8" stroke-width="1"/>
+<text x="530" y="461" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">50</text>
+<line x1="562" y1="208" x2="562" y2="438" stroke="#d6e2e8" stroke-width="1"/>
+<text x="562" y="461" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">52</text>
+<text x="50" y="223" text-anchor="start" font-size="16" font-weight="700" fill="#112b3c">11</text>
+<line x1="162" y1="218" x2="354" y2="218" stroke="#e4b399" stroke-width="3"/>
+<circle cx="162" cy="218" r="5" fill="#b24a18"/>
+<line x1="354" y1="218" x2="562" y2="218" stroke="#76a8c7" stroke-width="4"/>
+<circle cx="354" cy="218" r="5" fill="#1d5aa6"/>
+<text x="354" y="209" text-anchor="middle" font-size="14" font-weight="700" fill="#1d5aa6">39</text>
+<circle cx="562" cy="218" r="5" fill="#006953"/>
+<text x="50" y="258" text-anchor="start" font-size="16" font-weight="700" fill="#112b3c">12</text>
+<line x1="226" y1="253" x2="386" y2="253" stroke="#e4b399" stroke-width="3"/>
+<circle cx="226" cy="253" r="5" fill="#b24a18"/>
+<line x1="386" y1="253" x2="562" y2="253" stroke="#76a8c7" stroke-width="4"/>
+<circle cx="386" cy="253" r="5" fill="#1d5aa6"/>
+<text x="386" y="244" text-anchor="middle" font-size="14" font-weight="700" fill="#1d5aa6">41</text>
+<circle cx="562" cy="253" r="5" fill="#006953"/>
+<text x="50" y="293" text-anchor="start" font-size="16" font-weight="700" fill="#112b3c">13</text>
+<line x1="290" y1="288" x2="386" y2="288" stroke="#e4b399" stroke-width="3"/>
+<circle cx="290" cy="288" r="5" fill="#b24a18"/>
+<line x1="386" y1="288" x2="562" y2="288" stroke="#76a8c7" stroke-width="4"/>
+<circle cx="386" cy="288" r="5" fill="#1d5aa6"/>
+<text x="386" y="279" text-anchor="middle" font-size="14" font-weight="700" fill="#1d5aa6">41</text>
+<circle cx="562" cy="288" r="5" fill="#006953"/>
+<text x="50" y="328" text-anchor="start" font-size="16" font-weight="700" fill="#112b3c">14</text>
+<line x1="354" y1="323" x2="402" y2="323" stroke="#e4b399" stroke-width="3"/>
+<circle cx="354" cy="323" r="5" fill="#b24a18"/>
+<line x1="402" y1="323" x2="562" y2="323" stroke="#76a8c7" stroke-width="4"/>
+<circle cx="402" cy="323" r="5" fill="#1d5aa6"/>
+<text x="402" y="314" text-anchor="middle" font-size="14" font-weight="700" fill="#1d5aa6">42</text>
+<circle cx="562" cy="323" r="5" fill="#006953"/>
+<text x="50" y="363" text-anchor="start" font-size="16" font-weight="700" fill="#112b3c">15</text>
+<line x1="418" y1="358" x2="562" y2="358" stroke="#76a8c7" stroke-width="4"/>
+<circle cx="418" cy="358" r="5" fill="#1d5aa6"/>
+<text x="418" y="349" text-anchor="middle" font-size="14" font-weight="700" fill="#1d5aa6">43</text>
+<circle cx="562" cy="358" r="5" fill="#006953"/>
+<text x="50" y="398" text-anchor="start" font-size="16" font-weight="700" fill="#112b3c">16</text>
+<line x1="498" y1="393" x2="562" y2="393" stroke="#76a8c7" stroke-width="4"/>
+<circle cx="498" cy="393" r="5" fill="#1d5aa6"/>
+<text x="498" y="384" text-anchor="middle" font-size="14" font-weight="700" fill="#1d5aa6">48</text>
+<circle cx="562" cy="393" r="5" fill="#006953"/>
+<text x="50" y="433" text-anchor="start" font-size="16" font-weight="700" fill="#112b3c">17</text>
+<text x="546" y="433" text-anchor="end" font-size="15" font-weight="700" fill="#006953">52 exactly</text>
+<circle cx="562" cy="428" r="5" fill="#006953"/>
+<text x="660" y="140" text-anchor="start" font-size="20" font-weight="700" fill="#112b3c">Two V9 decisions, one decoder</text>
+<text x="660" y="176" text-anchor="start" font-size="17" font-weight="700" fill="#112b3c">First pair reversal</text>
+<text x="660" y="206" text-anchor="start" font-size="16" font-weight="400" fill="#466271">351 labels  ·  large confirmation, case 8</text>
+<text x="660" y="243" text-anchor="start" font-size="25" font-weight="700" fill="#1d5aa6">179,083,400,210 bits</text>
+<text x="660" y="270" text-anchor="start" font-size="16" font-weight="400" fill="#112b3c">Construction within 161 bits of the rank bound</text>
+<line x1="660" y1="293" x2="1072" y2="293" stroke="#d6e2e8" stroke-width="1"/>
+<text x="660" y="324" text-anchor="start" font-size="17" font-weight="700" fill="#112b3c">First change of winner</text>
+<text x="660" y="353" text-anchor="start" font-size="16" font-weight="400" fill="#466271">3,024 labels  ·  small confirmation, case 16</text>
+<text x="660" y="391" text-anchor="start" font-size="25" font-weight="700" fill="#1d5aa6">About 1.49 × 10⁸⁶ bits</text>
+<text x="660" y="422" text-anchor="start" font-size="16" font-weight="400" fill="#112b3c">g64 wins at 3,023. At 3,024 g256 wins.</text>
+<text x="660" y="465" text-anchor="start" font-size="16" font-weight="700" fill="#006953">Both constructions are symbolic.</text>
+<text x="36" y="536" text-anchor="start" font-size="17" font-weight="400" fill="#112b3c">These bounds concern specified rank targets. Other ways to obtain the same order may require different precision.</text>
+</svg>

@@ -1,5 +1,15 @@
 # Arithmetic tensor geometry for repeated inference
 
+## V12 · How much precision would recover the first archived changes?
+
+**Eleven corrected labels require at least 39 fractional bits for the targeted rank. A 52-bit code works.** At 17 labels the minimum is exactly 52. The original arithmetic theorem and two determinant calculations give complementary bounds.
+
+[Study](precision_bounds/README.md) · [Proof](precision_bounds/PROOF.md) · [Candidate calculations](precision_bounds/BRIDGE.md) · [Independent tests](precision_bounds/REVIEW.md) · [Versions](VERSIONS.md)
+
+![Limits on the precision needed for two changes of ordering](precision_bounds/limits.svg)
+
+One decoder can reproduce the two V9 price changes in principle. The first reversal requires about 179 billion fractional bits to match its rank. These are symbolic witnesses. An ordering alone might need less. There is no demonstrated GPU gain. Run `python -B precision_bounds/run.py` for the offline checks.
+
 ## V11 · How many corrections can share one decoder?
 
 **Ten is attainable. Eleven is excluded at 26 fractional bits** for the source-cut rank of the V9 constructions. This is a direct application of the arithmetic rank theorem. We tested 5,560 candidate traces. The first archived reversal with independent decoding requires more rank reduction than this global contract permits. Other representations with a different rank could still make the same choice.
