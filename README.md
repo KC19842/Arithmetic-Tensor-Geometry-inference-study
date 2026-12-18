@@ -1,10 +1,33 @@
 # Arithmetic tensor geometry for repeated inference
 
+**V7B examines arithmetic separability.** The exact V6 planners are pointwise identical. Simultaneous errors change optimal decisions in a specified model. The proofs and reproducible experiments are [here](separability/README.md).
+
+## Arithmetic separability
+
+The V6 algebra and all 7,650 pairwise comparisons agree. A three-site example reverses the winning placement only with joint numerical and modular corrections. For a separate 16-symbol identity, a rank bound from the ATG manuscript certifies the optimal 14-channel construction under a fixed decoder. Conventional algebra gives the same answer. The original GPU planner stays paused.
+
+![Exact and joint costs for the smallest strict reversal and the separate channel bound](separability/comparison.svg)
+
+[Audit and data](separability/README.md) · [Proof](separability/PROOF.md) · [Rank and decoding](separability/RANK.md) · [Interactive model source](separability/explore.html)
+
+## Reproduce V7 offline
+
+Use a recent Python with NumPy. These commands run on CPU.
+
+```sh
+python -B separability/run.py
+python -B phase2/verify.py --legacy
+```
+
+[Verified V6](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/90ec8c1bf306a4b9fc61a7eea06eef008b601479) · [Version history](VERSIONS.md) · [Run the score evaluator](phase2/README.md)
+
+## V6 · Phase II
+
 **Did arithmetic tensor geometry (ATG) improve GPU inference?** We found no measurable advantage over the strongest conventional controls in Phase II. The practical improvements came from conventional storage and search choices. [Read the concise research report](PHASE_II.md).
 
 [Run the score evaluator](phase2/README.md) · [Research branches and legacy snapshots](VERSIONS.md)
 
-Use `python -B phase2/verify.py` with NumPy to replay the new evidence offline. Add `--legacy` to check all earlier versions.
+Use `python -B phase2/verify.py` with NumPy to replay the Phase II evidence offline. Add `--legacy` to check all earlier versions.
 
 ## Branch A · Conventional GPU optimization
 

@@ -1,0 +1,6 @@
+{
+  "rank_bounds": 5,
+  "exact_path_plans": 18,
+  "all_digit_vectors_min_rank": 14,
+  "exact_predecoder_min_rank": 16
+}

@@ -1,0 +1,6 @@
+contract,d,q,b,K,ATG_display,ATG_rank_floor,exact_min_rank
+quarter,16,26,2,13,13.939858871205,14,15
+two_chains,16,26,5,12,13.389649670643,14,14
+branching_budget_uncapped,16,26,5,17,13.381836176766,14,14
+all_digit_vectors_uncapped,16,26,5,32,13.360975996175,14,14
+one_step,16,26,26,1,7.999999998346,8,15

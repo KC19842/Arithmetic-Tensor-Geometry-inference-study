@@ -1,0 +1,13 @@
+{
+  "vectors_per_plan": 146465,
+  "universal_linear_lifts": 2,
+  "score_queries_per_plan": 6684672,
+  "score_mismatches": {
+    "pack_two": 0,
+    "quarter": 6580262,
+    "two_chains": 0,
+    "branching": 0
+  },
+  "conventional_packed_words": 2,
+  "controls_with_failure": 1
+}

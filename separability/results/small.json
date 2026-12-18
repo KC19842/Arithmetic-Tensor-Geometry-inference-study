@@ -1,0 +1,24 @@
+{
+  "pivot_check": [
+    {
+      "sites": 2,
+      "modulus": 4,
+      "residues": 256,
+      "outer_products": 256,
+      "distinct_rank_at_most_one": 82,
+      "feasible_residues": 9
+    },
+    {
+      "sites": 3,
+      "modulus": 4,
+      "residues": 65536,
+      "outer_products": 4096,
+      "distinct_rank_at_most_one": 1486,
+      "feasible_residues": 17
+    }
+  ],
+  "rows": 392,
+  "exact_rank_evaluations": 832552,
+  "optima": 84,
+  "unattained_joint_cut_floors": 0
+}
