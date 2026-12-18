@@ -1,10 +1,11 @@
 # Research versions
 
-Each completed update has its own branch. The default branch tracks the latest verified study. Earlier versions have separate legacy branches and permanent commit links. The two V7 studies start independently at V6. V8 builds on their combined release and preserves earlier studies.
+Each completed update has its own branch. The default branch tracks the latest verified study. Earlier versions have separate legacy branches and permanent commit links. The two V7 studies start independently at V6. Later studies preserve each preceding release.
 
 | Version | Study | Snapshot |
 |---|---|---|
-| V8 | [Linear channels and storage](transport/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/codex/v8-channel-storage) |
+| V9 | [Counterfactual trace study](trace_study/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/codex/v9-trace-separability) |
+| V8 | [Linear channels and storage](transport/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/codex/v8-channel-storage) · [Legacy branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/legacy/v8-channel-storage) · [Permanent commit](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/816acdc00e3fbbd89a589e019b31fefb33fb1b7c) |
 | V7 | [Phase III combined](PHASE_III.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/codex/v7-phase-iii) · [Legacy branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/legacy/v7-phase-iii) · [Permanent commit](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/7dfc77014a27ecfcd13d668cf034c73e6cbe28d5) |
 | V7A | [Conventional sampling](dispatch/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/codex/v7a-dispatch) |
 | V7B | [Arithmetic separability](separability/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/codex/v7b-separability) |

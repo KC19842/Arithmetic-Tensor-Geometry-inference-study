@@ -1,0 +1,17 @@
+panel,method,control,pairs,reversals,changed_ties,cases,order_changes,top1_changes,top3_changes
+archived,pure,base,7650,17,0,170,5,1,3
+archived,pure,chord,7650,1,0,170,1,1,0
+archived,pure,spread,7650,0,0,170,0,0,0
+archived,pure,quadratic,7650,0,0,170,0,0,0
+archived,mixed,base,7650,6,0,170,5,1,0
+archived,mixed,chord,7650,1,0,170,1,1,0
+archived,mixed,spread,7650,0,0,170,0,0,0
+archived,mixed,quadratic,7650,0,0,170,0,0,0
+new,pure,base,17280,8,0,384,5,3,0
+new,pure,chord,17280,0,0,384,0,0,0
+new,pure,spread,17280,0,0,384,0,0,0
+new,pure,quadratic,17280,0,0,384,0,0,0
+new,mixed,base,17280,6,0,384,4,3,1
+new,mixed,chord,17280,0,0,384,0,0,0
+new,mixed,spread,17280,0,0,384,0,0,0
+new,mixed,quadratic,17280,0,0,384,0,0,0

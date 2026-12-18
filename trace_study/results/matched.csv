@@ -1,0 +1,7 @@
+control,method,case_budgets,pair_budgets,reversals,changed_ties,order_changes,order_changes_ever,top1_changes,top1_changes_ever,top3_changes,top3_changes_ever
+chord,pure,37587000,1691415000,203720,0,199354,17,196843,8,1120,7
+chord,mixed,37587000,1691415000,210202,0,210029,15,196843,8,76,3
+spread,pure,37587000,1691415000,3461,0,1292,15,64,7,350,6
+spread,mixed,37587000,1691415000,1894,0,1843,13,64,7,24,2
+quadratic,pure,37587000,1691415000,3068,0,1096,12,61,7,191,4
+quadratic,mixed,37587000,1691415000,445,0,399,13,61,7,23,3

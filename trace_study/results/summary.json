@@ -1,0 +1,480 @@
+{
+  "catalog": {
+    "types": 529,
+    "partitions": 12681,
+    "mismatches": 0
+  },
+  "archived": 170,
+  "additional": 384,
+  "labels": 16,
+  "b": 26,
+  "q": 26,
+  "budget_scan": {
+    "maximum": 221099,
+    "cases": 170,
+    "orders": 420,
+    "pair_intervals": 114,
+    "validation": {
+      "tested_endpoints": 43869,
+      "affine_certificates": 22824,
+      "direct_points": 0,
+      "rounding_differences": 0
+    },
+    "by_method": {
+      "pure": {
+        "unique_reversed_pairs": 57,
+        "reversals": {
+          "first": 351,
+          "max": 30,
+          "peak_start": 9342,
+          "final": 17
+        },
+        "changed_ties": {
+          "first": null,
+          "max": 0,
+          "peak_start": null,
+          "final": 0
+        },
+        "changed": {
+          "first": 351,
+          "max": 15,
+          "peak_start": 11839,
+          "final": 5,
+          "ever": 22
+        },
+        "top1": {
+          "first": 3024,
+          "max": 6,
+          "peak_start": 6389,
+          "final": 1,
+          "ever": 7
+        },
+        "top3": {
+          "first": 351,
+          "max": 6,
+          "peak_start": 11839,
+          "final": 3,
+          "ever": 10
+        }
+      },
+      "mixed": {
+        "unique_reversed_pairs": 33,
+        "reversals": {
+          "first": 351,
+          "max": 24,
+          "peak_start": 11839,
+          "final": 6
+        },
+        "changed_ties": {
+          "first": null,
+          "max": 0,
+          "peak_start": null,
+          "final": 0
+        },
+        "changed": {
+          "first": 351,
+          "max": 12,
+          "peak_start": 11839,
+          "final": 5,
+          "ever": 18
+        },
+        "top1": {
+          "first": 3024,
+          "max": 6,
+          "peak_start": 6389,
+          "final": 1,
+          "ever": 7
+        },
+        "top3": {
+          "first": 351,
+          "max": 6,
+          "peak_start": 11839,
+          "final": 0,
+          "ever": 7
+        }
+      }
+    }
+  },
+  "independent": {
+    "case_budgets": 37587000,
+    "complete_orders": 150348000,
+    "scale": 10000000000000,
+    "mismatches": 0
+  },
+  "full_budget": {
+    "unrounded_pair_checks": {
+      "pure": 124650,
+      "mixed": 124650
+    },
+    "disagreements": 39,
+    "comparisons": [
+      {
+        "panel": "archived",
+        "method": "pure",
+        "control": "base",
+        "pairs": 7650,
+        "reversals": 17,
+        "changed_ties": 0,
+        "cases": 170,
+        "order_changes": 5,
+        "top1_changes": 1,
+        "top3_changes": 3
+      },
+      {
+        "panel": "archived",
+        "method": "pure",
+        "control": "chord",
+        "pairs": 7650,
+        "reversals": 1,
+        "changed_ties": 0,
+        "cases": 170,
+        "order_changes": 1,
+        "top1_changes": 1,
+        "top3_changes": 0
+      },
+      {
+        "panel": "archived",
+        "method": "pure",
+        "control": "spread",
+        "pairs": 7650,
+        "reversals": 0,
+        "changed_ties": 0,
+        "cases": 170,
+        "order_changes": 0,
+        "top1_changes": 0,
+        "top3_changes": 0
+      },
+      {
+        "panel": "archived",
+        "method": "pure",
+        "control": "quadratic",
+        "pairs": 7650,
+        "reversals": 0,
+        "changed_ties": 0,
+        "cases": 170,
+        "order_changes": 0,
+        "top1_changes": 0,
+        "top3_changes": 0
+      },
+      {
+        "panel": "archived",
+        "method": "mixed",
+        "control": "base",
+        "pairs": 7650,
+        "reversals": 6,
+        "changed_ties": 0,
+        "cases": 170,
+        "order_changes": 5,
+        "top1_changes": 1,
+        "top3_changes": 0
+      },
+      {
+        "panel": "archived",
+        "method": "mixed",
+        "control": "chord",
+        "pairs": 7650,
+        "reversals": 1,
+        "changed_ties": 0,
+        "cases": 170,
+        "order_changes": 1,
+        "top1_changes": 1,
+        "top3_changes": 0
+      },
+      {
+        "panel": "archived",
+        "method": "mixed",
+        "control": "spread",
+        "pairs": 7650,
+        "reversals": 0,
+        "changed_ties": 0,
+        "cases": 170,
+        "order_changes": 0,
+        "top1_changes": 0,
+        "top3_changes": 0
+      },
+      {
+        "panel": "archived",
+        "method": "mixed",
+        "control": "quadratic",
+        "pairs": 7650,
+        "reversals": 0,
+        "changed_ties": 0,
+        "cases": 170,
+        "order_changes": 0,
+        "top1_changes": 0,
+        "top3_changes": 0
+      },
+      {
+        "panel": "new",
+        "method": "pure",
+        "control": "base",
+        "pairs": 17280,
+        "reversals": 8,
+        "changed_ties": 0,
+        "cases": 384,
+        "order_changes": 5,
+        "top1_changes": 3,
+        "top3_changes": 0
+      },
+      {
+        "panel": "new",
+        "method": "pure",
+        "control": "chord",
+        "pairs": 17280,
+        "reversals": 0,
+        "changed_ties": 0,
+        "cases": 384,
+        "order_changes": 0,
+        "top1_changes": 0,
+        "top3_changes": 0
+      },
+      {
+        "panel": "new",
+        "method": "pure",
+        "control": "spread",
+        "pairs": 17280,
+        "reversals": 0,
+        "changed_ties": 0,
+        "cases": 384,
+        "order_changes": 0,
+        "top1_changes": 0,
+        "top3_changes": 0
+      },
+      {
+        "panel": "new",
+        "method": "pure",
+        "control": "quadratic",
+        "pairs": 17280,
+        "reversals": 0,
+        "changed_ties": 0,
+        "cases": 384,
+        "order_changes": 0,
+        "top1_changes": 0,
+        "top3_changes": 0
+      },
+      {
+        "panel": "new",
+        "method": "mixed",
+        "control": "base",
+        "pairs": 17280,
+        "reversals": 6,
+        "changed_ties": 0,
+        "cases": 384,
+        "order_changes": 4,
+        "top1_changes": 3,
+        "top3_changes": 1
+      },
+      {
+        "panel": "new",
+        "method": "mixed",
+        "control": "chord",
+        "pairs": 17280,
+        "reversals": 0,
+        "changed_ties": 0,
+        "cases": 384,
+        "order_changes": 0,
+        "top1_changes": 0,
+        "top3_changes": 0
+      },
+      {
+        "panel": "new",
+        "method": "mixed",
+        "control": "spread",
+        "pairs": 17280,
+        "reversals": 0,
+        "changed_ties": 0,
+        "cases": 384,
+        "order_changes": 0,
+        "top1_changes": 0,
+        "top3_changes": 0
+      },
+      {
+        "panel": "new",
+        "method": "mixed",
+        "control": "quadratic",
+        "pairs": 17280,
+        "reversals": 0,
+        "changed_ties": 0,
+        "cases": 384,
+        "order_changes": 0,
+        "top1_changes": 0,
+        "top3_changes": 0
+      }
+    ]
+  },
+  "matched": {
+    "intervals": 104,
+    "validations": {
+      "chord": {
+        "tested_endpoints": 38262,
+        "affine_certificates": 19809,
+        "direct_points": 0,
+        "rounding_differences": 0
+      },
+      "spread": {
+        "tested_endpoints": 35106,
+        "affine_certificates": 18098,
+        "direct_points": 0,
+        "rounding_differences": 0
+      },
+      "quadratic": {
+        "tested_endpoints": 35166,
+        "affine_certificates": 18131,
+        "direct_points": 0,
+        "rounding_differences": 0
+      }
+    },
+    "totals": [
+      {
+        "control": "chord",
+        "method": "pure",
+        "case_budgets": 37587000,
+        "pair_budgets": 1691415000,
+        "reversals": 203720,
+        "changed_ties": 0,
+        "order_changes": 199354,
+        "order_changes_ever": 17,
+        "top1_changes": 196843,
+        "top1_changes_ever": 8,
+        "top3_changes": 1120,
+        "top3_changes_ever": 7
+      },
+      {
+        "control": "chord",
+        "method": "mixed",
+        "case_budgets": 37587000,
+        "pair_budgets": 1691415000,
+        "reversals": 210202,
+        "changed_ties": 0,
+        "order_changes": 210029,
+        "order_changes_ever": 15,
+        "top1_changes": 196843,
+        "top1_changes_ever": 8,
+        "top3_changes": 76,
+        "top3_changes_ever": 3
+      },
+      {
+        "control": "spread",
+        "method": "pure",
+        "case_budgets": 37587000,
+        "pair_budgets": 1691415000,
+        "reversals": 3461,
+        "changed_ties": 0,
+        "order_changes": 1292,
+        "order_changes_ever": 15,
+        "top1_changes": 64,
+        "top1_changes_ever": 7,
+        "top3_changes": 350,
+        "top3_changes_ever": 6
+      },
+      {
+        "control": "spread",
+        "method": "mixed",
+        "case_budgets": 37587000,
+        "pair_budgets": 1691415000,
+        "reversals": 1894,
+        "changed_ties": 0,
+        "order_changes": 1843,
+        "order_changes_ever": 13,
+        "top1_changes": 64,
+        "top1_changes_ever": 7,
+        "top3_changes": 24,
+        "top3_changes_ever": 2
+      },
+      {
+        "control": "quadratic",
+        "method": "pure",
+        "case_budgets": 37587000,
+        "pair_budgets": 1691415000,
+        "reversals": 3068,
+        "changed_ties": 0,
+        "order_changes": 1096,
+        "order_changes_ever": 12,
+        "top1_changes": 61,
+        "top1_changes_ever": 7,
+        "top3_changes": 191,
+        "top3_changes_ever": 4
+      },
+      {
+        "control": "quadratic",
+        "method": "mixed",
+        "case_budgets": 37587000,
+        "pair_budgets": 1691415000,
+        "reversals": 445,
+        "changed_ties": 0,
+        "order_changes": 399,
+        "order_changes_ever": 13,
+        "top1_changes": 61,
+        "top1_changes_ever": 7,
+        "top3_changes": 23,
+        "top3_changes_ever": 3
+      }
+    ]
+  },
+  "swap": {
+    "plans": 20,
+    "rows": [
+      129,
+      225
+    ],
+    "feature_changes": 0,
+    "joint_g256_minus_g64": [
+      {
+        "swap": 0,
+        "delta_lo": "-0.0190801926841187332530671802714251199639131155146379303921833070489810779691",
+        "delta_hi": "-0.0190801926841187332530175857853824508876448243655660208517588216636795550585",
+        "reference": "-0.0190801926841187332530346186037275606324301216987137115345943275352665"
+      },
+      {
+        "swap": 1,
+        "delta_lo": "0.0224618857907948427590120384372034913741033121002341199634599888668162748218",
+        "delta_hi": "0.0224618857907948427590616135362005537387854734506648091141300938033964484930",
+        "reference": "0.0224618857907948427590445886856031203360119637129764276995848099200988"
+      }
+    ],
+    "outputs": [
+      {
+        "swap": 0,
+        "input_sha": "b5d2c3d744dd54038be7244984b37b314b5fc5313df1840d56b43e402531a9d0",
+        "table_sha": "f338f94d1be49f92d630ea9152ab25d172d35d7ee2992728c60e87ac1ef6ddfc",
+        "output_sha": "d9d211a202fda449bb39bd817dc6ed2dffeb175e152030c8a452d73d237b984f",
+        "row129": 852,
+        "row225": 1088,
+        "distinct_scores": 247
+      },
+      {
+        "swap": 1,
+        "input_sha": "f48ae31e5eaee93d67f9e1e6db9152ec5f4dd402bc1dc5b5778dd79227fb70e3",
+        "table_sha": "f338f94d1be49f92d630ea9152ab25d172d35d7ee2992728c60e87ac1ef6ddfc",
+        "output_sha": "0d4f91196d0b0d8eefe15e78b2dd24ffc743809a495a1873350bba355dd65bca",
+        "row129": 1088,
+        "row225": 852,
+        "distinct_scores": 247
+      }
+    ]
+  },
+  "interior": [
+    {
+      "mask": 11,
+      "y16": "-7 -5 -1",
+      "H16": 6,
+      "base": 2273170,
+      "m": 375000,
+      "joint": 2251358,
+      "spread": 575793,
+      "quadratic": 576640,
+      "chord": 2255173
+    },
+    {
+      "mask": 13,
+      "y16": "-7 -3 -1",
+      "H16": 6,
+      "base": 2273170,
+      "m": 347597,
+      "joint": 2248621,
+      "spread": 575793,
+      "quadratic": 576640,
+      "chord": 2252622
+    }
+  ]
+}

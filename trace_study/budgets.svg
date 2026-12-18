@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 558" width="1120" height="558" role="img">
+<title>When the new error allowance changes the planner’s choice</title><desc>Logical prices for V6 traces. Each eligible label can use a numerical step and a modular correction.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1120" height="558" rx="16" fill="#ffffff" stroke="none"/>
+<text x="36" y="49" text-anchor="start" font-size="29" font-weight="700" fill="#112b3c">When the new error allowance changes the planner’s choice</text>
+<text x="36" y="81" text-anchor="start" font-size="18" font-weight="400" fill="#466271">Logical prices for V6 traces. Each eligible label can use a numerical step and a modular correction.</text>
+<rect x="28" y="105" width="592" height="375" rx="15" fill="#f3f7f8" stroke="none"/>
+<rect x="637" y="105" width="455" height="375" rx="15" fill="#f3f7f8" stroke="none"/>
+<text x="48" y="141" text-anchor="start" font-size="20" font-weight="700" fill="#112b3c">Changed winners on 170 archived workloads</text>
+<text x="48" y="171" text-anchor="start" font-size="16" font-weight="400" fill="#466271">Joint vs. exact price, both combined with the hardware score</text>
+<line x1="76" y1="389" x2="585" y2="389" stroke="#d6e2e8" stroke-width="1"/>
+<text x="62" y="394" text-anchor="end" font-size="15" font-weight="400" fill="#466271">0</text>
+<line x1="76" y1="360" x2="585" y2="360" stroke="#d6e2e8" stroke-width="1"/>
+<text x="62" y="365" text-anchor="end" font-size="15" font-weight="400" fill="#466271">1</text>
+<line x1="76" y1="331" x2="585" y2="331" stroke="#d6e2e8" stroke-width="1"/>
+<text x="62" y="336" text-anchor="end" font-size="15" font-weight="400" fill="#466271">2</text>
+<line x1="76" y1="302" x2="585" y2="302" stroke="#d6e2e8" stroke-width="1"/>
+<text x="62" y="307" text-anchor="end" font-size="15" font-weight="400" fill="#466271">3</text>
+<line x1="76" y1="273" x2="585" y2="273" stroke="#d6e2e8" stroke-width="1"/>
+<text x="62" y="278" text-anchor="end" font-size="15" font-weight="400" fill="#466271">4</text>
+<line x1="76" y1="244" x2="585" y2="244" stroke="#d6e2e8" stroke-width="1"/>
+<text x="62" y="249" text-anchor="end" font-size="15" font-weight="400" fill="#466271">5</text>
+<line x1="76" y1="215" x2="585" y2="215" stroke="#d6e2e8" stroke-width="1"/>
+<text x="62" y="220" text-anchor="end" font-size="15" font-weight="400" fill="#466271">6</text>
+<text x="76.0" y="411" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">0</text>
+<text x="177.8" y="411" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">5k</text>
+<text x="279.6" y="411" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">10k</text>
+<text x="381.4" y="411" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">15k</text>
+<text x="483.2" y="411" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">20k</text>
+<text x="585.0" y="411" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">25k</text>
+<line x1="76.0" y1="389" x2="83.146" y2="389" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="83.146" y1="389" x2="85.488" y2="389" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="85.488" y1="389" x2="137.569" y2="389" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="137.569" y1="389" x2="137.569" y2="360" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="137.569" y1="360" x2="140.989" y2="360" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="140.989" y1="360" x2="152.126" y2="360" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="152.126" y1="360" x2="152.126" y2="331" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="152.126" y1="331" x2="154.59" y2="331" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="154.59" y1="331" x2="154.59" y2="302" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="154.59" y1="302" x2="160.983" y2="302" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="160.983" y1="302" x2="164.22" y2="302" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="164.22" y1="302" x2="164.22" y2="273" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="164.22" y1="273" x2="179.551" y2="273" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="179.551" y1="273" x2="200.827" y2="273" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="200.827" y1="273" x2="200.827" y2="244" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="200.827" y1="244" x2="206.08" y2="244" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="206.08" y1="244" x2="206.08" y2="215" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="206.08" y1="215" x2="268.504" y2="215" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="268.504" y1="215" x2="268.972" y2="215" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="268.972" y1="215" x2="317.042" y2="215" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="317.042" y1="215" x2="317.918" y2="215" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="317.918" y1="215" x2="354.138" y2="215" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="354.138" y1="215" x2="374.335" y2="215" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="374.335" y1="215" x2="376.615" y2="215" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="376.615" y1="215" x2="396.853" y2="215" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="396.853" y1="215" x2="408.194" y2="215" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="408.194" y1="215" x2="446.837" y2="215" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="446.837" y1="215" x2="450.074" y2="215" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="450.074" y1="215" x2="450.074" y2="244" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="450.074" y1="244" x2="451.52" y2="244" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="451.52" y1="244" x2="455.062" y2="244" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="455.062" y1="244" x2="455.062" y2="273" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="455.062" y1="273" x2="526.852" y2="273" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="526.852" y1="273" x2="526.852" y2="302" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="526.852" y1="302" x2="527.951" y2="302" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="527.951" y1="302" x2="541.511" y2="302" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="541.511" y1="302" x2="549.635" y2="302" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="549.635" y1="302" x2="549.635" y2="331" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="549.635" y1="331" x2="552.322" y2="331" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="552.322" y1="331" x2="552.322" y2="360" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="552.322" y1="360" x2="568.855" y2="360" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="568.855" y1="360" x2="568.855" y2="389" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="568.855" y1="389" x2="569.445" y2="389" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="569.445" y1="389" x2="572.682" y2="389" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="572.682" y1="389" x2="572.682" y2="360" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="572.682" y1="360" x2="574.494" y2="360" stroke="#1d5aa6" stroke-width="3"/>
+<line x1="574.494" y1="360" x2="585.0" y2="360" stroke="#1d5aa6" stroke-width="3"/>
+<circle cx="137.569" cy="360" r="4" fill="#1d5aa6"/>
+<text x="328" y="440" text-anchor="middle" font-size="16" font-weight="700" fill="#112b3c">Maximum number of corrected labels</text>
+<text x="328" y="464" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">One winner stays changed from 24,395 through 221,099.</text>
+<text x="657" y="141" text-anchor="start" font-size="20" font-weight="700" fill="#112b3c">Swap two input rows</text>
+<text x="657" y="171" text-anchor="start" font-size="16" font-weight="400" fill="#466271">All original V6 features remain identical.</text>
+<text x="754" y="209" text-anchor="middle" font-size="17" font-weight="700" fill="#112b3c">Before</text>
+<line x1="702" y1="248" x2="806" y2="248" stroke="#1d5aa6" stroke-width="3"/>
+<circle cx="702" cy="248" r="6" fill="#1d5aa6"/>
+<circle cx="806" cy="248" r="6" fill="#1d5aa6"/>
+<text x="688" y="253" text-anchor="end" font-size="15" font-weight="600" fill="#466271">0</text>
+<text x="820" y="253" text-anchor="start" font-size="15" font-weight="600" fill="#466271">4</text>
+<line x1="702" y1="312" x2="806" y2="312" stroke="#b24a18" stroke-width="3"/>
+<circle cx="702" cy="312" r="6" fill="#b24a18"/>
+<circle cx="806" cy="312" r="6" fill="#b24a18"/>
+<text x="688" y="317" text-anchor="end" font-size="15" font-weight="600" fill="#466271">3</text>
+<text x="820" y="317" text-anchor="start" font-size="15" font-weight="600" fill="#466271">7</text>
+<text x="754" y="363" text-anchor="middle" font-size="19" font-weight="700" fill="#006953">g256 wins</text>
+<text x="754" y="390" text-anchor="middle" font-size="18" font-weight="700" fill="#112b3c">−0.019080</text>
+<text x="973" y="209" text-anchor="middle" font-size="17" font-weight="700" fill="#112b3c">After</text>
+<line x1="921" y1="248" x2="1025" y2="312" stroke="#1d5aa6" stroke-width="3"/>
+<circle cx="921" cy="248" r="6" fill="#1d5aa6"/>
+<circle cx="1025" cy="312" r="6" fill="#1d5aa6"/>
+<text x="907" y="253" text-anchor="end" font-size="15" font-weight="600" fill="#466271">0</text>
+<text x="1039" y="317" text-anchor="start" font-size="15" font-weight="600" fill="#466271">7</text>
+<line x1="921" y1="312" x2="1025" y2="248" stroke="#b24a18" stroke-width="3"/>
+<circle cx="921" cy="312" r="6" fill="#b24a18"/>
+<circle cx="1025" cy="248" r="6" fill="#b24a18"/>
+<text x="907" y="317" text-anchor="end" font-size="15" font-weight="600" fill="#466271">3</text>
+<text x="1039" y="253" text-anchor="start" font-size="15" font-weight="600" fill="#466271">4</text>
+<text x="973" y="363" text-anchor="middle" font-size="19" font-weight="700" fill="#006953">g64 wins</text>
+<text x="973" y="390" text-anchor="middle" font-size="18" font-weight="700" fill="#112b3c">+0.022462</text>
+<text x="864" y="427" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">Lines connect warps sharing a label.</text>
+<text x="864" y="452" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">Difference in price, g256 minus g64</text>
+<text x="36" y="524" text-anchor="start" font-size="17" font-weight="400" fill="#112b3c">The swap changes the joint price. A fitted quadratic rule can also reproduce the switch. No GPU time was measured.</text>
+</svg>

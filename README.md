@@ -1,5 +1,15 @@
 # Arithmetic tensor geometry for repeated inference
 
+## V9 · Can arithmetic change the plan on a V6 input?
+
+**A single swap of two rows changes the joint planner’s winner while all ten V6 feature vectors stay identical.** This requires a different error contract with independent local decoding. A fitted conventional rule also reproduces the switch. On 384 additional workloads, a simpler rule frozen before the test matched all 17,280 pair comparisons in both scoring modes. The original exact V6 arithmetic and Euclidean scores remain identical.
+
+[Trace study](trace_study/README.md) · [Swap proof](trace_study/SWAP.md) · [Methods and limits](trace_study/METHOD.md) · [Raw results](trace_study/results) · [Versions](VERSIONS.md)
+
+![Effect of the correction budget and the swap of two rows](trace_study/budgets.svg)
+
+Run `python -B trace_study/run.py` to regenerate this study offline with Python and NumPy. The mathematical choices were checked on the CPU. There is no new GPU performance claim.
+
 ## V8 · Does the rank reduction save storage?
 
 **The 14-channel result is mathematically real. Ordinary packing still wins on separate-field storage.** Preserving every vector of sixteen four-bit integers needs four 32-bit words for 14 independently coded linear outputs, three for 15 outputs and two for the original 16. Joint coding brings the rank-reduced construction back to two words. These are exact counts under the specified decoder and message format. They do not predict GPU runtime.
