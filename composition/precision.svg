@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 556" width="1120" height="556" role="img">
+<title>Can independent corrections share a decoder?</title><desc>The fractional precision needed to match the target rank depends on how the labels are encoded.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1120" height="556" rx="16" fill="#ffffff" stroke="none"/>
+<text x="36" y="49" text-anchor="start" font-size="29" font-weight="700" fill="#112b3c">Can independent corrections share a decoder?</text>
+<text x="36" y="81" text-anchor="start" font-size="18" font-weight="400" fill="#466271">The fractional precision needed to match the target rank depends on how the labels are encoded.</text>
+<rect x="28" y="103" width="598" height="383" rx="14" fill="#f3f7f8" stroke="none"/>
+<rect x="642" y="103" width="450" height="383" rx="14" fill="#f3f7f8" stroke="none"/>
+<text x="48" y="140" text-anchor="start" font-size="21" font-weight="700" fill="#112b3c">Two sites, 16 symbols per label</text>
+<circle cx="56" cy="172" r="5" fill="#b24a18"/>
+<text x="70" y="178" text-anchor="start" font-size="16" font-weight="400" fill="#112b3c">Separate reciprocal blocks</text>
+<circle cx="320" cy="172" r="5" fill="#1d5aa6"/>
+<text x="336" y="178" text-anchor="start" font-size="16" font-weight="400" fill="#112b3c">Grouped construction</text>
+<line x1="103" y1="414.0" x2="591" y2="414.0" stroke="#d6e2e8" stroke-width="1"/>
+<text x="95" y="419.0" text-anchor="end" font-size="14" font-weight="400" fill="#466271">26</text>
+<line x1="103" y1="380.0" x2="591" y2="380.0" stroke="#d6e2e8" stroke-width="1"/>
+<text x="95" y="385.0" text-anchor="end" font-size="14" font-weight="400" fill="#466271">104</text>
+<line x1="103" y1="346.0" x2="591" y2="346.0" stroke="#d6e2e8" stroke-width="1"/>
+<text x="95" y="351.0" text-anchor="end" font-size="14" font-weight="400" fill="#466271">416</text>
+<line x1="103" y1="312.0" x2="591" y2="312.0" stroke="#d6e2e8" stroke-width="1"/>
+<text x="95" y="317.0" text-anchor="end" font-size="14" font-weight="400" fill="#466271">1,664</text>
+<line x1="103" y1="278.0" x2="591" y2="278.0" stroke="#d6e2e8" stroke-width="1"/>
+<text x="95" y="283.0" text-anchor="end" font-size="14" font-weight="400" fill="#466271">6,656</text>
+<line x1="103" y1="244.0" x2="591" y2="244.0" stroke="#d6e2e8" stroke-width="1"/>
+<text x="95" y="249.0" text-anchor="end" font-size="14" font-weight="400" fill="#466271">26,624</text>
+<line x1="103" y1="210.0" x2="591" y2="210.0" stroke="#d6e2e8" stroke-width="1"/>
+<text x="95" y="215.0" text-anchor="end" font-size="14" font-weight="400" fill="#466271">106,496</text>
+<circle cx="117" cy="414.0" r="4.5" fill="#b24a18"/>
+<line x1="117" y1="414.0" x2="157" y2="387.06" stroke="#b24a18" stroke-width="3"/>
+<circle cx="157" cy="387.06" r="4.5" fill="#b24a18"/>
+<line x1="157" y1="387.06" x2="197" y2="366.27" stroke="#b24a18" stroke-width="3"/>
+<circle cx="197" cy="366.27" r="4.5" fill="#b24a18"/>
+<line x1="197" y1="366.27" x2="237" y2="347.58" stroke="#b24a18" stroke-width="3"/>
+<circle cx="237" cy="347.58" r="4.5" fill="#b24a18"/>
+<line x1="237" y1="347.58" x2="277" y2="329.78" stroke="#b24a18" stroke-width="3"/>
+<circle cx="277" cy="329.78" r="4.5" fill="#b24a18"/>
+<line x1="277" y1="329.78" x2="317" y2="312.39" stroke="#b24a18" stroke-width="3"/>
+<circle cx="317" cy="312.39" r="4.5" fill="#b24a18"/>
+<line x1="317" y1="312.39" x2="357" y2="295.19" stroke="#b24a18" stroke-width="3"/>
+<circle cx="357" cy="295.19" r="4.5" fill="#b24a18"/>
+<line x1="357" y1="295.19" x2="397" y2="278.1" stroke="#b24a18" stroke-width="3"/>
+<circle cx="397" cy="278.1" r="4.5" fill="#b24a18"/>
+<line x1="397" y1="278.1" x2="437" y2="261.05" stroke="#b24a18" stroke-width="3"/>
+<circle cx="437" cy="261.05" r="4.5" fill="#b24a18"/>
+<line x1="437" y1="261.05" x2="477" y2="244.02" stroke="#b24a18" stroke-width="3"/>
+<circle cx="477" cy="244.02" r="4.5" fill="#b24a18"/>
+<line x1="477" y1="244.02" x2="517" y2="227.01" stroke="#b24a18" stroke-width="3"/>
+<circle cx="517" cy="227.01" r="4.5" fill="#b24a18"/>
+<line x1="517" y1="227.01" x2="557" y2="210.01" stroke="#b24a18" stroke-width="3"/>
+<circle cx="557" cy="210.01" r="4.5" fill="#b24a18"/>
+<circle cx="117" cy="414.0" r="4.5" fill="#1d5aa6"/>
+<text x="117" y="439" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">1</text>
+<line x1="117" y1="414.0" x2="157" y2="414.0" stroke="#1d5aa6" stroke-width="3"/>
+<circle cx="157" cy="414.0" r="4.5" fill="#1d5aa6"/>
+<text x="157" y="439" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">2</text>
+<line x1="157" y1="414.0" x2="197" y2="414.0" stroke="#1d5aa6" stroke-width="3"/>
+<circle cx="197" cy="414.0" r="4.5" fill="#1d5aa6"/>
+<text x="197" y="439" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">3</text>
+<line x1="197" y1="414.0" x2="237" y2="414.0" stroke="#1d5aa6" stroke-width="3"/>
+<circle cx="237" cy="414.0" r="4.5" fill="#1d5aa6"/>
+<text x="237" y="439" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">4</text>
+<line x1="237" y1="414.0" x2="277" y2="414.0" stroke="#1d5aa6" stroke-width="3"/>
+<circle cx="277" cy="414.0" r="4.5" fill="#1d5aa6"/>
+<text x="277" y="439" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">5</text>
+<line x1="277" y1="414.0" x2="317" y2="414.0" stroke="#1d5aa6" stroke-width="3"/>
+<circle cx="317" cy="414.0" r="4.5" fill="#1d5aa6"/>
+<text x="317" y="439" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">6</text>
+<line x1="317" y1="414.0" x2="357" y2="414.0" stroke="#1d5aa6" stroke-width="3"/>
+<circle cx="357" cy="414.0" r="4.5" fill="#1d5aa6"/>
+<text x="357" y="439" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">7</text>
+<line x1="357" y1="414.0" x2="397" y2="414.0" stroke="#1d5aa6" stroke-width="3"/>
+<circle cx="397" cy="414.0" r="4.5" fill="#1d5aa6"/>
+<text x="397" y="439" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">8</text>
+<line x1="397" y1="414.0" x2="437" y2="414.0" stroke="#1d5aa6" stroke-width="3"/>
+<circle cx="437" cy="414.0" r="4.5" fill="#1d5aa6"/>
+<text x="437" y="439" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">9</text>
+<line x1="437" y1="414.0" x2="477" y2="414.0" stroke="#1d5aa6" stroke-width="3"/>
+<circle cx="477" cy="414.0" r="4.5" fill="#1d5aa6"/>
+<text x="477" y="439" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">10</text>
+<line x1="477" y1="414.0" x2="517" y2="397.0" stroke="#1d5aa6" stroke-width="3"/>
+<circle cx="517" cy="397.0" r="4.5" fill="#1d5aa6"/>
+<text x="517" y="439" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">11</text>
+<line x1="517" y1="397.0" x2="557" y2="397.0" stroke="#1d5aa6" stroke-width="3"/>
+<circle cx="557" cy="397.0" r="4.5" fill="#1d5aa6"/>
+<text x="557" y="439" text-anchor="middle" font-size="15" font-weight="400" fill="#466271">12</text>
+<text x="463" y="234.02" text-anchor="end" font-size="15" font-weight="700" fill="#b24a18">26,598</text>
+<text x="477" y="401.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1d5aa6">26</text>
+<text x="557" y="384.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1d5aa6">52</text>
+<text x="322" y="468" text-anchor="middle" font-size="16" font-weight="600" fill="#112b3c">Labels corrected together  ·  bits on a log scale</text>
+<text x="662" y="140" text-anchor="start" font-size="21" font-weight="700" fill="#112b3c">What fits at 26 fractional bits?</text>
+<text x="662" y="173" text-anchor="start" font-size="16" font-weight="400" fill="#466271">Joint rank across the source cut</text>
+<rect x="664" y="192" width="29" height="23" rx="4" fill="#006953" stroke="none"/>
+<text x="678" y="209" text-anchor="middle" font-size="14" font-weight="700" fill="white">1</text>
+<rect x="700" y="192" width="29" height="23" rx="4" fill="#006953" stroke="none"/>
+<text x="714" y="209" text-anchor="middle" font-size="14" font-weight="700" fill="white">2</text>
+<rect x="736" y="192" width="29" height="23" rx="4" fill="#006953" stroke="none"/>
+<text x="750" y="209" text-anchor="middle" font-size="14" font-weight="700" fill="white">3</text>
+<rect x="772" y="192" width="29" height="23" rx="4" fill="#006953" stroke="none"/>
+<text x="786" y="209" text-anchor="middle" font-size="14" font-weight="700" fill="white">4</text>
+<rect x="808" y="192" width="29" height="23" rx="4" fill="#006953" stroke="none"/>
+<text x="822" y="209" text-anchor="middle" font-size="14" font-weight="700" fill="white">5</text>
+<rect x="844" y="192" width="29" height="23" rx="4" fill="#006953" stroke="none"/>
+<text x="858" y="209" text-anchor="middle" font-size="14" font-weight="700" fill="white">6</text>
+<rect x="880" y="192" width="29" height="23" rx="4" fill="#006953" stroke="none"/>
+<text x="894" y="209" text-anchor="middle" font-size="14" font-weight="700" fill="white">7</text>
+<rect x="916" y="192" width="29" height="23" rx="4" fill="#006953" stroke="none"/>
+<text x="930" y="209" text-anchor="middle" font-size="14" font-weight="700" fill="white">8</text>
+<rect x="952" y="192" width="29" height="23" rx="4" fill="#006953" stroke="none"/>
+<text x="966" y="209" text-anchor="middle" font-size="14" font-weight="700" fill="white">9</text>
+<rect x="988" y="192" width="29" height="23" rx="4" fill="#006953" stroke="none"/>
+<text x="1002" y="209" text-anchor="middle" font-size="14" font-weight="700" fill="white">10</text>
+<rect x="1024" y="192" width="29" height="23" rx="4" fill="#b24a18" stroke="none"/>
+<text x="1038" y="209" text-anchor="middle" font-size="14" font-weight="700" fill="white">11</text>
+<text x="663" y="242" text-anchor="start" font-size="17" font-weight="700" fill="#006953">10 is attainable</text>
+<text x="1069" y="242" text-anchor="end" font-size="17" font-weight="700" fill="#b24a18">11 is excluded</text>
+<line x1="663" y1="264" x2="1068" y2="264" stroke="#d6e2e8" stroke-width="1"/>
+<text x="663" y="297" text-anchor="start" font-size="18" font-weight="700" fill="#112b3c">At ten corrections across 5,560 plans</text>
+<rect x="664" y="318" width="400" height="19" rx="3" fill="#b24a18" stroke="none"/>
+<rect x="664" y="318" width="339.568" height="19" rx="3" fill="#1d5aa6" stroke="none"/>
+<circle cx="672" cy="366" r="5" fill="#1d5aa6"/>
+<text x="686" y="372" text-anchor="start" font-size="16" font-weight="400" fill="#112b3c">4,720 also matched the spectral price</text>
+<circle cx="672" cy="396" r="5" fill="#b24a18"/>
+<text x="686" y="402" text-anchor="start" font-size="16" font-weight="400" fill="#112b3c">840 had a higher spectral price</text>
+<text x="665" y="451" text-anchor="start" font-size="17" font-weight="700" fill="#006953">Every tested ranking stayed unchanged.</text>
+<text x="36" y="524" text-anchor="start" font-size="17" font-weight="400" fill="#466271">The first archived reversal under independent decoding required 351 corrections. No GPU performance is inferred.</text>
+</svg>

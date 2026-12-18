@@ -1,5 +1,15 @@
 # Arithmetic tensor geometry for repeated inference
 
+## V11 · How many corrections can share one decoder?
+
+**Ten is attainable. Eleven is excluded at 26 fractional bits** for the source-cut rank of the V9 constructions. This is a direct application of the arithmetic rank theorem. We tested 5,560 candidate traces. The first archived reversal with independent decoding requires more rank reduction than this global contract permits. Other representations with a different rank could still make the same choice.
+
+[Study](composition/README.md) · [Source-cut proof](composition/CUT.md) · [Product construction](composition/PRODUCT.md) · [Joint coding and storage](composition/GROUPS.md) · [Versions](VERSIONS.md)
+
+![Precision for independent and joint constructions, with the sharp source-cut threshold](composition/precision.svg)
+
+The tested grouped encodings kept all rankings unchanged. They give no evidence of a GPU speedup. Run `python -B composition/run.py` to regenerate the new CPU results offline.
+
 ## V10 · One global error budget
 
 **All 25,020 plan pairs keep their order on 556 trace inputs.** This includes the two inputs that changed winners with independent local decoding in V9. The proof covers a bounded number of numerical corrections across the entire tensor, with arbitrary modular terms. It leaves dense relative errors open.

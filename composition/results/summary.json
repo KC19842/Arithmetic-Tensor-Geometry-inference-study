@@ -1,0 +1,116 @@
+{
+  "search": {
+    "settings": 13,
+    "tuples": 46964
+  },
+  "density": 27,
+  "precision": 14,
+  "ranks": {
+    "q": 26,
+    "max_at_26": 10,
+    "tests": 27,
+    "rank_floor_fraction_at_tenth": "0.492369568047",
+    "attained_25": [
+      1,
+      2
+    ],
+    "attained_26": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "block_inputs": 69904,
+  "cpu": {
+    "values": 3358656,
+    "bad_equal": 27580,
+    "valid_values": 2520000
+  },
+  "trace": {
+    "plans": 5560,
+    "source_min": 5976,
+    "top_min": 15,
+    "min_cross_gain_units": 345791579190686791491861719,
+    "max_internal_gain_units": 235590902157769054986725460,
+    "unit_power": 92,
+    "same_price_at_10": 4720,
+    "changed_orders": 0,
+    "excluded_cut_rank_at_11": 5560,
+    "precision": [
+      {
+        "corrections": 1,
+        "q": 26,
+        "lower_b": 2,
+        "lower_digits": 1,
+        "leading_digits": 2,
+        "excluded_at_26": 0
+      },
+      {
+        "corrections": 2,
+        "q": 26,
+        "lower_b": 4,
+        "lower_digits": 1,
+        "leading_digits": 4,
+        "excluded_at_26": 0
+      },
+      {
+        "corrections": 10,
+        "q": 26,
+        "lower_b": 24,
+        "lower_digits": 2,
+        "leading_digits": 24,
+        "excluded_at_26": 0
+      },
+      {
+        "corrections": 11,
+        "q": 26,
+        "lower_b": 27,
+        "lower_digits": 2,
+        "leading_digits": 27,
+        "excluded_at_26": 1
+      },
+      {
+        "corrections": 351,
+        "q": 26,
+        "lower_b": 179083400049,
+        "lower_digits": 12,
+        "leading_digits": 17908340,
+        "excluded_at_26": 1
+      },
+      {
+        "corrections": 3024,
+        "q": 26,
+        "lower_b": "",
+        "lower_digits": 87,
+        "leading_digits": 14922222,
+        "excluded_at_26": 1
+      },
+      {
+        "corrections": 5976,
+        "q": 26,
+        "lower_b": "",
+        "lower_digits": 169,
+        "leading_digits": 82153407,
+        "excluded_at_26": 1
+      },
+      {
+        "corrections": 221136,
+        "q": 26,
+        "lower_b": "",
+        "lower_digits": 6200,
+        "leading_digits": 37566039,
+        "excluded_at_26": 1
+      }
+    ]
+  },
+  "replication": {
+    "cases": 556,
+    "same_price_at_10": 4720,
+    "pair_signs": 1050840
+  }
+}

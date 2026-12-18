@@ -1,0 +1,5 @@
+block,inputs,raw_bits,packed_bits,verified_25_bit_triples,errors
+1,16,4,4,0,0
+2,256,30,8,0,0
+3,4096,56,12,4096,0
+4,65536,82,16,0,0
