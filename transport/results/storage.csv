@@ -1,0 +1,7 @@
+scheme,channels,any_energy_lower,minimum_energy,minimum_energy_lower,upper,min_words
+image,16,64,0,64,64,2
+image,15,82,6,84,84,3
+image,14,98,12,104,104,4
+interval,16,64,0,64,64,2
+interval,15,86,6,90,90,3
+interval,14,108,12,116,116,4

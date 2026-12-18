@@ -1,0 +1,12 @@
+{
+  "width_multisets": 59262,
+  "vectors_per_configuration": 146721,
+  "configurations": 9,
+  "field_reference_tests": 1326,
+  "end_to_end_errors": 0,
+  "partitions": 203,
+  "grouped_tests": 18,
+  "grouped_vectors": 152064,
+  "encoder_bases": 132,
+  "small_primitive_patterns": 12323
+}

@@ -1,10 +1,11 @@
 # Research versions
 
-Each completed update has its own branch. The default branch tracks the latest verified study. Earlier versions have separate legacy branches and permanent commit links. The two V7 studies start independently at V6. The combined release joins them and includes every earlier study.
+Each completed update has its own branch. The default branch tracks the latest verified study. Earlier versions have separate legacy branches and permanent commit links. The two V7 studies start independently at V6. V8 builds on their combined release and preserves earlier studies.
 
 | Version | Study | Snapshot |
 |---|---|---|
-| V7 | [Phase III combined](PHASE_III.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/codex/v7-phase-iii) |
+| V8 | [Linear channels and storage](transport/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/codex/v8-channel-storage) |
+| V7 | [Phase III combined](PHASE_III.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/codex/v7-phase-iii) · [Legacy branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/legacy/v7-phase-iii) · [Permanent commit](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/7dfc77014a27ecfcd13d668cf034c73e6cbe28d5) |
 | V7A | [Conventional sampling](dispatch/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/codex/v7a-dispatch) |
 | V7B | [Arithmetic separability](separability/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/codex/v7b-separability) |
 | V6 | [Phase II combined](PHASE_II.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/research/v6-phase-ii) · [Legacy branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/legacy/v6-phase-ii) · [Permanent commit](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/90ec8c1bf306a4b9fc61a7eea06eef008b601479) |

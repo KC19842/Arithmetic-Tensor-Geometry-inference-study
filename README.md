@@ -1,5 +1,17 @@
 # Arithmetic tensor geometry for repeated inference
 
+## V8 · Does the rank reduction save storage?
+
+**The 14-channel result is mathematically real. Ordinary packing still wins on separate-field storage.** Preserving every vector of sixteen four-bit integers needs four 32-bit words for 14 independently coded linear outputs, three for 15 outputs and two for the original 16. Joint coding brings the rank-reduced construction back to two words. These are exact counts under the specified decoder and message format. They do not predict GPU runtime.
+
+[Storage study](transport/README.md) · [Proof](transport/PROOF.md) · [CPU codec](transport/codec.py) · [Review guide](transport/REVIEW.md) · [Versions](VERSIONS.md)
+
+![Minimum storage at fixed error budgets and the effect of joint coding](transport/storage.svg)
+
+Use `python -B transport/run.py` from the repository root to verify the new study offline. Python and NumPy are sufficient. The V6 GPU baseline remains frozen.
+
+## V7 · Phase III
+
 **Can arithmetic change which tensor plan wins?** Yes, under a different error contract. For the verified V6 planners the scores coincide identically. [Read the Phase III conclusion](PHASE_III.md).
 
 ## Arithmetic separability
