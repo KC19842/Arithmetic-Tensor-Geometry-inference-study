@@ -1,5 +1,22 @@
 # Arithmetic tensor geometry for repeated inference
 
+## V13 · Can arithmetic change a winner at 26 fractional bits?
+
+**Yes, under a changed representation contract.** In 24 synthetic query patterns, `g64` wins under exact, numerical-only and modular-only reconstruction. With both errors and one decoder, `g256` beats all nine rivals, even when they may choose arbitrary admissible tensors. A conventional paired representation selects the same winners.
+
+[Latest study](price_feasibility/README.md) · [Worked example](price_feasibility/CHALLENGE.md) · [Proof](price_feasibility/THEOREM.md) · [Independent checks](price_feasibility/CHECKS.md) · [V6 equality](separability/AUDIT.md) · [Versions](VERSIONS.md)
+
+![24 synthetic switches and the limits on earlier panels](price_feasibility/switch.svg)
+
+The verified V6 implementation still gives identical prices. The new result concerns the auxiliary tensor objective and establishes no GPU speedup. Run `python -B price_feasibility/run.py` for all CPU checks.
+
+## Previous studies
+
+[Precision bounds](precision_bounds/README.md) · [Global decoding](composition/README.md) · [Phase III audit](PHASE_III.md) · [V6 baseline](PHASE_II.md) · [Conventional work](dispatch/README.md) · [Original study](RESULTS.md)
+
+<details>
+<summary>Read the V1 through V12 research summaries and reproduction notes</summary>
+
 ## V12 · How much precision would recover the first archived changes?
 
 **Eleven corrected labels require at least 39 fractional bits for the targeted rank. A 52-bit code works.** At 17 labels the minimum is exactly 52. The original arithmetic theorem and two determinant calculations give complementary bounds.
@@ -204,3 +221,5 @@ For fresh CPU timing use `python -B screening.py --out screening_rerun`. See [re
 The mathematical claims are conditional on the results in [OpenAI, Arithmetic tensor geometry, December 11 edition](https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026) and [Pengbin Feng, Arithmetic Tensor Geometry and the Cost of Sharing Information, §14](https://arxiv.org/html/2612.21913v1#S14). The code checks specific formulas and applications. It does not verify the underlying proofs.
 
 [AI mathematical review](review_math.md) · [AI methods review](review_methods.md) · [Corrections, open questions and review requests](REVIEW.md)
+
+</details>

@@ -1,0 +1,178 @@
+{
+  "panels": {
+    "workloads": 556,
+    "plans": 5560,
+    "all_pairs": 17,
+    "outer_single": 4506,
+    "per_ranking": 25020,
+    "coverage": [
+      {
+        "panel": "all",
+        "mode": "price",
+        "method": "joint_site",
+        "inputs": 556,
+        "pairs": 25020,
+        "ties": 1888,
+        "unresolved": 0,
+        "contradictions": 0,
+        "unique_stable_winner": 556,
+        "open_winner": 0
+      },
+      {
+        "panel": "all",
+        "mode": "price",
+        "method": "numerical",
+        "inputs": 556,
+        "pairs": 25020,
+        "ties": 1888,
+        "unresolved": 0,
+        "contradictions": 0,
+        "unique_stable_winner": 556,
+        "open_winner": 0
+      },
+      {
+        "panel": "all",
+        "mode": "price",
+        "method": "joint",
+        "inputs": 556,
+        "pairs": 25020,
+        "ties": 1888,
+        "unresolved": 6653,
+        "contradictions": 0,
+        "unique_stable_winner": 179,
+        "open_winner": 377
+      },
+      {
+        "panel": "all",
+        "mode": "price",
+        "method": "rank_only",
+        "inputs": 556,
+        "pairs": 25020,
+        "ties": 1888,
+        "unresolved": 20,
+        "contradictions": 0,
+        "unique_stable_winner": 556,
+        "open_winner": 0
+      },
+      {
+        "panel": "all",
+        "mode": "mixed",
+        "method": "joint_site",
+        "inputs": 556,
+        "pairs": 25020,
+        "ties": 1876,
+        "unresolved": 0,
+        "contradictions": 0,
+        "unique_stable_winner": 556,
+        "open_winner": 0
+      },
+      {
+        "panel": "all",
+        "mode": "mixed",
+        "method": "numerical",
+        "inputs": 556,
+        "pairs": 25020,
+        "ties": 1876,
+        "unresolved": 0,
+        "contradictions": 0,
+        "unique_stable_winner": 556,
+        "open_winner": 0
+      },
+      {
+        "panel": "all",
+        "mode": "mixed",
+        "method": "joint",
+        "inputs": 556,
+        "pairs": 25020,
+        "ties": 1876,
+        "unresolved": 4823,
+        "contradictions": 0,
+        "unique_stable_winner": 360,
+        "open_winner": 196
+      },
+      {
+        "panel": "all",
+        "mode": "mixed",
+        "method": "rank_only",
+        "inputs": 556,
+        "pairs": 25020,
+        "ties": 1876,
+        "unresolved": 0,
+        "contradictions": 0,
+        "unique_stable_winner": 556,
+        "open_winner": 0
+      }
+    ]
+  },
+  "small": {
+    "toy": {
+      "placements": [
+        {
+          "labels": 1,
+          "placements": 7,
+          "comparisons": 21,
+          "changes": 0
+        },
+        {
+          "labels": 2,
+          "placements": 14,
+          "comparisons": 91,
+          "changes": 2
+        }
+      ],
+      "vectors": 256
+    },
+    "matroid": {
+      "tested": 6561,
+      "covered": 3264
+    },
+    "tags": {
+      "single_tags": [
+        6,
+        6
+      ],
+      "matrices": 4166
+    }
+  },
+  "search": {
+    "tested": 592961,
+    "exact_g64": 108037,
+    "site_g64": 108013,
+    "changes": 24,
+    "min_pairs": 21,
+    "closest_exact_micro": 2511,
+    "closest_joint_micro": 5226,
+    "controls": 2,
+    "checked_plans": 260,
+    "cpu_scores": 212992,
+    "first": {
+      "case": 0,
+      "kind": "reversal",
+      "repeated_pairs": 21,
+      "t1": 29,
+      "t3": 1,
+      "t5": 5,
+      "t7": 7,
+      "old_lo": 42643,
+      "old_hi": 42644,
+      "site_lo": -18097,
+      "site_hi": -18096,
+      "joint_lo": -873858845,
+      "joint_hi": -18096,
+      "exact": "g64",
+      "numerical": "g64",
+      "modular": "g64",
+      "joint": "g256",
+      "capped": "g64",
+      "conventional": "g256"
+    },
+    "f9_sha256": "f338f94d1be49f92d630ea9152ab25d172d35d7ee2992728c60e87ac1ef6ddfc"
+  },
+  "independent": {
+    "histograms": 592961,
+    "switches": 24,
+    "ten_way": 26,
+    "cases": 556,
+    "pair_checks": 50040
+  }
+}
