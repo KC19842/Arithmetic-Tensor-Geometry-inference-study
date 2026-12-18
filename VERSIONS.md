@@ -1,10 +1,13 @@
 # Research versions
 
-Each completed update has its own branch. The default branch tracks the latest verified study. Earlier versions have separate legacy branches and permanent commit links. Each version includes the preceding studies.
+Each completed update has its own branch. The default branch tracks the latest verified study. Earlier versions have separate legacy branches and permanent commit links. The V6 research branches start independently at V5. The combined release joins them and includes every earlier study.
 
 | Version | Study | Snapshot |
 |---|---|---|
-| V5 | [Learned scores](scores/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/research/v5-learned-scores) |
+| V6 | [Phase II combined](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/blob/research/v6-phase-ii/PHASE_II.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/research/v6-phase-ii) |
+| V6A | [Conventional packing](packing/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/research/v6a-packing) |
+| V6B | [Placement and screening](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/blob/research/v6b-planning/planning/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/research/v6b-planning) |
+| V5 | [Learned scores](scores/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/research/v5-learned-scores) · [Legacy branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/legacy/v5-learned-scores) · [Permanent commit](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/3e28d27808df9033b4154a96c3d37b735e994e0f) |
 | V4 | [Exact modular factors](majority/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/research/v4-majority-factors) · [Legacy branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/legacy/v4-majority-factors) · [Permanent commit](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/014b8067a624c6c168bdf8ffee7fb71868e17d99) |
 | V3 | [Structured retrieval](retrieval/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/research/v3-structured-retrieval) · [Legacy branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/legacy/v3-structured-retrieval) · [Permanent commit](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/11e5c2013df3317ae07cfd06d7088f62c4ac6867) |
 | V2 | [GPU calibration](calibration/README.md) | [Legacy branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/legacy/v2-calibration) · [Permanent commit](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/d0428410e146eaabc6dd124a58ade5364b7a722d) |

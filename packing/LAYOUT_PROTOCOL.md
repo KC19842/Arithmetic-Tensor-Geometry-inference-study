@@ -1,0 +1,7 @@
+# Follow-up to the first triangular layout measurements
+
+The initial layout experiment tested two new kernels in addition to the unchanged V5 byte and four-bit versions. We saw gains for varied inputs and substantial regressions when the first two codes were constant. For the separate 96-case check freeze the following simple rule before timing. The new cases use the same learned tables with fresh query seeds and a new randomized order.
+
+Measure agreement of the first two codes of queries 0 through 255 with queries 37 positions later. If at least 16 of these 256 comparisons agree, keep the V5 packed layout. Otherwise use the simple triangular table. A lag different from 256 avoids matching every row in the repeat-256 stream. The threshold is a heuristic informed by the initial observations. It requires exact table symmetry. It does not claim optimality or an ATG origin.
+
+Test pairs, uniform, repeat-256, fixed first pair, half or one quarter forced to a common first pair, an eight-anchor pool and a deliberately misleading first 1,024 rows followed by normal image pairs. Use three code sizes, two batch sizes and two seeds. Report every case, including any losses. Use the V5 packed layout as reference, the same precision and the same fifteen evaluation rounds. Include one CPU choice and one CPU conversion per reused schedule in amortization. Evaluate both table layout and scheduling effects separately.

@@ -1,0 +1,7 @@
+h,plan,symbol,block,per,rows,static_smem,local_bytes,registers,dynamic_smem,active_blocks,occupancy
+7,byte,full7,128,1,0,0,0,28,0,12,1.0
+7,packed,packed7,128,1,0,0,0,35,0,12,1.0
+8,byte,full8,128,1,0,0,0,26,0,12,1.0
+8,packed,packed8,128,1,0,0,0,35,0,12,1.0
+9,byte,full9,128,1,0,0,0,28,0,12,1.0
+9,packed,packed9,128,1,0,0,0,35,0,12,1.0

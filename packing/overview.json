@@ -1,0 +1,233 @@
+{
+  "neural": {
+    "neural": {
+      "images": {
+        "gpu_us": 81338.51242,
+        "host_us": 84019.25,
+        "gpu_ratio": 0.999877,
+        "host_ratio": 0.999651,
+        "cases": 6
+      },
+      "catalog": {
+        "gpu_us": 33.152001,
+        "host_us": 91.75,
+        "gpu_ratio": 1.025438,
+        "host_ratio": 1.033581,
+        "cases": 6
+      },
+      "catalog_build_us": 25143.295288,
+      "event_count": 720
+    },
+    "neural32": {
+      "images": {
+        "gpu_us": 5484.447956,
+        "host_us": 7567.55,
+        "gpu_ratio": 0.999857,
+        "host_ratio": 0.99962,
+        "cases": 6
+      },
+      "catalog": {
+        "gpu_us": 23.695999,
+        "host_us": 72.75,
+        "gpu_ratio": 0.998318,
+        "host_ratio": 0.979974,
+        "cases": 6
+      },
+      "catalog_build_us": 1686.527967,
+      "event_count": 720
+    }
+  },
+  "compiler": {
+    "records": 168,
+    "targets": 12,
+    "spills": 0,
+    "registers": {
+      "blocked": [
+        31,
+        39
+      ],
+      "full7": [
+        20,
+        30
+      ],
+      "full8": [
+        20,
+        30
+      ],
+      "full9": [
+        20,
+        30
+      ],
+      "packed7": [
+        26,
+        35
+      ],
+      "packed8": [
+        27,
+        35
+      ],
+      "packed9": [
+        29,
+        35
+      ],
+      "triangular": [
+        32,
+        39
+      ]
+    }
+  },
+  "depth": {
+    "7": {
+      "speedup": 1.073517,
+      "host": 1.002642,
+      "range": [
+        0.754044,
+        1.148575
+      ],
+      "wins": 13,
+      "losses": 4,
+      "host_wins": 1
+    },
+    "8": {
+      "speedup": 1.789279,
+      "host": 1.058122,
+      "range": [
+        0.850551,
+        2.712295
+      ],
+      "wins": 18,
+      "losses": 3,
+      "host_wins": 13
+    },
+    "9": {
+      "speedup": 1.083052,
+      "host": 1.011814,
+      "range": [
+        0.957079,
+        1.103843
+      ],
+      "wins": 17,
+      "losses": 2,
+      "host_wins": 3
+    }
+  },
+  "scaling": [
+    {
+      "bits": 21,
+      "n": 8192,
+      "gpu": 1.016698,
+      "host": 1.001761
+    },
+    {
+      "bits": 21,
+      "n": 131072,
+      "gpu": 1.116818,
+      "host": 1.004639
+    },
+    {
+      "bits": 21,
+      "n": 524288,
+      "gpu": 1.136353,
+      "host": 0.998054
+    },
+    {
+      "bits": 24,
+      "n": 8192,
+      "gpu": 1.257229,
+      "host": 1.030576
+    },
+    {
+      "bits": 24,
+      "n": 131072,
+      "gpu": 2.463735,
+      "host": 1.063422
+    },
+    {
+      "bits": 24,
+      "n": 524288,
+      "gpu": 2.620438,
+      "host": 1.08796
+    },
+    {
+      "bits": 27,
+      "n": 8192,
+      "gpu": 1.068169,
+      "host": 0.99727
+    },
+    {
+      "bits": 27,
+      "n": 131072,
+      "gpu": 1.087713,
+      "host": 1.010042
+    },
+    {
+      "bits": 27,
+      "n": 524288,
+      "gpu": 1.088653,
+      "host": 1.013161
+    }
+  ],
+  "adaptive": {
+    "packed_over_plan": {
+      "point": 1.089412,
+      "interval": [
+        1.041334,
+        1.145498
+      ]
+    },
+    "host_ratio": {
+      "point": 1.005552,
+      "interval": [
+        1.002125,
+        1.009463
+      ]
+    },
+    "ratio_1": {
+      "point": 0.497544,
+      "interval": [
+        0.345856,
+        0.697389
+      ]
+    },
+    "ratio_10": {
+      "point": 0.656744,
+      "interval": [
+        0.520722,
+        0.814731
+      ]
+    },
+    "ratio_100": {
+      "point": 0.936495,
+      "interval": [
+        0.887721,
+        0.980871
+      ]
+    },
+    "ratio_1000": {
+      "point": 1.066708,
+      "interval": [
+        1.02989,
+        1.109669
+      ]
+    },
+    "vs_best": {
+      "point": 1.057433,
+      "interval": [
+        1.024429,
+        1.096204
+      ]
+    },
+    "choices": {
+      "triangular": 36,
+      "packed": 60
+    },
+    "choose_us": 1.8,
+    "unconditional_triangle": {
+      "point": 1.022497,
+      "interval": [
+        0.894112,
+        1.147013
+      ]
+    }
+  }
+}

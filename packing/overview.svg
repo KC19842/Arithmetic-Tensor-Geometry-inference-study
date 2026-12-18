@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 584" width="1000" height="584" role="img">
+<title>Four-bit packing helps most at 24 bits per code</title>
+<desc>Median paired byte time divided by packed time across eight cases per row. Higher is faster. RTX 4060 Laptop GPU.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1000" height="584" rx="0" fill="#f8fafc"/>
+<text x="34" y="43" font-weight="700" font-size="25" fill="#172e46" text-anchor="start">Four-bit packing helps most at 24 bits per code</text>
+<text x="34" y="71" font-weight="400" font-size="15" fill="#53667a" text-anchor="start">Median paired byte time divided by packed time across eight cases per row. Higher is faster. RTX 4060 Laptop GPU.</text>
+<text x="35" y="115" font-weight="700" font-size="15" fill="#172e46" text-anchor="start">Code</text>
+<text x="137" y="115" font-weight="700" font-size="15" fill="#172e46" text-anchor="start">Queries</text>
+<text x="272" y="115" font-weight="700" font-size="15" fill="#172e46" text-anchor="start">GPU score only</text>
+<text x="701" y="115" font-weight="700" font-size="15" fill="#172e46" text-anchor="start">Including host transfers</text>
+<rect x="400" y="134" width="1" height="374" rx="0" fill="#b4c3d2"/>
+<text x="400" y="535" font-weight="400" font-size="13" fill="#425f81" text-anchor="middle">1×</text>
+<rect x="846" y="134" width="1" height="374" rx="0" fill="#b4c3d2"/>
+<text x="846" y="535" font-weight="400" font-size="13" fill="#425f81" text-anchor="middle">1×</text>
+<text x="35" y="154" font-weight="700" font-size="15" fill="#172e46" text-anchor="start">21 bits</text>
+<text x="218" y="154" font-weight="400" font-size="15" fill="#41556a" text-anchor="end">8,192</text>
+<rect x="272" y="138" width="130.137344" height="19" rx="2" fill="#007b73"/>
+<text x="412.137344" y="153" font-weight="700" font-size="14" fill="#172e46" text-anchor="start">1.017×</text>
+<rect x="701" y="138" width="145.25534499999998" height="19" rx="2" fill="#395e8f"/>
+<text x="856.255345" y="153" font-weight="700" font-size="14" fill="#172e46" text-anchor="start">1.002×</text>
+<text x="218" y="193" font-weight="400" font-size="15" fill="#41556a" text-anchor="end">131,072</text>
+<rect x="272" y="177" width="142.952704" height="19" rx="2" fill="#007b73"/>
+<text x="424.95270400000004" y="192" font-weight="700" font-size="14" fill="#172e46" text-anchor="start">1.117×</text>
+<rect x="701" y="177" width="145.67265500000002" height="19" rx="2" fill="#395e8f"/>
+<text x="856.6726550000001" y="192" font-weight="700" font-size="14" fill="#172e46" text-anchor="start">1.005×</text>
+<text x="218" y="232" font-weight="400" font-size="15" fill="#41556a" text-anchor="end">524,288</text>
+<rect x="272" y="216" width="145.453184" height="19" rx="2" fill="#007b73"/>
+<text x="427.45318399999996" y="231" font-weight="700" font-size="14" fill="#172e46" text-anchor="start">1.136×</text>
+<rect x="701" y="216" width="144.71783" height="19" rx="2" fill="#395e8f"/>
+<text x="855.71783" y="231" font-weight="700" font-size="14" fill="#172e46" text-anchor="start">0.998×</text>
+<text x="35" y="281" font-weight="700" font-size="15" fill="#172e46" text-anchor="start">24 bits</text>
+<text x="218" y="281" font-weight="400" font-size="15" fill="#41556a" text-anchor="end">8,192</text>
+<rect x="272" y="265" width="160.925312" height="19" rx="2" fill="#007b73"/>
+<text x="442.92531199999996" y="280" font-weight="700" font-size="14" fill="#172e46" text-anchor="start">1.257×</text>
+<rect x="701" y="265" width="149.43352" height="19" rx="2" fill="#395e8f"/>
+<text x="860.43352" y="280" font-weight="700" font-size="14" fill="#172e46" text-anchor="start">1.031×</text>
+<text x="218" y="320" font-weight="400" font-size="15" fill="#41556a" text-anchor="end">131,072</text>
+<rect x="272" y="304" width="315.35808" height="19" rx="2" fill="#007b73"/>
+<text x="597.35808" y="319" font-weight="700" font-size="14" fill="#172e46" text-anchor="start">2.464×</text>
+<rect x="701" y="304" width="154.19619" height="19" rx="2" fill="#395e8f"/>
+<text x="865.19619" y="319" font-weight="700" font-size="14" fill="#172e46" text-anchor="start">1.063×</text>
+<text x="218" y="359" font-weight="400" font-size="15" fill="#41556a" text-anchor="end">524,288</text>
+<rect x="272" y="343" width="335.416064" height="19" rx="2" fill="#007b73"/>
+<text x="617.416064" y="358" font-weight="700" font-size="14" fill="#172e46" text-anchor="start">2.620×</text>
+<rect x="701" y="343" width="157.7542" height="19" rx="2" fill="#395e8f"/>
+<text x="868.7542" y="358" font-weight="700" font-size="14" fill="#172e46" text-anchor="start">1.088×</text>
+<text x="35" y="408" font-weight="700" font-size="15" fill="#172e46" text-anchor="start">27 bits</text>
+<text x="218" y="408" font-weight="400" font-size="15" fill="#41556a" text-anchor="end">8,192</text>
+<rect x="272" y="392" width="136.725632" height="19" rx="2" fill="#007b73"/>
+<text x="418.725632" y="407" font-weight="700" font-size="14" fill="#172e46" text-anchor="start">1.068×</text>
+<rect x="701" y="392" width="144.60415" height="19" rx="2" fill="#395e8f"/>
+<text x="855.60415" y="407" font-weight="700" font-size="14" fill="#172e46" text-anchor="start">0.997×</text>
+<text x="218" y="447" font-weight="400" font-size="15" fill="#41556a" text-anchor="end">131,072</text>
+<rect x="272" y="431" width="139.227264" height="19" rx="2" fill="#007b73"/>
+<text x="421.227264" y="446" font-weight="700" font-size="14" fill="#172e46" text-anchor="start">1.088×</text>
+<rect x="701" y="431" width="146.45609000000002" height="19" rx="2" fill="#395e8f"/>
+<text x="857.45609" y="446" font-weight="700" font-size="14" fill="#172e46" text-anchor="start">1.010×</text>
+<text x="218" y="486" font-weight="400" font-size="15" fill="#41556a" text-anchor="end">524,288</text>
+<rect x="272" y="470" width="139.347584" height="19" rx="2" fill="#007b73"/>
+<text x="421.347584" y="485" font-weight="700" font-size="14" fill="#172e46" text-anchor="start">1.089×</text>
+<rect x="701" y="470" width="146.908345" height="19" rx="2" fill="#395e8f"/>
+<text x="857.908345" y="485" font-weight="700" font-size="14" fill="#172e46" text-anchor="start">1.013×</text>
+<text x="34" y="563" font-weight="400" font-size="14" fill="#53667a" text-anchor="start">Each group uses two fresh seeds for held-out pairs, uniform codes, repeated blocks and a fixed anchor pair.</text>
+</svg>

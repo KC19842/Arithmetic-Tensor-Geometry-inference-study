@@ -1,6 +1,20 @@
 # Arithmetic tensor geometry for repeated inference
 
-**Can arithmetic tensor geometry (ATG) save GPU work after conventional optimizations?** A bound reduced calibration work on one synthetic panel. We have yet to demonstrate an ATG-specific inference gain. The latest experiment tests a learned score whose values cannot be recovered from equality flags alone.
+This independent branch studies conventional memory layouts, full score preservation and candidate filtering. The separate planner study is on [V6B](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/research/v6b-planning).
+
+[Run the score evaluator](phase2/README.md) · [Research branches and legacy snapshots](VERSIONS.md)
+
+Use `python -B phase2/verify.py` with NumPy to replay the new evidence offline. Add `--legacy` to check all earlier versions.
+
+## Branch A · Conventional GPU optimization
+
+Four-bit packing was most effective with 24-bit codes. In 24 cases at this depth the median GPU kernel speedup was **1.79×**, falling to **1.06×** with transfers. A new symmetric layout and a simple input rule produced another **1.089×** over the packed kernel in a separate panel. We found no comparable gain for the complete image-to-score pipeline.
+
+![Kernel and transfer-inclusive ratios across batch sizes](packing/overview.svg)
+
+[Packing and scaling](packing/README.md) · [Candidate recall and verification cost](packing/MATCHING.md) · [Raw layout results](packing/adaptive)
+
+## Earlier studies
 
 [V5 learned scores](scores/README.md) · [V4 factors](majority/README.md) · [Working model](retrieval/README.md) · [Calibration study](calibration/README.md) · [Original inference](RESULTS.md) · [Versions and legacy snapshots](VERSIONS.md)
 
