@@ -1,0 +1,11 @@
+{
+  "cases": 170,
+  "candidates": 1700,
+  "pairs": 7650,
+  "raw_ties": 572,
+  "rounded_ties": 572,
+  "rounding_changes": 0,
+  "normalization_changes": 0,
+  "mixed_ties": 572,
+  "disagreements": 0
+}

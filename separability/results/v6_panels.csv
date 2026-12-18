@@ -1,0 +1,6 @@
+panel,cases,candidates,pairs,raw_ties,rounded_ties,rounding_changes,normalization_changes,mixed_ties,disagreements
+pilot,8,80,360,26,26,0,0,26,0
+expanded,30,300,1350,114,114,0,0,114,0
+confirm_small,48,480,2160,162,162,0,0,162,0
+confirm_large,48,480,2160,162,162,0,0,162,0
+live,36,360,1620,108,108,0,0,108,0

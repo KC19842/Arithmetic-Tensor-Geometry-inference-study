@@ -1,6 +1,14 @@
 # Arithmetic tensor geometry for repeated inference
 
-**V7A examines conventional layout selection.** The new CPU rule samples across queries to reduce sensitivity to misleading prefixes. It leaves V6 intact and contains no new ATG planner. [Read the dispatch report](dispatch/README.md).
+**Can arithmetic change which tensor plan wins?** Yes, under a different error contract. For the verified V6 planners the scores coincide identically. [Read the Phase III conclusion](PHASE_III.md).
+
+## Arithmetic separability
+
+The V6 algebra and all 7,650 pairwise comparisons agree. A three-site example reverses the winning placement only with joint numerical and modular corrections. For a separate 16-symbol identity, a rank bound from the ATG manuscript certifies the optimal 14-channel construction under a fixed decoder. Conventional algebra gives the same answer. The original GPU planner stays paused.
+
+![Exact and joint costs for the smallest strict reversal and the separate channel bound](separability/comparison.svg)
+
+[Audit and data](separability/README.md) · [Proof](separability/PROOF.md) · [Rank and decoding](separability/RANK.md) · [Interactive model source](separability/explore.html)
 
 ## Independent conventional development
 
@@ -13,6 +21,7 @@ Spreading a 256-pair sample over the input reduces sensitivity to a biased prefi
 Use a recent Python with NumPy. These commands run on CPU.
 
 ```sh
+python -B separability/run.py
 python -B dispatch/run.py
 python -B phase2/verify.py --legacy
 ```

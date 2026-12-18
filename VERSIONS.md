@@ -4,7 +4,9 @@ Each completed update has its own branch. The default branch tracks the latest v
 
 | Version | Study | Snapshot |
 |---|---|---|
+| V7 | [Phase III combined](PHASE_III.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/codex/v7-phase-iii) |
 | V7A | [Conventional sampling](dispatch/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/codex/v7a-dispatch) |
+| V7B | [Arithmetic separability](separability/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/codex/v7b-separability) |
 | V6 | [Phase II combined](PHASE_II.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/research/v6-phase-ii) · [Legacy branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/legacy/v6-phase-ii) · [Permanent commit](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/90ec8c1bf306a4b9fc61a7eea06eef008b601479) |
 | V6A | [Conventional packing](packing/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/research/v6a-packing) |
 | V6B | [Placement and screening](planning/README.md) | [Research branch](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/research/v6b-planning) |

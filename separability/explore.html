@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>When does the preferred placement change?</title>
+<style>
+:root{--ink:#112b3c;--sub:#435f70;--line:#d7e3ea;--p:#1d5aa6;--q:#a74115;--green:#006953;--soft:#edf5f4}
+*{box-sizing:border-box}body{margin:0;background:#f3f6f8;color:var(--ink);font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1080px;margin:auto;padding:36px 24px 60px}
+h1{font-size:clamp(26px,4vw,41px);line-height:1.15;letter-spacing:-1px;margin:8px 0 12px}
+h2{font-size:19px;margin:0 0 12px}p{margin:6px 0 14px;color:var(--sub)}
+.top{font-size:12px;letter-spacing:1.6px;font-weight:700;color:var(--green)}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}
+button,select{font:inherit;background:white;color:var(--ink);border:1px solid #b8cad4;border-radius:8px;padding:7px 13px}
+button{cursor:pointer;font-size:14px;font-weight:600}button:hover{background:var(--soft)}button:focus-visible,input:focus-visible{outline:3px solid #9983d7;outline-offset:3px}
+.grid{display:grid;grid-template-columns:310px minmax(0,1fr);gap:18px}
+article,aside,details{border:1px solid var(--line);border-radius:15px;padding:22px;background:white}
+label{display:block;font-size:14px;font-weight:560;margin:11px 0 0}output{float:right;font-weight:680}
+input[type=range]{width:100%;accent-color:var(--green);margin:8px 0;height:14px}
+input[type=checkbox]{width:16px;height:16px;margin:0 5px 0 0;vertical-align:middle;accent-color:var(--green)}
+.rule{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+.p{color:var(--p)}.q{color:var(--q)}
+#verdict{font-size:22px;font-weight:690;line-height:1.25;margin:0 0 8px}
+#note{background:var(--soft);border-left:3px solid var(--green);padding:10px 14px;color:#12493d;font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:14px;text-align:right}
+th,td{padding:9px 6px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left;padding-left:0}
+thead th{font-size:12px;font-weight:650;color:var(--sub)}
+tr:last-child td{border-bottom:0;background:#f3f8f7;font-weight:650}
+svg{display:block;width:100%;height:auto;margin:2px 0 12px}
+.small,details{font-size:14px}details{margin-top:18px}summary{cursor:pointer;font-weight:650}
+code{overflow-wrap:anywhere}a{color:var(--p)}footer{color:var(--sub);margin-top:22px;font-size:13px}
+@media(max-width:800px){.grid{grid-template-columns:1fr}main{padding:22px 12px}article,aside,details{padding:16px}table{font-size:13px}th,td{padding:8px 3px}}
+@media(max-width:460px){table,thead th{font-size:11px}article{padding:12px}.grid{gap:12px}#verdict{font-size:20px}}
+</style>
+</head>
+<body>
+<main>
+<div class="top">PHASE III &nbsp; / &nbsp; ONE SHARED LABEL</div>
+<h1>When does the preferred placement change?</h1>
+<p>Move the middle sites or vary the error contract. Each placement has three sites on a line. A smaller value wins.</p>
+<nav aria-label="Examples">
+<button data-example="binary">Smallest reversal</button>
+<button data-example="sixteen">16 symbols</button>
+<button data-example="difference">Different objectives</button>
+<button data-example="precision">Insufficient precision</button>
+</nav>
+<div class="grid">
+<aside>
+<h2>Common assumptions</h2>
+<label for="d">Alphabet size <output id="dVal"></output></label><input id="d" type="range" min="2" max="32">
+<label for="q">Modular bits q <output id="qVal"></output></label><input id="q" type="range" min="1" max="26">
+<label for="b">Fractional bits b ≤ q <output id="bVal"></output></label><input id="b" type="range" min="1" max="26">
+<label><input type="checkbox" id="cap">Limit magnitude to 2<sup>q</sup> − 1</label>
+<div class="rule p"><strong>Placement P</strong>
+<label for="wp">Span <output id="wpVal"></output></label><input id="wp" type="range" min="2" max="160">
+<label for="ip">Middle site <output id="ipVal"></output></label><input id="ip" type="range" min="1" max="159"></div>
+<div class="rule q"><strong>Placement Q</strong>
+<label for="wq">Span <output id="wqVal"></output></label><input id="wq" type="range" min="2" max="160">
+<label for="iq">Middle site <output id="iqVal"></output></label><input id="iq" type="range" min="1" max="159"></div>
+</aside>
+<article aria-live="polite">
+<div id="verdict"></div><p id="note"></p>
+<svg id="plot" viewBox="0 0 600 126" role="img" aria-label="Site positions on a common scale"></svg>
+<h2>Spectral price</h2>
+<table><thead><tr><th scope="col">Allowed errors</th><th class="p" scope="col">P</th><th class="q" scope="col">Q</th><th scope="col">Choice</th></tr></thead><tbody id="spectral"></tbody></table>
+<h2 class="rule">Minimum path wire cost</h2>
+<table><thead><tr><th scope="col">Allowed errors</th><th class="p" scope="col">P</th><th class="q" scope="col">Q</th><th scope="col">Choice</th></tr></thead><tbody id="wire"></tbody></table>
+<p id="residual" class="small rule"></p>
+</article>
+</div>
+<details><summary>How to interpret these comparisons</summary>
+<p>The target is a single diagonal tensor, with a shared label of size d. The numerical budget permits a change of one grid step in one entry of the entire tensor. A modular correction is any integer multiple of 2<sup>q</sup>. Only the final row permits both kinds. Every candidate uses the same parameters.</p>
+<p>Let W be the span. If both errors are allowed, b equals q and the coefficient cap permits a wrap, set m to the smaller gap. In all other cases set m to W. Then the optimum spectral price is <code>W log₂(d − 2 + 2^(m/W))</code>. The path cost is <code>m log₂ d + (W − m) log₂(d − 1)</code>.</p>
+<p>For the joint lift, two symbols can form a rank-one block with off-diagonal entries 2<sup>−b</sup> and 2<sup>q</sup>. The arithmetic theorem helps prove a lower bound on all admissible lifts. Conventional completion discovers the attaining block. The displayed prices describe distinct mathematical objectives. Any mapping to device time requires additional evidence.</p>
+<p>Decisions use integer interval comparisons of exponentiated prices. Decimal values are rounded for reading. The model excludes b greater than q, general error budgets and arbitrary tensor contractions.</p>
+</details>
+<footer>Runs offline. See the included PROOF.md, RANK.md and AUDIT.md for the proofs, controls and limits of the result.</footer>
+</main>
+<script>
+"use strict";
+const presets = {binary:[2,2,2,4,2,5,1],sixteen:[16,26,26,102,51,103,1],difference:[16,26,26,86,43,87,1],precision:[16,26,5,102,51,103,1]};
+const fields=["d","q","b","wp","ip","wq","iq"];
+function model(d,w,x,allow){
+  const m=allow?Math.min(x,w-x):w;
+  const value=d===2?m:w*Math.log2(d-2+2**(m/w));
+  const count=BigInt(d)**BigInt(m)*BigInt(d-1)**BigInt(w-m);
+  return {d,w,m,value,count,path:m*Math.log2(d)+(w-m)*Math.log2(d-1)};
+}
+function bounds({d,w,m},bits){
+  const W=BigInt(w), M=BigInt(m);
+  if (d===2) return [1n<<M,1n<<M,1n];
+  if (m===w || m===0){
+    const v=BigInt(m===w?d:d-1)**W;
+    return [v,v,1n];
+  }
+  const unit=1n<<bits, target=1n<<(bits*W+M);
+  let lo=unit,hi=unit*2n;
+  while(hi-lo>1n){
+    const v=(lo+hi)/2n;
+    if(v**W<=target)lo=v;else hi=v;
+  }
+  const base=BigInt(d-2)*unit;
+  return [(base+lo)**W,(base+hi)**W,unit**W];
+}
+const cmp=(a,b)=>a<b?"P":a>b?"Q":"Tie";
+function decision(a,b){
+  if (a.d===b.d && a.w===b.w) return cmp(a.m,b.m);
+  for(const bits of [48n,96n,192n]){
+    const [l,u,t]=bounds(a,bits),[v,w,s]=bounds(b,bits);
+    if(u*s<v*t)return "P";
+    if(l*s>w*t)return "Q";
+    if(l===u&&v===w&&l*s===v*t)return "Tie";
+  }
+  return "Unresolved";
+}
+function calculate([d,q,b,wp,ip,wq,iq],cap){
+  const open=b===q&&!cap;
+  const rows=["Exact","Numerical","Modular","Both"].map((name,i)=>{
+    const p=model(d,wp,ip,open&&i===3), r=model(d,wq,iq,open&&i===3);
+    return {name,p,r,spectral:decision(p,r),wire:cmp(p.count,r.count)};
+  });
+  return {rows,open};
+}
+const byId=id=>document.getElementById(id);
+function render(){
+  for(const [lower,upper] of [["ip","wp"],["iq","wq"],["b","q"]]){
+    byId(lower).max=Number(byId(upper).value)-(lower==="b"?0:1);
+    if(Number(byId(lower).value)>Number(byId(lower).max))byId(lower).value=byId(lower).max;
+  }
+  const values=fields.map(id=>{const v=Number(byId(id).value);byId(id+"Val").textContent=v;return v;});
+  const [d,q,b,wp,ip,wq,iq]=values;
+  const cap=byId("cap").checked;
+  const {rows,open}=calculate(values,cap);
+  const base=rows[0],joint=rows[3];
+  byId("verdict").textContent=joint.spectral!==joint.wire?"The two objectives disagree":base.spectral===joint.spectral?"The preferred placement stays the same":
+    [base.spectral,joint.spectral].includes("Tie")?"A tie changes the decision":"Allowing both errors reverses the winner";
+  byId("note").textContent=cap?"The cap excludes the complementary wrap. The original optimum is retained.":b<q?"The grid is too coarse to cancel a shared symbol at this error budget.":"The joint contract permits a split. Each placement can retain its closest pair.";
+  byId("residual").textContent="One grid step equals 1/"+(2**b).toLocaleString("en-US")+". "+(b===1?"A half-unit error can tie under rounding.":"Each entry is recovered by rounding and modular reduction.")+" This calculation gives no timing prediction.";
+  for(const key of ["spectral","wire"]){
+    const col=key==="wire"?"path":"value";
+    byId(key).innerHTML=rows.map(x=>'<tr><td>'+x.name+'</td><td>'+x.p[col].toFixed(5)+'</td><td>'+x.r[col].toFixed(5)+'</td><td><b class="'+x[key].toLowerCase()+'">'+x[key]+'</b></td></tr>').join("");
+  }
+  byId("plot").innerHTML=[[wp,ip,"P","#1d5aa6"],[wq,iq,"Q","#a74115"]].map(([w,x,label,c],i)=>{
+    const y=23+i*60,scale=510/Math.max(wp,wq),node=p=>46+p*scale;
+    const a=x<=w-x?0:x,z=x<=w-x?x:w;
+    return '<g font-family="system-ui" font-size="17" fill="'+c+'"><text x="6" y="'+(y+5)+'" font-weight="700">'+label+'</text>'+
+    '<path stroke="#acbfca" stroke-width="3" d="M46 '+y+' H'+node(w)+'"/>'+
+    (open?'<path stroke="'+c+'" stroke-width="8" d="M'+node(a)+' '+y+' H'+node(z)+'"/>':"")+
+    [0,x,w].map(p=>'<circle cx="'+node(p)+'" cy="'+y+'" r="6" stroke="white" stroke-width="1.5"/>').join("")+
+    '<text x="46" y="'+(y+25)+'">0, '+x+', '+w+' · closest gap '+Math.min(x,w-x)+'</text></g>';
+  }).join("");
+}
+function preset(name){
+  fields.forEach((id,i)=>{const el=byId(id);el.max=(i<3?32:160);el.value=presets[name][i];});
+  byId("q").max=26;byId("cap").checked=false;render();
+}
+document.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>preset(b.dataset.example)));
+document.querySelectorAll("input").forEach(el=>el.addEventListener("input",render));
+preset("binary");
+</script>
+</body>
+</html>

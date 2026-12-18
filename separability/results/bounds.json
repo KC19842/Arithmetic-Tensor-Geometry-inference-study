@@ -1,0 +1,8 @@
+{
+  "enclosures": 16,
+  "chain_lower_reversal": true,
+  "chain_actual_reversal": false,
+  "label16_lower_reversal": false,
+  "label16_optimal_reversal": true,
+  "median_offset_counterexample": true
+}

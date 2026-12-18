@@ -1,0 +1,28 @@
+{
+  "smallest_integer_spans": {
+    "2": {
+      "price": 4,
+      "path": 4
+    },
+    "3": {
+      "price": 6,
+      "path": 6
+    },
+    "4": {
+      "price": 12,
+      "path": 10
+    },
+    "8": {
+      "price": 36,
+      "path": 32
+    },
+    "16": {
+      "price": 102,
+      "path": 86
+    }
+  },
+  "precision_rows": 352,
+  "tensor_entries_checked": 230608,
+  "line_cases": 2024,
+  "line_candidates": 105808
+}
