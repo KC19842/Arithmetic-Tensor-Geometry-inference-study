@@ -1,10 +1,31 @@
 # Arithmetic tensor geometry for repeated inference
 
+**V7A examines conventional layout selection.** The new CPU rule samples across queries to reduce sensitivity to misleading prefixes. It leaves V6 intact and contains no new ATG planner. [Read the dispatch report](dispatch/README.md).
+
+## Independent conventional development
+
+Spreading a 256-pair sample over the input reduces sensitivity to a biased prefix. Across 144 archived cases the number of choices more than 5% behind the best four-bit layout fell from 33 to 18. A uniform sample gave 12 at the initial seed. Neither ordering held universally. This is a retrospective replay with new CPU selection costs.
+
+[Sampling and adverse inputs](dispatch/README.md) · [Code](dispatch/selector.py) · [Results](dispatch/results/summary.csv)
+
+## Reproduce V7 offline
+
+Use a recent Python with NumPy. These commands run on CPU.
+
+```sh
+python -B dispatch/run.py
+python -B phase2/verify.py --legacy
+```
+
+[Verified V6](https://github.com/KC19842/Arithmetic-Tensor-Geometry-inference-study/tree/90ec8c1bf306a4b9fc61a7eea06eef008b601479) · [Version history](VERSIONS.md) · [Run the score evaluator](phase2/README.md)
+
+## V6 · Phase II
+
 **Did arithmetic tensor geometry (ATG) improve GPU inference?** We found no measurable advantage over the strongest conventional controls in Phase II. The practical improvements came from conventional storage and search choices. [Read the concise research report](PHASE_II.md).
 
 [Run the score evaluator](phase2/README.md) · [Research branches and legacy snapshots](VERSIONS.md)
 
-Use `python -B phase2/verify.py` with NumPy to replay the new evidence offline. Add `--legacy` to check all earlier versions.
+Use `python -B phase2/verify.py` with NumPy to replay the Phase II evidence offline. Add `--legacy` to check all earlier versions.
 
 ## Branch A · Conventional GPU optimization
 
