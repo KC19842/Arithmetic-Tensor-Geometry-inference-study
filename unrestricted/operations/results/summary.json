@@ -1,0 +1,25 @@
+{
+  "basis": {
+    "entries": 65536,
+    "zeros": 65024,
+    "small": 128,
+    "target_ones": 256,
+    "multiples": 128
+  },
+  "toy_records": 18432,
+  "reciprocal_rows": 144,
+  "separated_packed_dominance": 144,
+  "paired_stream_ratio_range": [
+    1.39621,
+    2.52677
+  ],
+  "replay_checks": 72,
+  "measurements": 2232,
+  "frontier_rows": 432,
+  "efficient_methods": [
+    "entropy",
+    "lookup",
+    "packed",
+    "raw"
+  ]
+}

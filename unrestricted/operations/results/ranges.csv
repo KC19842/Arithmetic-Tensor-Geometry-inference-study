@@ -1,0 +1,12 @@
+quantity,maximum,unsigned,signed
+coefficient_scaled,4503599627370496,53,54
+factor_weight,67108864,27,28
+consumer_pair,1006632975,30,31
+scaled_partial,67553995417190400,56,57
+scaled_product,1013309931257856000,60,61
+scaled_plus_round,1013309931291410432,60,61
+stream_product,15099494625,34,35
+stream_plus_round,15133049057,34,35
+positional_pair,3855,12,13
+positional_product,57825,16,17
+separated_digit,225,8,9

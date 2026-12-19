@@ -1,10 +1,20 @@
 # Arithmetic tensor geometry for repeated inference
 
+## V14 · Can a lower arithmetic price save communication?
+
+**The mathematics improved. Ordinary packing still wins the operational comparison.** A new bound for arbitrary shared-label tensors settles 4,004 more price comparisons and 3,847 more combined comparisons. Conventional pairing is optimal for two overlapping binary labels and for a wider class of relabeled products. The general unrestricted problem remains open.
+
+[Latest study](unrestricted/README.md) · [Price bound](unrestricted/BOUND.md) · [Joint optimality](unrestricted/joint/README.md) · [CPU experiment](unrestricted/operations/README.md) · [V13 audit](unrestricted/AUDIT.md) · [Versions](VERSIONS.md)
+
+![Unresolved comparisons and the relative CPU cost of streamed pairs](unrestricted/comparison.svg)
+
+Run `python -B unrestricted/run.py` with NumPy for the V14 replay. No GPU tests were added. V6 remains the verified engineering baseline.
+
 ## V13 · Can arithmetic change a winner at 26 fractional bits?
 
 **Yes, under a changed representation contract.** In 24 synthetic query patterns, `g64` wins under exact, numerical-only and modular-only reconstruction. With both errors and one decoder, `g256` beats all nine rivals, even when they may choose arbitrary admissible tensors. A conventional paired representation selects the same winners.
 
-[Latest study](price_feasibility/README.md) · [Worked example](price_feasibility/CHALLENGE.md) · [Proof](price_feasibility/THEOREM.md) · [Independent checks](price_feasibility/CHECKS.md) · [V6 equality](separability/AUDIT.md) · [Versions](VERSIONS.md)
+[V13 study](price_feasibility/README.md) · [Worked example](price_feasibility/CHALLENGE.md) · [Proof](price_feasibility/THEOREM.md) · [Independent checks](price_feasibility/CHECKS.md) · [V6 equality](separability/AUDIT.md) · [Versions](VERSIONS.md)
 
 ![24 synthetic switches and the limits on earlier panels](price_feasibility/switch.svg)
 

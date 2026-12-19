@@ -1,0 +1,5 @@
+first_parity,second_parity,cases,errors
+0,0,65536,0
+0,1,65536,57600
+1,0,65536,57600
+1,1,65536,0

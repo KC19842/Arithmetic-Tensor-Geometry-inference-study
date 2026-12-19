@@ -1,0 +1,433 @@
+n,place,panel,batches,gbit_s,method,amortized_ns,efficient,dominates_it,separated_intervals
+8192,A,uniform,1,0,raw,42758.000,1,,
+8192,A,uniform,1,0,packed,57437.000,0,entropy,
+8192,A,uniform,1,0,linear,85734.000,0,packed entropy lookup positional,packed entropy lookup positional
+8192,A,uniform,1,0,entropy,56600.000,1,,
+8192,A,uniform,1,0,lookup,37547.000,1,,
+8192,A,uniform,1,0,dense,889863.000,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,A,uniform,1,0,factor,621263.000,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+8192,A,uniform,1,0,stream,88269.000,0,packed entropy lookup positional,packed entropy lookup positional
+8192,A,uniform,1,0,positional,81553.000,0,packed entropy lookup,packed entropy lookup
+8192,A,uniform,1,1,raw,239566.000,1,,
+8192,A,uniform,1,1,packed,188709.000,0,entropy,
+8192,A,uniform,1,1,linear,217006.000,0,packed entropy lookup positional,packed entropy lookup positional
+8192,A,uniform,1,1,entropy,187872.000,1,,
+8192,A,uniform,1,1,lookup,168819.000,1,,
+8192,A,uniform,1,1,dense,9409743.000,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,A,uniform,1,1,factor,2849687.000,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+8192,A,uniform,1,1,stream,219541.000,0,packed entropy lookup positional,packed entropy lookup positional
+8192,A,uniform,1,1,positional,212825.000,0,packed entropy lookup,packed entropy lookup
+8192,A,uniform,1,100,raw,44924.080,1,,
+8192,A,uniform,1,100,packed,58947.720,0,entropy,
+8192,A,uniform,1,100,linear,87244.720,0,packed entropy lookup positional,packed entropy lookup positional
+8192,A,uniform,1,100,entropy,58110.720,1,,
+8192,A,uniform,1,100,lookup,39057.720,1,,
+8192,A,uniform,1,100,dense,975259.800,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,A,uniform,1,100,factor,643745.240,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+8192,A,uniform,1,100,stream,89779.720,0,packed entropy lookup positional,packed entropy lookup positional
+8192,A,uniform,1,100,positional,83063.720,0,packed entropy lookup,packed entropy lookup
+8192,A,uniform,100,0,raw,41314.580,1,,
+8192,A,uniform,100,0,packed,55841.120,0,entropy,
+8192,A,uniform,100,0,linear,84215.340,0,packed entropy lookup positional,packed entropy lookup positional
+8192,A,uniform,100,0,entropy,55065.500,1,,
+8192,A,uniform,100,0,lookup,34208.720,1,,
+8192,A,uniform,100,0,dense,882152.880,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,A,uniform,100,0,factor,615186.380,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+8192,A,uniform,100,0,stream,84859.440,0,packed entropy lookup positional,packed entropy lookup positional
+8192,A,uniform,100,0,positional,78159.280,0,packed entropy lookup,packed entropy lookup
+8192,A,uniform,100,1,raw,238122.580,1,,
+8192,A,uniform,100,1,packed,187113.120,0,entropy,
+8192,A,uniform,100,1,linear,215487.340,0,packed entropy lookup positional,packed entropy lookup positional
+8192,A,uniform,100,1,entropy,186337.500,1,,
+8192,A,uniform,100,1,lookup,165480.720,1,,
+8192,A,uniform,100,1,dense,9402032.880,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,A,uniform,100,1,factor,2843610.380,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+8192,A,uniform,100,1,stream,216131.440,0,packed entropy lookup positional,packed entropy lookup positional
+8192,A,uniform,100,1,positional,209431.280,0,packed entropy lookup,packed entropy lookup
+8192,A,uniform,100,100,raw,43480.660,1,,
+8192,A,uniform,100,100,packed,57351.840,0,entropy,
+8192,A,uniform,100,100,linear,85726.060,0,packed entropy lookup positional,packed entropy lookup positional
+8192,A,uniform,100,100,entropy,56576.220,1,,
+8192,A,uniform,100,100,lookup,35719.440,1,,
+8192,A,uniform,100,100,dense,967549.680,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,A,uniform,100,100,factor,637668.620,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+8192,A,uniform,100,100,stream,86370.160,0,packed entropy lookup positional,packed entropy lookup positional
+8192,A,uniform,100,100,positional,79670.000,0,packed entropy lookup,packed entropy lookup
+8192,A,skew,1,0,raw,42567.000,1,,
+8192,A,skew,1,0,packed,57880.000,1,,
+8192,A,skew,1,0,linear,87859.000,0,packed lookup positional,packed lookup
+8192,A,skew,1,0,entropy,342469.000,1,,
+8192,A,skew,1,0,lookup,36663.000,1,,
+8192,A,skew,1,0,dense,832509.000,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,A,skew,1,0,factor,612102.000,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+8192,A,skew,1,0,stream,92401.000,0,packed lookup positional,packed lookup
+8192,A,skew,1,0,positional,83011.000,0,packed lookup,packed lookup
+8192,A,skew,1,1,raw,239375.000,1,,
+8192,A,skew,1,1,packed,189152.000,1,,
+8192,A,skew,1,1,linear,219131.000,0,packed lookup positional,packed lookup
+8192,A,skew,1,1,entropy,456333.000,1,,
+8192,A,skew,1,1,lookup,167935.000,1,,
+8192,A,skew,1,1,dense,9352389.000,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,A,skew,1,1,factor,2840526.000,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+8192,A,skew,1,1,stream,223673.000,0,packed lookup positional,packed lookup
+8192,A,skew,1,1,positional,214283.000,0,packed lookup,packed lookup
+8192,A,skew,1,100,raw,44733.080,1,,
+8192,A,skew,1,100,packed,59390.720,1,,
+8192,A,skew,1,100,linear,89369.720,0,packed lookup positional,packed lookup
+8192,A,skew,1,100,entropy,343805.640,1,,
+8192,A,skew,1,100,lookup,38173.720,1,,
+8192,A,skew,1,100,dense,917905.800,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,A,skew,1,100,factor,634584.240,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+8192,A,skew,1,100,stream,93911.720,0,packed lookup positional,packed lookup
+8192,A,skew,1,100,positional,84521.720,0,packed lookup,packed lookup
+8192,A,skew,100,0,raw,41040.420,1,,
+8192,A,skew,100,0,packed,56266.300,1,,
+8192,A,skew,100,0,linear,86241.340,0,packed lookup positional,packed lookup
+8192,A,skew,100,0,entropy,340890.940,1,,
+8192,A,skew,100,0,lookup,33358.380,1,,
+8192,A,skew,100,0,dense,824703.840,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,A,skew,100,0,factor,606061.020,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+8192,A,skew,100,0,stream,88811.260,0,packed lookup positional,packed lookup
+8192,A,skew,100,0,positional,79460.860,0,packed lookup,packed lookup
+8192,A,skew,100,1,raw,237848.420,1,,
+8192,A,skew,100,1,packed,187538.300,1,,
+8192,A,skew,100,1,linear,217513.340,0,packed lookup positional,packed lookup
+8192,A,skew,100,1,entropy,454754.940,1,,
+8192,A,skew,100,1,lookup,164630.380,1,,
+8192,A,skew,100,1,dense,9344583.840,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,A,skew,100,1,factor,2834485.020,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+8192,A,skew,100,1,stream,220083.260,0,packed lookup positional,packed lookup
+8192,A,skew,100,1,positional,210732.860,0,packed lookup,packed lookup
+8192,A,skew,100,100,raw,43206.500,1,,
+8192,A,skew,100,100,packed,57777.020,1,,
+8192,A,skew,100,100,linear,87752.060,0,packed lookup positional,packed lookup
+8192,A,skew,100,100,entropy,342227.580,1,,
+8192,A,skew,100,100,lookup,34869.100,1,,
+8192,A,skew,100,100,dense,910100.640,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,A,skew,100,100,factor,628543.260,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+8192,A,skew,100,100,stream,90321.980,0,packed lookup positional,packed lookup
+8192,A,skew,100,100,positional,80971.580,0,packed lookup,packed lookup
+8192,B,uniform,1,0,raw,41570.000,1,,
+8192,B,uniform,1,0,packed,90485.000,0,entropy,
+8192,B,uniform,1,0,linear,120451.000,0,packed entropy lookup,packed entropy lookup
+8192,B,uniform,1,0,entropy,90466.000,1,,
+8192,B,uniform,1,0,lookup,91381.000,0,packed entropy,
+8192,B,uniform,1,0,dense,898249.000,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,B,uniform,1,0,factor,602538.000,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+8192,B,uniform,1,0,stream,135391.000,0,packed entropy lookup positional,packed entropy lookup positional
+8192,B,uniform,1,0,positional,120763.000,0,packed entropy lookup,packed entropy lookup
+8192,B,uniform,1,1,raw,172842.000,1,,
+8192,B,uniform,1,1,packed,156221.000,0,entropy,
+8192,B,uniform,1,1,linear,186187.000,0,packed entropy lookup,packed entropy lookup
+8192,B,uniform,1,1,entropy,156202.000,1,,
+8192,B,uniform,1,1,lookup,157117.000,0,packed entropy,
+8192,B,uniform,1,1,dense,9811345.000,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,B,uniform,1,1,factor,3224178.000,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+8192,B,uniform,1,1,stream,233895.000,0,packed entropy lookup positional,packed entropy lookup positional
+8192,B,uniform,1,1,positional,219267.000,0,packed entropy lookup,packed entropy lookup
+8192,B,uniform,1,100,raw,43080.720,1,,
+8192,B,uniform,1,100,packed,91340.360,0,entropy,
+8192,B,uniform,1,100,linear,121306.360,0,packed entropy lookup,packed entropy lookup
+8192,B,uniform,1,100,entropy,91321.360,1,,
+8192,B,uniform,1,100,lookup,92236.360,0,packed entropy,
+8192,B,uniform,1,100,dense,987577.960,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,B,uniform,1,100,factor,628952.400,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+8192,B,uniform,1,100,stream,136574.040,0,packed entropy lookup positional,packed entropy lookup positional
+8192,B,uniform,1,100,positional,121946.040,0,packed entropy lookup,packed entropy lookup
+8192,B,uniform,100,0,raw,40065.200,1,,
+8192,B,uniform,100,0,packed,88990.100,0,entropy,
+8192,B,uniform,100,0,linear,118940.260,0,packed entropy lookup,packed entropy lookup
+8192,B,uniform,100,0,entropy,88915.660,1,,
+8192,B,uniform,100,0,lookup,89791.060,0,packed entropy,
+8192,B,uniform,100,0,dense,890800.240,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,B,uniform,100,0,factor,596758.380,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+8192,B,uniform,100,0,stream,132157.660,0,packed entropy lookup positional,packed entropy lookup positional
+8192,B,uniform,100,0,positional,117557.380,0,packed entropy lookup,packed entropy lookup
+8192,B,uniform,100,1,raw,171337.200,1,,
+8192,B,uniform,100,1,packed,154726.100,0,entropy,
+8192,B,uniform,100,1,linear,184676.260,0,packed entropy lookup,packed entropy lookup
+8192,B,uniform,100,1,entropy,154651.660,1,,
+8192,B,uniform,100,1,lookup,155527.060,0,packed entropy,
+8192,B,uniform,100,1,dense,9803896.240,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,B,uniform,100,1,factor,3218398.380,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+8192,B,uniform,100,1,stream,230661.660,0,packed entropy lookup positional,packed entropy lookup positional
+8192,B,uniform,100,1,positional,216061.380,0,packed entropy lookup,packed entropy lookup
+8192,B,uniform,100,100,raw,41575.920,1,,
+8192,B,uniform,100,100,packed,89845.460,0,entropy,
+8192,B,uniform,100,100,linear,119795.620,0,packed entropy lookup,packed entropy lookup
+8192,B,uniform,100,100,entropy,89771.020,1,,
+8192,B,uniform,100,100,lookup,90646.420,0,packed entropy,
+8192,B,uniform,100,100,dense,980129.200,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,B,uniform,100,100,factor,623172.780,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+8192,B,uniform,100,100,stream,133340.700,0,packed entropy lookup positional,packed entropy lookup positional
+8192,B,uniform,100,100,positional,118740.420,0,packed entropy lookup,packed entropy lookup
+8192,B,skew,1,0,raw,41241.000,1,,
+8192,B,skew,1,0,packed,90872.000,1,,
+8192,B,skew,1,0,linear,120643.000,0,packed lookup,packed lookup
+8192,B,skew,1,0,entropy,609597.000,1,,
+8192,B,skew,1,0,lookup,91091.000,0,packed,
+8192,B,skew,1,0,dense,884431.000,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,B,skew,1,0,factor,596754.000,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+8192,B,skew,1,0,stream,131398.000,0,packed lookup positional,packed lookup
+8192,B,skew,1,0,positional,121200.000,0,packed lookup,packed lookup
+8192,B,skew,1,1,raw,172513.000,1,,
+8192,B,skew,1,1,packed,156608.000,1,,
+8192,B,skew,1,1,linear,186379.000,0,packed lookup,packed lookup
+8192,B,skew,1,1,entropy,657925.000,1,,
+8192,B,skew,1,1,lookup,156827.000,0,packed,
+8192,B,skew,1,1,dense,9797527.000,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,B,skew,1,1,factor,3218394.000,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+8192,B,skew,1,1,stream,229902.000,0,packed lookup positional,packed lookup
+8192,B,skew,1,1,positional,219704.000,0,packed lookup,packed lookup
+8192,B,skew,1,100,raw,42751.720,1,,
+8192,B,skew,1,100,packed,91727.360,1,,
+8192,B,skew,1,100,linear,121498.360,0,packed lookup,packed lookup
+8192,B,skew,1,100,entropy,610278.280,1,,
+8192,B,skew,1,100,lookup,91946.360,0,packed,
+8192,B,skew,1,100,dense,973759.960,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,B,skew,1,100,factor,623168.400,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+8192,B,skew,1,100,stream,132581.040,0,packed lookup positional,packed lookup
+8192,B,skew,1,100,positional,122383.040,0,packed lookup,packed lookup
+8192,B,skew,100,0,raw,39740.160,1,,
+8192,B,skew,100,0,packed,89315.720,1,,
+8192,B,skew,100,0,linear,119041.180,0,packed lookup,packed lookup
+8192,B,skew,100,0,entropy,607991.220,1,,
+8192,B,skew,100,0,lookup,89491.160,0,packed,
+8192,B,skew,100,0,dense,876950.560,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,B,skew,100,0,factor,590859.540,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+8192,B,skew,100,0,stream,127984.480,0,packed lookup positional,packed lookup
+8192,B,skew,100,0,positional,117784.500,0,packed lookup,packed lookup
+8192,B,skew,100,1,raw,171012.160,1,,
+8192,B,skew,100,1,packed,155051.720,1,,
+8192,B,skew,100,1,linear,184777.180,0,packed lookup,packed lookup
+8192,B,skew,100,1,entropy,656319.220,1,,
+8192,B,skew,100,1,lookup,155227.160,0,packed,
+8192,B,skew,100,1,dense,9790046.560,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,B,skew,100,1,factor,3212499.540,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+8192,B,skew,100,1,stream,226488.480,0,packed lookup positional,packed lookup
+8192,B,skew,100,1,positional,216288.500,0,packed lookup,packed lookup
+8192,B,skew,100,100,raw,41250.880,1,,
+8192,B,skew,100,100,packed,90171.080,1,,
+8192,B,skew,100,100,linear,119896.540,0,packed lookup,packed lookup
+8192,B,skew,100,100,entropy,608672.500,1,,
+8192,B,skew,100,100,lookup,90346.520,0,packed,
+8192,B,skew,100,100,dense,966279.520,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+8192,B,skew,100,100,factor,617273.940,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+8192,B,skew,100,100,stream,129167.520,0,packed lookup positional,packed lookup
+8192,B,skew,100,100,positional,118967.540,0,packed lookup,packed lookup
+65536,A,uniform,1,0,raw,344550.000,1,,
+65536,A,uniform,1,0,packed,408830.000,1,,
+65536,A,uniform,1,0,linear,624868.000,0,packed entropy lookup,packed entropy lookup
+65536,A,uniform,1,0,entropy,427152.000,0,packed,
+65536,A,uniform,1,0,lookup,256896.000,1,,
+65536,A,uniform,1,0,dense,7548938.000,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,A,uniform,1,0,factor,5114708.000,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+65536,A,uniform,1,0,stream,1041416.000,0,packed entropy lookup positional,packed entropy lookup positional
+65536,A,uniform,1,0,positional,710198.000,0,packed entropy lookup,packed entropy lookup
+65536,A,uniform,1,1,raw,1917614.000,1,,
+65536,A,uniform,1,1,packed,1457606.000,1,,
+65536,A,uniform,1,1,linear,1673644.000,0,packed entropy lookup,packed entropy lookup
+65536,A,uniform,1,1,entropy,1475928.000,0,packed,
+65536,A,uniform,1,1,lookup,1305672.000,1,,
+65536,A,uniform,1,1,dense,75706578.000,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,A,uniform,1,1,factor,22940700.000,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+65536,A,uniform,1,1,stream,2090192.000,0,packed entropy lookup positional,packed entropy lookup positional
+65536,A,uniform,1,1,positional,1758974.000,0,packed entropy lookup,packed entropy lookup
+65536,A,uniform,1,100,raw,360478.640,1,,
+65536,A,uniform,1,100,packed,419515.760,1,,
+65536,A,uniform,1,100,linear,635553.760,0,packed entropy lookup,packed entropy lookup
+65536,A,uniform,1,100,entropy,437837.760,0,packed,
+65536,A,uniform,1,100,lookup,267581.760,1,,
+65536,A,uniform,1,100,dense,8230712.400,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,A,uniform,1,100,factor,5293165.920,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+65536,A,uniform,1,100,stream,1052101.760,0,packed entropy lookup positional,packed entropy lookup positional
+65536,A,uniform,1,100,positional,720883.760,0,packed entropy lookup,packed entropy lookup
+65536,A,uniform,100,0,raw,342916.500,1,,
+65536,A,uniform,100,0,packed,407216.300,1,,
+65536,A,uniform,100,0,linear,623266.180,0,packed entropy lookup,packed entropy lookup
+65536,A,uniform,100,0,entropy,425417.520,0,packed,
+65536,A,uniform,100,0,lookup,253484.460,1,,
+65536,A,uniform,100,0,dense,7541178.380,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,A,uniform,100,0,factor,5108562.080,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+65536,A,uniform,100,0,stream,1037935.160,0,packed entropy lookup positional,packed entropy lookup positional
+65536,A,uniform,100,0,positional,706635.980,0,packed entropy lookup,packed entropy lookup
+65536,A,uniform,100,1,raw,1915980.500,1,,
+65536,A,uniform,100,1,packed,1455992.300,1,,
+65536,A,uniform,100,1,linear,1672042.180,0,packed entropy lookup,packed entropy lookup
+65536,A,uniform,100,1,entropy,1474193.520,0,packed,
+65536,A,uniform,100,1,lookup,1302260.460,1,,
+65536,A,uniform,100,1,dense,75698818.380,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,A,uniform,100,1,factor,22934554.080,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+65536,A,uniform,100,1,stream,2086711.160,0,packed entropy lookup positional,packed entropy lookup positional
+65536,A,uniform,100,1,positional,1755411.980,0,packed entropy lookup,packed entropy lookup
+65536,A,uniform,100,100,raw,358845.140,1,,
+65536,A,uniform,100,100,packed,417902.060,1,,
+65536,A,uniform,100,100,linear,633951.940,0,packed entropy lookup,packed entropy lookup
+65536,A,uniform,100,100,entropy,436103.280,0,packed,
+65536,A,uniform,100,100,lookup,264170.220,1,,
+65536,A,uniform,100,100,dense,8222952.780,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,A,uniform,100,100,factor,5287020.000,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+65536,A,uniform,100,100,stream,1048620.920,0,packed entropy lookup positional,packed entropy lookup positional
+65536,A,uniform,100,100,positional,717321.740,0,packed entropy lookup,packed entropy lookup
+65536,A,skew,1,0,raw,322022.000,1,,
+65536,A,skew,1,0,packed,428598.000,1,,
+65536,A,skew,1,0,linear,622780.000,0,packed lookup,packed lookup
+65536,A,skew,1,0,entropy,2735718.000,1,,
+65536,A,skew,1,0,lookup,265260.000,1,,
+65536,A,skew,1,0,dense,7165066.000,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,A,skew,1,0,factor,4783870.000,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+65536,A,skew,1,0,stream,1026462.000,0,packed lookup positional,packed lookup positional
+65536,A,skew,1,0,positional,594316.000,0,packed lookup,packed lookup
+65536,A,skew,1,1,raw,1895086.000,1,,
+65536,A,skew,1,1,packed,1477374.000,1,,
+65536,A,skew,1,1,linear,1671556.000,0,packed lookup,packed lookup
+65536,A,skew,1,1,entropy,3645230.000,1,,
+65536,A,skew,1,1,lookup,1314036.000,1,,
+65536,A,skew,1,1,dense,75322706.000,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,A,skew,1,1,factor,22609862.000,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+65536,A,skew,1,1,stream,2075238.000,0,packed lookup positional,packed lookup positional
+65536,A,skew,1,1,positional,1643092.000,0,packed lookup,packed lookup
+65536,A,skew,1,100,raw,337950.640,1,,
+65536,A,skew,1,100,packed,439283.760,1,,
+65536,A,skew,1,100,linear,633465.760,0,packed lookup,packed lookup
+65536,A,skew,1,100,entropy,2745011.120,1,,
+65536,A,skew,1,100,lookup,275945.760,1,,
+65536,A,skew,1,100,dense,7846840.400,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,A,skew,1,100,factor,4962327.920,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+65536,A,skew,1,100,stream,1037147.760,0,packed lookup positional,packed lookup positional
+65536,A,skew,1,100,positional,605001.760,0,packed lookup,packed lookup
+65536,A,skew,100,0,raw,320366.720,1,,
+65536,A,skew,100,0,packed,426817.980,1,,
+65536,A,skew,100,0,linear,621067.300,0,packed lookup,packed lookup
+65536,A,skew,100,0,entropy,2734116.180,1,,
+65536,A,skew,100,0,lookup,261735.600,1,,
+65536,A,skew,100,0,dense,7157377.660,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,A,skew,100,0,factor,4777563.700,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+65536,A,skew,100,0,stream,1022490.120,0,packed lookup positional,packed lookup positional
+65536,A,skew,100,0,positional,590439.160,0,packed lookup,packed lookup
+65536,A,skew,100,1,raw,1893430.720,1,,
+65536,A,skew,100,1,packed,1475593.980,1,,
+65536,A,skew,100,1,linear,1669843.300,0,packed lookup,packed lookup
+65536,A,skew,100,1,entropy,3643628.180,1,,
+65536,A,skew,100,1,lookup,1310511.600,1,,
+65536,A,skew,100,1,dense,75315017.660,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,A,skew,100,1,factor,22603555.700,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+65536,A,skew,100,1,stream,2071266.120,0,packed lookup positional,packed lookup positional
+65536,A,skew,100,1,positional,1639215.160,0,packed lookup,packed lookup
+65536,A,skew,100,100,raw,336295.360,1,,
+65536,A,skew,100,100,packed,437503.740,1,,
+65536,A,skew,100,100,linear,631753.060,0,packed lookup,packed lookup
+65536,A,skew,100,100,entropy,2743409.300,1,,
+65536,A,skew,100,100,lookup,272421.360,1,,
+65536,A,skew,100,100,dense,7839152.060,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,A,skew,100,100,factor,4956021.620,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+65536,A,skew,100,100,stream,1033175.880,0,packed lookup positional,packed lookup positional
+65536,A,skew,100,100,positional,601124.920,0,packed lookup,packed lookup
+65536,B,uniform,1,0,raw,336600.000,1,,
+65536,B,uniform,1,0,packed,610632.000,1,,
+65536,B,uniform,1,0,linear,829998.000,0,packed entropy lookup,packed entropy lookup
+65536,B,uniform,1,0,entropy,612956.000,0,packed,
+65536,B,uniform,1,0,lookup,616088.000,0,packed entropy,
+65536,B,uniform,1,0,dense,7163400.000,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,B,uniform,1,0,factor,4894430.000,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+65536,B,uniform,1,0,stream,1274708.000,0,packed entropy lookup positional,packed entropy lookup positional
+65536,B,uniform,1,0,positional,860256.000,0,packed entropy lookup,packed entropy lookup
+65536,B,uniform,1,1,raw,1385376.000,1,,
+65536,B,uniform,1,1,packed,1135120.000,1,,
+65536,B,uniform,1,1,linear,1354486.000,0,packed entropy lookup,packed entropy lookup
+65536,B,uniform,1,1,entropy,1137444.000,0,packed,
+65536,B,uniform,1,1,lookup,1140576.000,0,packed entropy,
+65536,B,uniform,1,1,dense,78466768.000,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,B,uniform,1,1,factor,25866150.000,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+65536,B,uniform,1,1,stream,2061340.000,0,packed entropy lookup positional,packed entropy lookup positional
+65536,B,uniform,1,1,positional,1646888.000,0,packed entropy lookup,packed entropy lookup
+65536,B,uniform,1,100,raw,347285.760,1,,
+65536,B,uniform,1,100,packed,616074.880,1,,
+65536,B,uniform,1,100,linear,835440.880,0,packed entropy lookup,packed entropy lookup
+65536,B,uniform,1,100,entropy,618398.880,0,packed,
+65536,B,uniform,1,100,lookup,621530.880,0,packed entropy,
+65536,B,uniform,1,100,dense,7876631.680,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,B,uniform,1,100,factor,5104345.200,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+65536,B,uniform,1,100,stream,1282772.320,0,packed entropy lookup positional,packed entropy lookup positional
+65536,B,uniform,1,100,positional,868320.320,0,packed entropy lookup,packed entropy lookup
+65536,B,uniform,100,0,raw,334966.500,1,,
+65536,B,uniform,100,0,packed,608966.820,1,,
+65536,B,uniform,100,0,linear,828316.980,0,packed entropy lookup,packed entropy lookup
+65536,B,uniform,100,0,entropy,611267.060,0,packed,
+65536,B,uniform,100,0,lookup,614416.880,0,packed entropy,
+65536,B,uniform,100,0,dense,7155727.500,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,B,uniform,100,0,factor,4888311.800,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+65536,B,uniform,100,0,stream,1271383.580,0,packed entropy lookup positional,packed entropy lookup positional
+65536,B,uniform,100,0,positional,856884.060,0,packed entropy lookup,packed entropy lookup
+65536,B,uniform,100,1,raw,1383742.500,1,,
+65536,B,uniform,100,1,packed,1133454.820,1,,
+65536,B,uniform,100,1,linear,1352804.980,0,packed entropy lookup,packed entropy lookup
+65536,B,uniform,100,1,entropy,1135755.060,0,packed,
+65536,B,uniform,100,1,lookup,1138904.880,0,packed entropy,
+65536,B,uniform,100,1,dense,78459095.500,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,B,uniform,100,1,factor,25860031.800,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+65536,B,uniform,100,1,stream,2058015.580,0,packed entropy lookup positional,packed entropy lookup positional
+65536,B,uniform,100,1,positional,1643516.060,0,packed entropy lookup,packed entropy lookup
+65536,B,uniform,100,100,raw,345652.260,1,,
+65536,B,uniform,100,100,packed,614409.700,1,,
+65536,B,uniform,100,100,linear,833759.860,0,packed entropy lookup,packed entropy lookup
+65536,B,uniform,100,100,entropy,616709.940,0,packed,
+65536,B,uniform,100,100,lookup,619859.760,0,packed entropy,
+65536,B,uniform,100,100,dense,7868959.180,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,B,uniform,100,100,factor,5098227.000,0,raw packed linear entropy lookup stream positional,raw packed linear entropy lookup stream positional
+65536,B,uniform,100,100,stream,1279447.900,0,packed entropy lookup positional,packed entropy lookup positional
+65536,B,uniform,100,100,positional,864948.380,0,packed entropy lookup,packed entropy lookup
+65536,B,skew,1,0,raw,309320.000,1,,
+65536,B,skew,1,0,packed,626816.000,0,lookup,
+65536,B,skew,1,0,linear,853886.000,0,packed lookup,packed lookup
+65536,B,skew,1,0,entropy,4626756.000,1,,
+65536,B,skew,1,0,lookup,612910.000,1,,
+65536,B,skew,1,0,dense,7171772.000,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,B,skew,1,0,factor,4794212.000,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+65536,B,skew,1,0,stream,1252196.000,0,packed lookup positional,packed lookup positional
+65536,B,skew,1,0,positional,854574.000,0,packed lookup,packed lookup
+65536,B,skew,1,1,raw,1358096.000,1,,
+65536,B,skew,1,1,packed,1151304.000,0,lookup,
+65536,B,skew,1,1,linear,1378374.000,0,packed lookup,packed lookup
+65536,B,skew,1,1,entropy,5011980.000,1,,
+65536,B,skew,1,1,lookup,1137398.000,1,,
+65536,B,skew,1,1,dense,78475140.000,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,B,skew,1,1,factor,25765932.000,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+65536,B,skew,1,1,stream,2038828.000,0,packed lookup positional,packed lookup positional
+65536,B,skew,1,1,positional,1641206.000,0,packed lookup,packed lookup
+65536,B,skew,1,100,raw,320005.760,1,,
+65536,B,skew,1,100,packed,632258.880,0,lookup,
+65536,B,skew,1,100,linear,859328.880,0,packed lookup,packed lookup
+65536,B,skew,1,100,entropy,4630806.240,1,,
+65536,B,skew,1,100,lookup,618352.880,1,,
+65536,B,skew,1,100,dense,7885003.680,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,B,skew,1,100,factor,5004127.200,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+65536,B,skew,1,100,stream,1260260.320,0,packed lookup positional,packed lookup positional
+65536,B,skew,1,100,positional,862638.320,0,packed lookup,packed lookup
+65536,B,skew,100,0,raw,307617.200,1,,
+65536,B,skew,100,0,packed,625067.660,0,lookup,
+65536,B,skew,100,0,linear,852117.860,0,packed lookup,packed lookup
+65536,B,skew,100,0,entropy,4625116.560,1,,
+65536,B,skew,100,0,lookup,611118.100,1,,
+65536,B,skew,100,0,dense,7164028.220,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,B,skew,100,0,factor,4788210.620,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+65536,B,skew,100,0,stream,1248536.960,0,packed lookup positional,packed lookup positional
+65536,B,skew,100,0,positional,850986.240,0,packed lookup,packed lookup
+65536,B,skew,100,1,raw,1356393.200,1,,
+65536,B,skew,100,1,packed,1149555.660,0,lookup,
+65536,B,skew,100,1,linear,1376605.860,0,packed lookup,packed lookup
+65536,B,skew,100,1,entropy,5010340.560,1,,
+65536,B,skew,100,1,lookup,1135606.100,1,,
+65536,B,skew,100,1,dense,78467396.220,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,B,skew,100,1,factor,25759930.620,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+65536,B,skew,100,1,stream,2035168.960,0,packed lookup positional,packed lookup positional
+65536,B,skew,100,1,positional,1637618.240,0,packed lookup,packed lookup
+65536,B,skew,100,100,raw,318302.960,1,,
+65536,B,skew,100,100,packed,630510.540,0,lookup,
+65536,B,skew,100,100,linear,857560.740,0,packed lookup,packed lookup
+65536,B,skew,100,100,entropy,4629166.800,1,,
+65536,B,skew,100,100,lookup,616560.980,1,,
+65536,B,skew,100,100,dense,7877259.900,0,raw packed linear entropy lookup factor stream positional,raw packed linear entropy lookup factor stream positional
+65536,B,skew,100,100,factor,4998125.820,0,raw packed linear lookup stream positional,raw packed linear lookup stream positional
+65536,B,skew,100,100,stream,1256601.280,0,packed lookup positional,packed lookup positional
+65536,B,skew,100,100,positional,859050.560,0,packed lookup,packed lookup

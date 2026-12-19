@@ -1,0 +1,15 @@
+base,extraction,cases,errors,unsigned_product_bits
+225,floor,4096,16,16
+225,nearest,4096,656,16
+226,floor,4096,0,16
+226,nearest,4096,656,16
+256,floor,4096,0,16
+256,nearest,4096,512,16
+450,floor,4096,0,17
+450,nearest,4096,16,17
+451,floor,4096,0,17
+451,nearest,4096,0,17
+512,floor,4096,0,17
+512,nearest,4096,0,17
+67108864,floor,4096,0,34
+67108864,nearest,4096,0,34

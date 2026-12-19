@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 540" width="1120" height="540" role="img">
+<title>More rankings certified, no observed communication gain</title><desc>Left, unresolved comparisons out of 25,020 in each ranking. Right, CPU time relative to ordinary packing.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1120" height="540" rx="16" fill="#ffffff" stroke="none"/>
+<text x="36" y="49" text-anchor="start" font-size="29" font-weight="700" fill="#112b3c">More rankings certified, no observed communication gain</text>
+<text x="36" y="81" text-anchor="start" font-size="18" font-weight="400" fill="#466271">Left, unresolved comparisons out of 25,020 in each ranking. Right, CPU time relative to ordinary packing.</text>
+<rect x="28" y="105" width="495" height="364" rx="14" fill="#f3f7f8" stroke="none"/>
+<rect x="540" y="105" width="552" height="364" rx="14" fill="#f3f7f8" stroke="none"/>
+<text x="48" y="142" text-anchor="start" font-size="21" font-weight="700" fill="#112b3c">Open comparisons</text>
+<text x="48" y="182" text-anchor="start" font-size="17" font-weight="700" fill="#466271">Price only</text>
+<text x="48" y="216" text-anchor="start" font-size="16" font-weight="700" fill="#466271">V13</text>
+<rect x="98" y="201" width="304.14" height="18" rx="3" fill="#466271" stroke="none"/>
+<text x="496" y="216" text-anchor="end" font-size="17" font-weight="700" fill="#466271">6,653</text>
+<text x="48" y="252" text-anchor="start" font-size="16" font-weight="700" fill="#006953">V14</text>
+<rect x="98" y="237" width="121.1" height="18" rx="3" fill="#006953" stroke="none"/>
+<text x="496" y="252" text-anchor="end" font-size="17" font-weight="700" fill="#006953">2,649</text>
+<text x="48" y="314" text-anchor="start" font-size="17" font-weight="700" fill="#466271">Combined score</text>
+<text x="48" y="348" text-anchor="start" font-size="16" font-weight="700" fill="#466271">V13</text>
+<rect x="98" y="333" width="220.48" height="18" rx="3" fill="#466271" stroke="none"/>
+<text x="496" y="348" text-anchor="end" font-size="17" font-weight="700" fill="#466271">4,823</text>
+<text x="48" y="384" text-anchor="start" font-size="16" font-weight="700" fill="#006953">V14</text>
+<rect x="98" y="369" width="44.62" height="18" rx="3" fill="#006953" stroke="none"/>
+<text x="496" y="384" text-anchor="end" font-size="17" font-weight="700" fill="#006953">976</text>
+<text x="48" y="444" text-anchor="start" font-size="17" font-weight="700" fill="#112b3c">36 of 556 winners still open in each ranking</text>
+<text x="560" y="142" text-anchor="start" font-size="21" font-weight="700" fill="#112b3c">Streamed reciprocal pairs</text>
+<text x="560" y="169" text-anchor="start" font-size="16" font-weight="400" fill="#466271">Two placements, two input laws, 31 paired blocks</text>
+<line x1="756.0" y1="202" x2="756.0" y2="444" stroke="#466271" stroke-width="1"/>
+<text x="756.0" y="195" text-anchor="middle" font-size="14" font-weight="400" fill="#466271">1×</text>
+<line x1="827.0" y1="202" x2="827.0" y2="444" stroke="#d2dfe4" stroke-width="1"/>
+<text x="827.0" y="195" text-anchor="middle" font-size="14" font-weight="400" fill="#466271">1.5×</text>
+<line x1="898.0" y1="202" x2="898.0" y2="444" stroke="#d2dfe4" stroke-width="1"/>
+<text x="898.0" y="195" text-anchor="middle" font-size="14" font-weight="400" fill="#466271">2×</text>
+<line x1="969.0" y1="202" x2="969.0" y2="444" stroke="#d2dfe4" stroke-width="1"/>
+<text x="969.0" y="195" text-anchor="middle" font-size="14" font-weight="400" fill="#466271">2.5×</text>
+<text x="560" y="222" text-anchor="start" font-size="15" font-weight="400" fill="#466271">8,192</text>
+<text x="627" y="222" text-anchor="start" font-size="15" font-weight="700" fill="#1d5aa6">A   uniform</text>
+<line x1="819.54" y1="217" x2="846.46" y2="217" stroke="#1d5aa6" stroke-width="3"/>
+<circle cx="832.63" cy="217" r="5" fill="#1d5aa6"/>
+<text x="1072" y="222" text-anchor="end" font-size="15" font-weight="700" fill="#1d5aa6">1.54×</text>
+<text x="560" y="251" text-anchor="start" font-size="15" font-weight="400" fill="#466271">8,192</text>
+<text x="627" y="251" text-anchor="start" font-size="15" font-weight="700" fill="#1d5aa6">A   skew</text>
+<line x1="820.0" y1="246" x2="844.17" y2="246" stroke="#1d5aa6" stroke-width="3"/>
+<circle cx="825.53" cy="246" r="5" fill="#1d5aa6"/>
+<text x="1072" y="251" text-anchor="end" font-size="15" font-weight="700" fill="#1d5aa6">1.49×</text>
+<text x="560" y="280" text-anchor="start" font-size="15" font-weight="400" fill="#466271">8,192</text>
+<text x="627" y="280" text-anchor="start" font-size="15" font-weight="700" fill="#b24a18">B   uniform</text>
+<line x1="804.2" y1="275" x2="833.31" y2="275" stroke="#b24a18" stroke-width="3"/>
+<circle cx="822.93" cy="275" r="5" fill="#b24a18"/>
+<text x="1072" y="280" text-anchor="end" font-size="15" font-weight="700" fill="#b24a18">1.47×</text>
+<text x="560" y="309" text-anchor="start" font-size="15" font-weight="400" fill="#466271">8,192</text>
+<text x="627" y="309" text-anchor="start" font-size="15" font-weight="700" fill="#b24a18">B   skew</text>
+<line x1="805.66" y1="304" x2="819.89" y2="304" stroke="#b24a18" stroke-width="3"/>
+<circle cx="812.26" cy="304" r="5" fill="#b24a18"/>
+<text x="1072" y="309" text-anchor="end" font-size="15" font-weight="700" fill="#b24a18">1.40×</text>
+<text x="560" y="345" text-anchor="start" font-size="15" font-weight="400" fill="#466271">65,536</text>
+<text x="627" y="345" text-anchor="start" font-size="15" font-weight="700" fill="#1d5aa6">A   uniform</text>
+<line x1="952.43" y1="340" x2="986.6" y2="340" stroke="#1d5aa6" stroke-width="3"/>
+<circle cx="972.8" cy="340" r="5" fill="#1d5aa6"/>
+<text x="1072" y="345" text-anchor="end" font-size="15" font-weight="700" fill="#1d5aa6">2.53×</text>
+<text x="560" y="374" text-anchor="start" font-size="15" font-weight="400" fill="#466271">65,536</text>
+<text x="627" y="374" text-anchor="start" font-size="15" font-weight="700" fill="#1d5aa6">A   skew</text>
+<line x1="931.7" y1="369" x2="982.69" y2="369" stroke="#1d5aa6" stroke-width="3"/>
+<circle cx="944.1" cy="369" r="5" fill="#1d5aa6"/>
+<text x="1072" y="374" text-anchor="end" font-size="15" font-weight="700" fill="#1d5aa6">2.32×</text>
+<text x="560" y="403" text-anchor="start" font-size="15" font-weight="400" fill="#466271">65,536</text>
+<text x="627" y="403" text-anchor="start" font-size="15" font-weight="700" fill="#b24a18">B   uniform</text>
+<line x1="898.75" y1="398" x2="932.32" y2="398" stroke="#b24a18" stroke-width="3"/>
+<circle cx="920.26" cy="398" r="5" fill="#b24a18"/>
+<text x="1072" y="403" text-anchor="end" font-size="15" font-weight="700" fill="#b24a18">2.16×</text>
+<text x="560" y="432" text-anchor="start" font-size="15" font-weight="400" fill="#466271">65,536</text>
+<text x="627" y="432" text-anchor="start" font-size="15" font-weight="700" fill="#b24a18">B   skew</text>
+<line x1="868.67" y1="427" x2="904.91" y2="427" stroke="#b24a18" stroke-width="3"/>
+<circle cx="884.05" cy="427" r="5" fill="#b24a18"/>
+<text x="1072" y="432" text-anchor="end" font-size="15" font-weight="700" fill="#b24a18">1.90×</text>
+<text x="36" y="511" text-anchor="start" font-size="17" font-weight="400" fill="#466271">A has colocated receivers. B has separate receivers. The intervals describe the median ratio on one CPU host.</text>
+</svg>
