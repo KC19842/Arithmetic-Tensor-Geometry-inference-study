@@ -1,0 +1,16 @@
+{
+  "balanced_edges": 5536,
+  "budget_integer": 8,
+  "certificate_scope": "Computational cross-checks only. See TRIANGLE.md for the universal proof.",
+  "decoder_cells": 1408,
+  "exact": "7/2",
+  "proof_minimum": "5/2",
+  "q": 67108864,
+  "signed_minimum_energy_F": 26880,
+  "stress_cells": 20968,
+  "stress_certificates": 640,
+  "stress_determinant_max": 4,
+  "stress_factors": 320,
+  "tight_certificates": 4,
+  "witnesses": 11
+}

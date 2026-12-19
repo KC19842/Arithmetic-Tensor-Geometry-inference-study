@@ -1,0 +1,12 @@
+name,energy,rank_a,rank_b,rank_c,lower_a,lower_b,lower_c,plane,k,determinant
+exact,0,8,4,4,8,4,4,,,
+v_AB,4,4,2,4,4,2,4,v10_v01,2,1
+w_AC,4,4,4,2,4,4,2,w10_w01,2,1
+u_A_BC,4,4,4,4,4,4,4,v10_v01,2,1
+three_pairs,3,5,4,3,5,4,3,,,
+two_pairs,2,6,4,4,6,4,4,,,
+mixed_orientations,4,4,3,3,4,3,3,w10_v01,2,1
+u_B,4,8,2,4,8,2,4,,,
+u_C,4,8,4,2,8,4,2,,,
+extra_0,4,5,2,4,4,2,4,v10_v01,2,1
+extra_1,4,5,3,4,4,2,4,,,

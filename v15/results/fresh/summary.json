@@ -1,0 +1,153 @@
+{
+  "checks": 14400,
+  "coverage": [
+    {
+      "cases": 2400,
+      "cohort": "all",
+      "method": "combined",
+      "probes": 0,
+      "v14_first": 2055,
+      "v14_list": 2055,
+      "v14_outcome": 2055,
+      "v15_first": 2390,
+      "v15_list": 2390,
+      "v15_outcome": 2390
+    },
+    {
+      "cases": 2400,
+      "cohort": "all",
+      "method": "plus",
+      "probes": 0,
+      "v14_first": 2121,
+      "v14_list": 2121,
+      "v14_outcome": 2121,
+      "v15_first": 2400,
+      "v15_list": 2400,
+      "v15_outcome": 2400
+    },
+    {
+      "cases": 2400,
+      "cohort": "all",
+      "method": "price",
+      "probes": 0,
+      "v14_first": 2055,
+      "v14_list": 2055,
+      "v14_outcome": 2055,
+      "v15_first": 2390,
+      "v15_list": 2390,
+      "v15_outcome": 2390
+    },
+    {
+      "cases": 2400,
+      "cohort": "all",
+      "method": "combined",
+      "probes": 3,
+      "v14_first": 2055,
+      "v14_list": 1325,
+      "v14_outcome": 1936,
+      "v15_first": 2390,
+      "v15_list": 2365,
+      "v15_outcome": 2383
+    },
+    {
+      "cases": 2400,
+      "cohort": "all",
+      "method": "plus",
+      "probes": 3,
+      "v14_first": 2210,
+      "v14_list": 2009,
+      "v14_outcome": 2323,
+      "v15_first": 2400,
+      "v15_list": 2398,
+      "v15_outcome": 2400
+    },
+    {
+      "cases": 2400,
+      "cohort": "all",
+      "method": "price",
+      "probes": 3,
+      "v14_first": 2055,
+      "v14_list": 415,
+      "v14_outcome": 1370,
+      "v15_first": 2390,
+      "v15_list": 2310,
+      "v15_outcome": 2363
+    },
+    {
+      "cases": 320,
+      "cohort": "primary",
+      "method": "combined",
+      "probes": 0,
+      "v14_first": 115,
+      "v14_list": 115,
+      "v14_outcome": 115,
+      "v15_first": 315,
+      "v15_list": 315,
+      "v15_outcome": 315
+    },
+    {
+      "cases": 320,
+      "cohort": "primary",
+      "method": "plus",
+      "probes": 0,
+      "v14_first": 320,
+      "v14_list": 320,
+      "v14_outcome": 320,
+      "v15_first": 320,
+      "v15_list": 320,
+      "v15_outcome": 320
+    },
+    {
+      "cases": 320,
+      "cohort": "primary",
+      "method": "price",
+      "probes": 0,
+      "v14_first": 115,
+      "v14_list": 115,
+      "v14_outcome": 115,
+      "v15_first": 315,
+      "v15_list": 315,
+      "v15_outcome": 315
+    },
+    {
+      "cases": 320,
+      "cohort": "primary",
+      "method": "combined",
+      "probes": 3,
+      "v14_first": 115,
+      "v14_list": 115,
+      "v14_outcome": 320,
+      "v15_first": 315,
+      "v15_list": 315,
+      "v15_outcome": 320
+    },
+    {
+      "cases": 320,
+      "cohort": "primary",
+      "method": "plus",
+      "probes": 3,
+      "v14_first": 320,
+      "v14_list": 306,
+      "v14_outcome": 320,
+      "v15_first": 320,
+      "v15_list": 320,
+      "v15_outcome": 320
+    },
+    {
+      "cases": 320,
+      "cohort": "primary",
+      "method": "price",
+      "probes": 3,
+      "v14_first": 115,
+      "v14_list": 50,
+      "v14_outcome": 294,
+      "v15_first": 315,
+      "v15_list": 315,
+      "v15_outcome": 320
+    }
+  ],
+  "groups": 288,
+  "methods": 3,
+  "post_hoc": true,
+  "unit": 4951760157141521099596496896
+}

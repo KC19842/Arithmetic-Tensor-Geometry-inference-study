@@ -1,0 +1,15 @@
+panel,case,kind,seed,n,exact,g64,packed,g256,fastest
+expanded,10,pairs,901,65536,g64,8.600,8.484,7.738,g256
+expanded,11,pairs,1009,65536,g256,8.414,8.604,7.766,g256
+expanded,13,repeat256,1009,65536,g64,7.424,7.478,7.288,g256
+confirm_small,16,pairs,1531,8192,g64,2.862,2.862,2.944,g64 packed
+confirm_small,17,pairs,1621,8192,g256,3.008,2.880,2.986,packed
+confirm_small,20,repeat256,1531,8192,g64,2.546,2.432,2.624,packed
+confirm_small,21,repeat256,1621,8192,g64,2.560,2.432,2.688,packed
+confirm_large,16,pairs,2027,131072,g64,14.790,14.936,12.526,g256
+confirm_large,17,pairs,2111,131072,g256,14.560,14.564,12.604,g256
+confirm_large,20,repeat256,2027,131072,g64,11.396,11.734,11.130,g256
+confirm_large,21,repeat256,2111,131072,g256,11.644,11.900,11.566,g256
+live,12,pairs,4213,65536,g64,9.036,9.296,8.392,g256
+live,13,pairs,4703,65536,g256,9.466,9.622,8.624,g256
+live,14,pairs,5479,65536,g64,26.044,25.820,23.054,g256

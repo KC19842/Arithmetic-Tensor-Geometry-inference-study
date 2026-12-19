@@ -1,0 +1,92 @@
+{
+  "specification": {
+    "base": "b45e7fded903d9467c7918dff6a3378267e46869",
+    "batches": 64,
+    "bootstrap_seed": 15072026,
+    "bootstraps": 20000,
+    "inference_unit": "input seed",
+    "inputs": {
+      "phase2/cases.py": "f9e524dae866827e24d9cd4b3f021c1946af8a99a93097536c3fd7e657368bd0",
+      "phase2/device.py": "c290351045cddda71c36a806a524867db0dafd09473baab44d8ff8e3eec4d844",
+      "planning/policy.py": "186fe13f0971a5487d0f7aadda458a26d41ce54607da3c153ccfd8f4b24e3248",
+      "planning/prices.py": "003924ebb1c0b58d0909ccb72bcd94e8136f194ddd3b375b605b2667530d0e00",
+      "planning/screening.py": "395395797d102ab040dc3950d727a10a2dac8c54ee8c3cd3c17dadaf87ed64a4",
+      "planning/variants.cu": "4b23997cec79331e2ce67ddef87b09d9bc8d885949f47e26b859fa2f5e66d59b",
+      "scores/results/model.npz": "e6e6bd94289a2863894818bac80a145ce6be64a58499364a1775929d93f4f37d",
+      "scores/score.cu": "89efd7874c6f4a9b091359552cfb996a02828ee11aea23aa6aca88f90154b4c3",
+      "scores/task.py": "ea22f5736c39064e8cf60af8b4eb79ff0c6828f051239f466aa5573cb2b08f2f"
+    },
+    "replays": 32,
+    "seeds": {
+      "confirm": [
+        61001,
+        61002,
+        61003,
+        61004,
+        61005,
+        61006,
+        61007,
+        61008,
+        61009,
+        61010,
+        61011,
+        61012,
+        61013,
+        61014,
+        61015,
+        61016,
+        61017,
+        61018,
+        61019,
+        61020,
+        61021,
+        61022,
+        61023,
+        61024,
+        61025,
+        61026,
+        61027,
+        61028,
+        61029,
+        61030,
+        61031,
+        61032
+      ],
+      "fit": [
+        51001,
+        51002,
+        51003,
+        51004,
+        51005,
+        51006,
+        51007,
+        51008
+      ],
+      "validation": [
+        52001,
+        52002,
+        52003,
+        52004
+      ]
+    },
+    "sizes": [
+      8192,
+      16384,
+      32768,
+      65536,
+      131072
+    ],
+    "sources": {
+      "PROTOCOL.md": "38752f97bba1a0c2fa8ca99879058e662a0005c415b47ce2ca5067c701b3166d",
+      "analysis15.py": "557d5b9effc91b5e37bdedf1f79df55d18a98552f220f12a564d17ba7d271ad4",
+      "capture.py": "c08dff915075a4bdf5ac4d27b6646bd0595dcedbb6ef3a27d7691ea9eb80f82f",
+      "design.py": "900f5d5db73e6baf53c64dee0d35b16ee84dba5010b6c9c64c45a9dae51df1ad",
+      "instruments.py": "e7576d70346d05eec0eb7d3a0d67c8f3390df4464484e35dcd2d60fecf37a7df",
+      "support.py": "90de00ffe1fcfef8b71aeb401637f2f77a1a3244590878085322344c13bd59b4"
+    },
+    "threshold": 1.03,
+    "version": 15,
+    "wall_blocks": 3
+  },
+  "timestamp": "2026-12-19T07:41:22.840984+00:00"
+}

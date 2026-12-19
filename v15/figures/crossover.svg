@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" role="img" aria-labelledby="title desc">
+<title id="title">The preferred block size depends on the batch and pattern</title><desc id="desc">The mixed 128 to 256 thread time ratio rises from 0.972 at 8192 to 1.084 at 131072. At the smaller size pairs already favor 256.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#162c46">
+<text x="42.00" y="38.00" font-size="28" fill="#162c46" font-weight="700" text-anchor="start">Which block size wins when the sampled input stays the same?</text>
+<text x="42.00" y="69.00" font-size="18" fill="#495f73" font-weight="400" text-anchor="start">Depth 8   /   Repeated 2,048-row block   /   32 confirmation seeds   /   RTX 4060 Laptop GPU</text>
+<text x="42.00" y="112.00" font-size="17" fill="#162c46" font-weight="700" text-anchor="start">Device time with 128 threads divided by time with 256</text>
+<line x1="101.00" y1="437.80" x2="910.00" y2="437.80" stroke="#d7e2ea" stroke-width="1"/>
+<text x="88.00" y="442.80" font-size="15" fill="#495f73" font-weight="400" text-anchor="end">0.90</text>
+<line x1="101.00" y1="389.00" x2="910.00" y2="389.00" stroke="#d7e2ea" stroke-width="1"/>
+<text x="88.00" y="394.00" font-size="15" fill="#495f73" font-weight="400" text-anchor="end">0.94</text>
+<line x1="101.00" y1="340.20" x2="910.00" y2="340.20" stroke="#d7e2ea" stroke-width="1"/>
+<text x="88.00" y="345.20" font-size="15" fill="#495f73" font-weight="400" text-anchor="end">0.98</text>
+<line x1="101.00" y1="291.40" x2="910.00" y2="291.40" stroke="#d7e2ea" stroke-width="1"/>
+<text x="88.00" y="296.40" font-size="15" fill="#495f73" font-weight="400" text-anchor="end">1.02</text>
+<line x1="101.00" y1="242.60" x2="910.00" y2="242.60" stroke="#d7e2ea" stroke-width="1"/>
+<text x="88.00" y="247.60" font-size="15" fill="#495f73" font-weight="400" text-anchor="end">1.06</text>
+<line x1="101.00" y1="193.80" x2="910.00" y2="193.80" stroke="#d7e2ea" stroke-width="1"/>
+<text x="88.00" y="198.80" font-size="15" fill="#495f73" font-weight="400" text-anchor="end">1.10</text>
+<line x1="101.00" y1="145.00" x2="910.00" y2="145.00" stroke="#d7e2ea" stroke-width="1"/>
+<text x="88.00" y="150.00" font-size="15" fill="#495f73" font-weight="400" text-anchor="end">1.14</text>
+<line x1="101.00" y1="315.80" x2="910.00" y2="315.80" stroke="#162c46" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="88.00" y="320.80" font-size="15" fill="#162c46" font-weight="700" text-anchor="end">1.00</text>
+<text x="934.00" y="320.80" font-size="15" fill="#495f73" font-weight="400" text-anchor="start">Equal time</text>
+<text x="130.00" y="468.00" font-size="16" fill="#162c46" font-weight="400" text-anchor="middle">8,192</text>
+<text x="315.00" y="468.00" font-size="16" fill="#162c46" font-weight="400" text-anchor="middle">16,384</text>
+<text x="500.00" y="468.00" font-size="16" fill="#162c46" font-weight="400" text-anchor="middle">32,768</text>
+<text x="685.00" y="468.00" font-size="16" fill="#162c46" font-weight="400" text-anchor="middle">65,536</text>
+<text x="870.00" y="468.00" font-size="16" fill="#162c46" font-weight="400" text-anchor="middle">131,072</text>
+<text x="500.00" y="494.00" font-size="16" fill="#495f73" font-weight="400" text-anchor="middle">Queries per batch</text>
+<line x1="136.00" y1="304.16" x2="136.00" y2="270.36" stroke="#007969" stroke-width="1.5"/>
+<line x1="131.00" y1="304.16" x2="141.00" y2="304.16" stroke="#007969" stroke-width="1.5"/>
+<line x1="131.00" y1="270.36" x2="141.00" y2="270.36" stroke="#007969" stroke-width="1.5"/>
+<circle cx="136.00" cy="289.19" r="5" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="136.00" y1="289.19" x2="321.00" y2="256.70" stroke="#007969" stroke-width="2" stroke-dasharray="7 4"/>
+<line x1="321.00" y1="262.50" x2="321.00" y2="251.81" stroke="#007969" stroke-width="1.5"/>
+<line x1="316.00" y1="262.50" x2="326.00" y2="262.50" stroke="#007969" stroke-width="1.5"/>
+<line x1="316.00" y1="251.81" x2="326.00" y2="251.81" stroke="#007969" stroke-width="1.5"/>
+<circle cx="321.00" cy="256.70" r="5" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="321.00" y1="256.70" x2="506.00" y2="271.75" stroke="#007969" stroke-width="2" stroke-dasharray="7 4"/>
+<line x1="506.00" y1="273.96" x2="506.00" y2="269.40" stroke="#007969" stroke-width="1.5"/>
+<line x1="501.00" y1="273.96" x2="511.00" y2="273.96" stroke="#007969" stroke-width="1.5"/>
+<line x1="501.00" y1="269.40" x2="511.00" y2="269.40" stroke="#007969" stroke-width="1.5"/>
+<circle cx="506.00" cy="271.75" r="5" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="506.00" y1="271.75" x2="691.00" y2="184.00" stroke="#007969" stroke-width="2" stroke-dasharray="7 4"/>
+<line x1="691.00" y1="186.23" x2="691.00" y2="181.87" stroke="#007969" stroke-width="1.5"/>
+<line x1="686.00" y1="186.23" x2="696.00" y2="186.23" stroke="#007969" stroke-width="1.5"/>
+<line x1="686.00" y1="181.87" x2="696.00" y2="181.87" stroke="#007969" stroke-width="1.5"/>
+<circle cx="691.00" cy="184.00" r="5" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="691.00" y1="184.00" x2="876.00" y2="168.41" stroke="#007969" stroke-width="2" stroke-dasharray="7 4"/>
+<line x1="876.00" y1="171.21" x2="876.00" y2="165.54" stroke="#007969" stroke-width="1.5"/>
+<line x1="871.00" y1="171.21" x2="881.00" y2="171.21" stroke="#007969" stroke-width="1.5"/>
+<line x1="871.00" y1="165.54" x2="881.00" y2="165.54" stroke="#007969" stroke-width="1.5"/>
+<circle cx="876.00" cy="168.41" r="5" fill="#007969" stroke="white" stroke-width="1.2"/>
+<text x="934.00" y="174.41" font-size="18" fill="#007969" font-weight="700" text-anchor="start">Pairs</text>
+<line x1="124.00" y1="428.64" x2="124.00" y2="386.36" stroke="#ac4d14" stroke-width="1.5"/>
+<line x1="119.00" y1="428.64" x2="129.00" y2="428.64" stroke="#ac4d14" stroke-width="1.5"/>
+<line x1="119.00" y1="386.36" x2="129.00" y2="386.36" stroke="#ac4d14" stroke-width="1.5"/>
+<circle cx="124.00" cy="408.56" r="5" fill="#ac4d14" stroke="white" stroke-width="1.2"/>
+<line x1="124.00" y1="408.56" x2="309.00" y2="292.22" stroke="#ac4d14" stroke-width="2" stroke-dasharray="2 3"/>
+<line x1="309.00" y1="297.60" x2="309.00" y2="285.21" stroke="#ac4d14" stroke-width="1.5"/>
+<line x1="304.00" y1="297.60" x2="314.00" y2="297.60" stroke="#ac4d14" stroke-width="1.5"/>
+<line x1="304.00" y1="285.21" x2="314.00" y2="285.21" stroke="#ac4d14" stroke-width="1.5"/>
+<circle cx="309.00" cy="292.22" r="5" fill="#ac4d14" stroke="white" stroke-width="1.2"/>
+<line x1="309.00" y1="292.22" x2="494.00" y2="333.72" stroke="#ac4d14" stroke-width="2" stroke-dasharray="2 3"/>
+<line x1="494.00" y1="336.21" x2="494.00" y2="331.36" stroke="#ac4d14" stroke-width="1.5"/>
+<line x1="489.00" y1="336.21" x2="499.00" y2="336.21" stroke="#ac4d14" stroke-width="1.5"/>
+<line x1="489.00" y1="331.36" x2="499.00" y2="331.36" stroke="#ac4d14" stroke-width="1.5"/>
+<circle cx="494.00" cy="333.72" r="5" fill="#ac4d14" stroke="white" stroke-width="1.2"/>
+<line x1="494.00" y1="333.72" x2="679.00" y2="270.06" stroke="#ac4d14" stroke-width="2" stroke-dasharray="2 3"/>
+<line x1="679.00" y1="272.09" x2="679.00" y2="268.02" stroke="#ac4d14" stroke-width="1.5"/>
+<line x1="674.00" y1="272.09" x2="684.00" y2="272.09" stroke="#ac4d14" stroke-width="1.5"/>
+<line x1="674.00" y1="268.02" x2="684.00" y2="268.02" stroke="#ac4d14" stroke-width="1.5"/>
+<circle cx="679.00" cy="270.06" r="5" fill="#ac4d14" stroke="white" stroke-width="1.2"/>
+<line x1="679.00" y1="270.06" x2="864.00" y2="255.78" stroke="#ac4d14" stroke-width="2" stroke-dasharray="2 3"/>
+<line x1="864.00" y1="257.65" x2="864.00" y2="253.97" stroke="#ac4d14" stroke-width="1.5"/>
+<line x1="859.00" y1="257.65" x2="869.00" y2="257.65" stroke="#ac4d14" stroke-width="1.5"/>
+<line x1="859.00" y1="253.97" x2="869.00" y2="253.97" stroke="#ac4d14" stroke-width="1.5"/>
+<circle cx="864.00" cy="255.78" r="5" fill="#ac4d14" stroke="white" stroke-width="1.2"/>
+<text x="934.00" y="261.78" font-size="18" fill="#ac4d14" font-weight="700" text-anchor="start">Repeat256</text>
+<line x1="130.00" y1="363.88" x2="130.00" y2="334.97" stroke="#285992" stroke-width="1.5"/>
+<line x1="125.00" y1="363.88" x2="135.00" y2="363.88" stroke="#285992" stroke-width="1.5"/>
+<line x1="125.00" y1="334.97" x2="135.00" y2="334.97" stroke="#285992" stroke-width="1.5"/>
+<circle cx="130.00" cy="350.37" r="6" fill="#285992" stroke="white" stroke-width="1.2"/>
+<line x1="130.00" y1="350.37" x2="315.00" y2="274.58" stroke="#285992" stroke-width="3"/>
+<line x1="315.00" y1="278.62" x2="315.00" y2="270.30" stroke="#285992" stroke-width="1.5"/>
+<line x1="310.00" y1="278.62" x2="320.00" y2="278.62" stroke="#285992" stroke-width="1.5"/>
+<line x1="310.00" y1="270.30" x2="320.00" y2="270.30" stroke="#285992" stroke-width="1.5"/>
+<circle cx="315.00" cy="274.58" r="6" fill="#285992" stroke="white" stroke-width="1.2"/>
+<line x1="315.00" y1="274.58" x2="500.00" y2="303.12" stroke="#285992" stroke-width="3"/>
+<line x1="500.00" y1="304.65" x2="500.00" y2="301.59" stroke="#285992" stroke-width="1.5"/>
+<line x1="495.00" y1="304.65" x2="505.00" y2="304.65" stroke="#285992" stroke-width="1.5"/>
+<line x1="495.00" y1="301.59" x2="505.00" y2="301.59" stroke="#285992" stroke-width="1.5"/>
+<circle cx="500.00" cy="303.12" r="6" fill="#285992" stroke="white" stroke-width="1.2"/>
+<line x1="500.00" y1="303.12" x2="685.00" y2="227.73" stroke="#285992" stroke-width="3"/>
+<line x1="685.00" y1="229.40" x2="685.00" y2="226.17" stroke="#285992" stroke-width="1.5"/>
+<line x1="680.00" y1="229.40" x2="690.00" y2="229.40" stroke="#285992" stroke-width="1.5"/>
+<line x1="680.00" y1="226.17" x2="690.00" y2="226.17" stroke="#285992" stroke-width="1.5"/>
+<circle cx="685.00" cy="227.73" r="6" fill="#285992" stroke="white" stroke-width="1.2"/>
+<line x1="685.00" y1="227.73" x2="870.00" y2="212.81" stroke="#285992" stroke-width="3"/>
+<line x1="870.00" y1="214.26" x2="870.00" y2="211.35" stroke="#285992" stroke-width="1.5"/>
+<line x1="865.00" y1="214.26" x2="875.00" y2="214.26" stroke="#285992" stroke-width="1.5"/>
+<line x1="865.00" y1="211.35" x2="875.00" y2="211.35" stroke="#285992" stroke-width="1.5"/>
+<circle cx="870.00" cy="212.81" r="6" fill="#285992" stroke="white" stroke-width="1.2"/>
+<text x="934.00" y="218.81" font-size="18" fill="#285992" font-weight="700" text-anchor="start">Equal mix</text>
+<text x="42.00" y="537.00" font-size="17" fill="#495f73" font-weight="400" text-anchor="start">Below 1 favors 128 threads. Above 1 favors 256. Whiskers show pointwise 95% seed intervals.</text>
+</g>
+</svg>

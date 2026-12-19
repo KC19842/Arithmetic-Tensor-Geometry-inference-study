@@ -1,0 +1,9 @@
+{
+  "cases": 2400,
+  "groups": 288,
+  "lists_checked": 4800,
+  "model_sha256": "ebf8e5e92dc1d397c7c6a0c71b17101741ad0ab5dd5dfb300a199ffba95bd373",
+  "rejected_inputs": 4,
+  "selections_checked": 4800,
+  "tie_check": true
+}

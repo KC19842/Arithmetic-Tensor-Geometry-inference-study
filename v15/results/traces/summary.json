@@ -1,0 +1,54 @@
+{
+  "checks": {
+    "full_Q_cells": 4096,
+    "full_Q_rows": 512,
+    "hash_pairs": 56,
+    "hash_trials": 3584
+  },
+  "closest": {
+    "case": 174,
+    "independent_margin": "0.180452580652",
+    "margin_units": 893557899127552114195085185,
+    "nominal_gap": "1.118968610018",
+    "other": "g64",
+    "other_lower": 498393408181997533990273792075728,
+    "padded_margin_floor_micro": 180452,
+    "panel": "new",
+    "pattern": "repeat256",
+    "winner": "g256",
+    "winner_upper": 498392514619146646281018075890945
+  },
+  "coefficient": "317/200",
+  "common": 4197,
+  "counts": {
+    "g256": 12,
+    "g64": 24
+  },
+  "improved": 4180,
+  "pad": 2475880078570760549799,
+  "stats": {
+    "mixed": {
+      "cases": 556,
+      "changed_winners": 0,
+      "pairs": 25020,
+      "resolved": 860,
+      "reversed": 0,
+      "v14_open": 976,
+      "v14_winners": 520,
+      "v15_open": 116,
+      "v15_winners": 556
+    },
+    "price": {
+      "cases": 556,
+      "changed_winners": 0,
+      "pairs": 25020,
+      "resolved": 2593,
+      "reversed": 0,
+      "v14_open": 2649,
+      "v14_winners": 520,
+      "v15_open": 56,
+      "v15_winners": 556
+    }
+  },
+  "unit": 4951760157141521099596496896
+}

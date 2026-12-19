@@ -1,0 +1,28 @@
+{
+  "archive": {
+    "changed": 2,
+    "exact_within": 63,
+    "gain": "1.00197865341070",
+    "hindsight_within": 64,
+    "open": 8
+  },
+  "confirmation": {
+    "cases": 320,
+    "draws": 50000,
+    "median_seed_factor": "1.121321501571",
+    "primary": "1.11604225129662",
+    "resampling_seed": 915151,
+    "seed_count": 32,
+    "separate_bootstrap": [
+      "1.101214729003",
+      "1.128993921320"
+    ]
+  },
+  "descriptive_only": {
+    "best_prefix_only": "1.010001024329",
+    "fitted": "1.003848596435",
+    "groups": 64,
+    "groups_fitted_beats_hindsight": 38,
+    "prefix_over_fitted": "1.006128840461"
+  }
+}

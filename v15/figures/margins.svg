@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 510" width="1120" height="510" role="img" aria-labelledby="title desc">
+<title id="title">The 36 unresolved winners are certified</title><desc id="desc">Sorted lower bounds on the difference between the losing plan and the winner. The smallest is 0.18045.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#162c46">
+<text x="42.00" y="39.00" font-size="28" fill="#162c46" font-weight="700" text-anchor="start">How much room remains between the two candidates?</text>
+<text x="42.00" y="70.00" font-size="18" fill="#495f73" font-weight="400" text-anchor="start">Certified minimum price gap after rounding   /   36 archived cases   /   Logarithmic scale</text>
+<text x="88.00" y="420.00" font-size="15" fill="#495f73" font-weight="400" text-anchor="end">0.1</text>
+<line x1="98.00" y1="415.00" x2="1054.00" y2="415.00" stroke="#d7e2ea" stroke-width="1"/>
+<text x="88.00" y="342.00" font-size="15" fill="#495f73" font-weight="400" text-anchor="end">1</text>
+<line x1="98.00" y1="337.00" x2="1054.00" y2="337.00" stroke="#d7e2ea" stroke-width="1"/>
+<text x="88.00" y="264.00" font-size="15" fill="#495f73" font-weight="400" text-anchor="end">10</text>
+<line x1="98.00" y1="259.00" x2="1054.00" y2="259.00" stroke="#d7e2ea" stroke-width="1"/>
+<text x="88.00" y="186.00" font-size="15" fill="#495f73" font-weight="400" text-anchor="end">100</text>
+<line x1="98.00" y1="181.00" x2="1054.00" y2="181.00" stroke="#d7e2ea" stroke-width="1"/>
+<line x1="115.00" y1="415.00" x2="115.00" y2="395.00" stroke="#285992" stroke-width="2"/>
+<circle cx="115.00" cy="395.00" r="6" fill="#285992" stroke="white" stroke-width="1.2"/>
+<line x1="141.00" y1="415.00" x2="141.00" y2="338.04" stroke="#285992" stroke-width="2"/>
+<circle cx="141.00" cy="338.04" r="6" fill="#285992" stroke="white" stroke-width="1.2"/>
+<line x1="167.00" y1="415.00" x2="167.00" y2="326.32" stroke="#285992" stroke-width="2"/>
+<circle cx="167.00" cy="326.32" r="6" fill="#285992" stroke="white" stroke-width="1.2"/>
+<line x1="193.00" y1="415.00" x2="193.00" y2="280.38" stroke="#285992" stroke-width="2"/>
+<circle cx="193.00" cy="280.38" r="6" fill="#285992" stroke="white" stroke-width="1.2"/>
+<line x1="219.00" y1="415.00" x2="219.00" y2="268.30" stroke="#285992" stroke-width="2"/>
+<circle cx="219.00" cy="268.30" r="6" fill="#285992" stroke="white" stroke-width="1.2"/>
+<line x1="245.00" y1="415.00" x2="245.00" y2="261.07" stroke="#285992" stroke-width="2"/>
+<circle cx="245.00" cy="261.07" r="6" fill="#285992" stroke="white" stroke-width="1.2"/>
+<line x1="271.00" y1="415.00" x2="271.00" y2="259.57" stroke="#007969" stroke-width="2"/>
+<circle cx="271.00" cy="259.57" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="297.00" y1="415.00" x2="297.00" y2="243.71" stroke="#007969" stroke-width="2"/>
+<circle cx="297.00" cy="243.71" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="323.00" y1="415.00" x2="323.00" y2="235.95" stroke="#007969" stroke-width="2"/>
+<circle cx="323.00" cy="235.95" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="349.00" y1="415.00" x2="349.00" y2="234.80" stroke="#007969" stroke-width="2"/>
+<circle cx="349.00" cy="234.80" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="375.00" y1="415.00" x2="375.00" y2="232.37" stroke="#285992" stroke-width="2"/>
+<circle cx="375.00" cy="232.37" r="6" fill="#285992" stroke="white" stroke-width="1.2"/>
+<line x1="401.00" y1="415.00" x2="401.00" y2="230.62" stroke="#007969" stroke-width="2"/>
+<circle cx="401.00" cy="230.62" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="427.00" y1="415.00" x2="427.00" y2="230.24" stroke="#285992" stroke-width="2"/>
+<circle cx="427.00" cy="230.24" r="6" fill="#285992" stroke="white" stroke-width="1.2"/>
+<line x1="453.00" y1="415.00" x2="453.00" y2="223.32" stroke="#007969" stroke-width="2"/>
+<circle cx="453.00" cy="223.32" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="479.00" y1="415.00" x2="479.00" y2="220.37" stroke="#285992" stroke-width="2"/>
+<circle cx="479.00" cy="220.37" r="6" fill="#285992" stroke="white" stroke-width="1.2"/>
+<line x1="505.00" y1="415.00" x2="505.00" y2="218.90" stroke="#007969" stroke-width="2"/>
+<circle cx="505.00" cy="218.90" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="531.00" y1="415.00" x2="531.00" y2="218.64" stroke="#007969" stroke-width="2"/>
+<circle cx="531.00" cy="218.64" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="557.00" y1="415.00" x2="557.00" y2="211.19" stroke="#285992" stroke-width="2"/>
+<circle cx="557.00" cy="211.19" r="6" fill="#285992" stroke="white" stroke-width="1.2"/>
+<line x1="583.00" y1="415.00" x2="583.00" y2="209.06" stroke="#285992" stroke-width="2"/>
+<circle cx="583.00" cy="209.06" r="6" fill="#285992" stroke="white" stroke-width="1.2"/>
+<line x1="609.00" y1="415.00" x2="609.00" y2="208.78" stroke="#285992" stroke-width="2"/>
+<circle cx="609.00" cy="208.78" r="6" fill="#285992" stroke="white" stroke-width="1.2"/>
+<line x1="635.00" y1="415.00" x2="635.00" y2="208.01" stroke="#007969" stroke-width="2"/>
+<circle cx="635.00" cy="208.01" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="661.00" y1="415.00" x2="661.00" y2="207.88" stroke="#007969" stroke-width="2"/>
+<circle cx="661.00" cy="207.88" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="687.00" y1="415.00" x2="687.00" y2="206.74" stroke="#007969" stroke-width="2"/>
+<circle cx="687.00" cy="206.74" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="713.00" y1="415.00" x2="713.00" y2="205.96" stroke="#007969" stroke-width="2"/>
+<circle cx="713.00" cy="205.96" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="739.00" y1="415.00" x2="739.00" y2="205.20" stroke="#007969" stroke-width="2"/>
+<circle cx="739.00" cy="205.20" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="765.00" y1="415.00" x2="765.00" y2="197.83" stroke="#007969" stroke-width="2"/>
+<circle cx="765.00" cy="197.83" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="791.00" y1="415.00" x2="791.00" y2="195.57" stroke="#007969" stroke-width="2"/>
+<circle cx="791.00" cy="195.57" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="817.00" y1="415.00" x2="817.00" y2="191.32" stroke="#007969" stroke-width="2"/>
+<circle cx="817.00" cy="191.32" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="843.00" y1="415.00" x2="843.00" y2="187.51" stroke="#007969" stroke-width="2"/>
+<circle cx="843.00" cy="187.51" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="869.00" y1="415.00" x2="869.00" y2="186.96" stroke="#007969" stroke-width="2"/>
+<circle cx="869.00" cy="186.96" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="895.00" y1="415.00" x2="895.00" y2="184.93" stroke="#007969" stroke-width="2"/>
+<circle cx="895.00" cy="184.93" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="921.00" y1="415.00" x2="921.00" y2="182.60" stroke="#007969" stroke-width="2"/>
+<circle cx="921.00" cy="182.60" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="947.00" y1="415.00" x2="947.00" y2="180.96" stroke="#007969" stroke-width="2"/>
+<circle cx="947.00" cy="180.96" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="973.00" y1="415.00" x2="973.00" y2="177.79" stroke="#007969" stroke-width="2"/>
+<circle cx="973.00" cy="177.79" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="999.00" y1="415.00" x2="999.00" y2="166.29" stroke="#007969" stroke-width="2"/>
+<circle cx="999.00" cy="166.29" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<line x1="1025.00" y1="415.00" x2="1025.00" y2="165.66" stroke="#007969" stroke-width="2"/>
+<circle cx="1025.00" cy="165.66" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<circle cx="114.00" cy="117.00" r="6" fill="#007969" stroke="white" stroke-width="1.2"/>
+<text x="128.00" y="123.00" font-size="16" fill="#007969" font-weight="700" text-anchor="start">64 wins on 24 inputs</text>
+<circle cx="358.00" cy="117.00" r="6" fill="#285992" stroke="white" stroke-width="1.2"/>
+<text x="372.00" y="123.00" font-size="16" fill="#285992" font-weight="700" text-anchor="start">256 wins on 12 inputs</text>
+<text x="770.00" y="123.00" font-size="17" fill="#162c46" font-weight="700" text-anchor="start">Smallest gap   0.18045</text>
+<text x="540.00" y="452.00" font-size="17" fill="#495f73" font-weight="400" text-anchor="middle">Archived cases ordered by certified margin</text>
+<text x="42.00" y="489.00" font-size="16" fill="#495f73" font-weight="400" text-anchor="start">Each gap is the other plan’s lower bound minus the winner’s feasible upper bound and the rounding allowance.</text>
+</g>
+</svg>

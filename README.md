@@ -1,10 +1,22 @@
 # Arithmetic tensor geometry for repeated inference
 
+## V15 · Does the arithmetic price change a decision?
+
+**The last 36 archived winners are resolved. All 556 retain their original choice.** A new bound uses a site that reads every shared label. A separate proof gives the exact minimum of 2.5 for the three-bit equilateral example, allowing arbitrary cancellations.
+
+A controlled experiment on an RTX 4060 Laptop GPU found a batch-size crossover between 128 and 256 threads for the specified depth-8 mix. The exact arithmetic and Euclidean scores coincide on all 33,000 candidate rows. No distinct arithmetic speedup was demonstrated.
+
+[Latest study](v15/README.md) · [Common-reader proof](v15/TRACES.md) · [Triangle proof](v15/TRIANGLE.md) · [GPU results](v15/ENGINEERING.md) · [Archive audit](v15/ARCHIVE.md) · [Versions](VERSIONS.md)
+
+![Batch size effect and separate pattern estimates](v15/figures/crossover.svg)
+
+Run `python -B v15/run.py` with NumPy to reproduce the released results offline. V6 remains the engineering baseline and all archived study folders are preserved.
+
 ## V14 · Can a lower arithmetic price save communication?
 
 **The mathematics improved. Ordinary packing still wins the operational comparison.** A new bound for arbitrary shared-label tensors settles 4,004 more price comparisons and 3,847 more combined comparisons. Conventional pairing is optimal for two overlapping binary labels and for a wider class of relabeled products. The general unrestricted problem remains open.
 
-[Latest study](unrestricted/README.md) · [Price bound](unrestricted/BOUND.md) · [Joint optimality](unrestricted/joint/README.md) · [CPU experiment](unrestricted/operations/README.md) · [V13 audit](unrestricted/AUDIT.md) · [Versions](VERSIONS.md)
+[V14 study](unrestricted/README.md) · [Price bound](unrestricted/BOUND.md) · [Joint optimality](unrestricted/joint/README.md) · [CPU experiment](unrestricted/operations/README.md) · [V13 audit](unrestricted/AUDIT.md) · [Versions](VERSIONS.md)
 
 ![Unresolved comparisons and the relative CPU cost of streamed pairs](unrestricted/comparison.svg)
 

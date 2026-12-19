@@ -1,0 +1,24 @@
+{
+  "after": 64,
+  "before": 63,
+  "both_open_same": true,
+  "cases": 556,
+  "changed": 2,
+  "check_rows": 1870,
+  "confirm_cases": 96,
+  "confirm_open": 8,
+  "control_256": "6.9220001",
+  "control_64": "6.91",
+  "disagreements": [],
+  "event_rows": 37400,
+  "gain": 1.0019786534107014,
+  "hashes_reconstructed": 556,
+  "open_patterns": {
+    "pairs": 22,
+    "repeat256": 14
+  },
+  "plans": 5560,
+  "price_open": 36,
+  "timed_open": 14,
+  "v14_files": 782
+}
