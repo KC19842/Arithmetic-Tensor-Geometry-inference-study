@@ -1,0 +1,51 @@
+cid,group,method,probes,stage,nominal,selected,before_k,after_k,before_outcome,after_outcome
+1410,141,price,3,if_three_halves,g64 packed two_far,g64,1,3,1,1
+1411,141,price,3,if_three_halves,g64 packed two_far,g64,1,3,1,1
+1412,141,price,3,if_three_halves,g64 packed two_far,g64,1,3,1,1
+1413,141,price,3,if_three_halves,g64 packed two_far,packed,1,3,0,1
+1414,141,price,3,if_three_halves,g64 packed two_far,packed,1,3,0,1
+1415,141,price,3,if_three_halves,g64 packed two_far,two_far,1,3,0,1
+1416,141,price,3,if_three_halves,g64 packed two_far,two_far,1,3,0,1
+1417,141,price,3,if_three_halves,g64 packed two_far,g64,1,3,1,1
+1418,141,price,3,if_three_halves,g64 packed two_far,packed,1,3,0,1
+1419,141,price,3,if_three_halves,g64 packed two_far,packed,1,3,0,1
+3540,354,price,0,if_three_halves,g64,g64,0,1,0,1
+3540,354,combined,0,if_three_halves,g64,g64,0,1,0,1
+3540,354,price,3,if_three_halves,g64 g256 two_near,g256,0,3,1,1
+3540,354,combined,3,if_three_halves,g64 g256 packed,g256,0,3,1,1
+3541,354,price,0,if_three_halves,g64,g64,0,1,0,1
+3541,354,combined,0,if_three_halves,g64,g64,0,1,0,1
+3541,354,price,3,if_three_halves,g64 g256 two_near,g256,0,3,1,1
+3541,354,combined,3,if_three_halves,g64 g256 packed,g256,0,3,1,1
+3542,354,price,0,if_three_halves,g64,g64,0,1,0,1
+3542,354,combined,0,if_three_halves,g64,g64,0,1,0,1
+3542,354,price,3,if_three_halves,g64 g256 two_near,g256,0,3,1,1
+3542,354,combined,3,if_three_halves,g64 g256 packed,g256,0,3,1,1
+3543,354,price,0,if_three_halves,g64,g64,0,1,0,1
+3543,354,combined,0,if_three_halves,g64,g64,0,1,0,1
+3543,354,price,3,if_three_halves,g64 g256 two_near,g256,0,3,1,1
+3543,354,combined,3,if_three_halves,g64 g256 packed,g256,0,3,1,1
+3544,354,price,0,if_three_halves,g64,g64,0,1,0,1
+3544,354,combined,0,if_three_halves,g64,g64,0,1,0,1
+3544,354,price,3,if_three_halves,g64 g256 two_near,g256,0,3,1,1
+3544,354,combined,3,if_three_halves,g64 g256 packed,g256,0,3,1,1
+3545,354,price,0,if_three_halves,g64,g64,0,1,0,1
+3545,354,combined,0,if_three_halves,g64,g64,0,1,0,1
+3545,354,price,3,if_three_halves,g64 g256 two_near,g256,0,3,1,1
+3545,354,combined,3,if_three_halves,g64 g256 packed,packed,0,3,1,1
+3546,354,price,0,if_three_halves,g64,g64,0,1,0,1
+3546,354,combined,0,if_three_halves,g64,g64,0,1,0,1
+3546,354,price,3,if_three_halves,g64 g256 two_near,g256,0,3,1,1
+3546,354,combined,3,if_three_halves,g64 g256 packed,g256,0,3,1,1
+3547,354,price,0,if_three_halves,g64,g64,0,1,0,1
+3547,354,combined,0,if_three_halves,g64,g64,0,1,0,1
+3547,354,price,3,if_three_halves,g64 g256 two_near,g256,0,3,1,1
+3547,354,combined,3,if_three_halves,g64 g256 packed,g256,0,3,1,1
+3548,354,price,0,if_three_halves,g64,g64,0,1,0,1
+3548,354,combined,0,if_three_halves,g64,g64,0,1,0,1
+3548,354,price,3,if_three_halves,g64 g256 two_near,g256,0,3,1,1
+3548,354,combined,3,if_three_halves,g64 g256 packed,g256,0,3,1,1
+3549,354,price,0,if_three_halves,g64,g64,0,1,0,1
+3549,354,combined,0,if_three_halves,g64,g64,0,1,0,1
+3549,354,price,3,if_three_halves,g64 g256 two_near,g256,0,3,1,1
+3549,354,combined,3,if_three_halves,g64 g256 packed,g256,0,3,1,1

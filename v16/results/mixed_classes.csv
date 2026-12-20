@@ -1,0 +1,9 @@
+kind,site,off,sectors
+clean,none,0,21845
+local,left,1,852
+local,right,1,852
+one,left,1,5156
+one,right,1,5156
+pair,both,1,9830
+two,left,2,10923
+two,right,2,10922

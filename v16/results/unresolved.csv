@@ -1,0 +1,148 @@
+cid,group,method,probes,nominal,fixed_prefix,first_survivors,selected,selection_fixed
+1410,141,price,3,g64 packed two_far,1,g64,g64,1
+1411,141,price,3,g64 packed two_far,1,g64,g64,1
+1412,141,price,3,g64 packed two_far,1,g64,g64,1
+1413,141,price,3,g64 packed two_far,1,g64,packed,0
+1414,141,price,3,g64 packed two_far,1,g64,packed,0
+1415,141,price,3,g64 packed two_far,1,g64,two_far,0
+1416,141,price,3,g64 packed two_far,1,g64,two_far,0
+1417,141,price,3,g64 packed two_far,1,g64,g64,1
+1418,141,price,3,g64 packed two_far,1,g64,packed,0
+1419,141,price,3,g64 packed two_far,1,g64,packed,0
+2140,214,price,3,g64 g256 packed,1,g64,packed,1
+2140,214,combined,3,g64 g256 packed,1,g64,packed,1
+2141,214,price,3,g64 g256 packed,1,g64,g64,0
+2141,214,combined,3,g64 g256 packed,1,g64,g64,0
+2142,214,price,3,g64 g256 packed,1,g64,g64,1
+2142,214,combined,3,g64 g256 packed,1,g64,g64,1
+2143,214,price,3,g64 g256 packed,1,g64,g64,1
+2143,214,combined,3,g64 g256 packed,1,g64,g64,1
+2144,214,price,3,g64 g256 packed,1,g64,g64,1
+2144,214,combined,3,g64 g256 packed,1,g64,g64,1
+2390,239,price,3,g64 g256 packed,2,g64,g64,1
+2391,239,price,3,g64 g256 packed,2,g64,g256,1
+2392,239,price,3,g64 g256 packed,2,g64,g256,1
+2393,239,price,3,g64 g256 packed,2,g64,g256,1
+2394,239,price,3,g64 g256 packed,2,g64,g256,1
+2395,239,price,3,g64 g256 packed,2,g64,g256,1
+2396,239,price,3,g64 g256 packed,2,g64,g256,1
+2397,239,price,3,g64 g256 packed,2,g64,g256,1
+2398,239,price,3,g64 g256 packed,2,g64,g256,1
+2399,239,price,3,g64 g256 packed,2,g64,g256,1
+2480,248,price,3,g64 g256 two_near,2,g64,g256,0
+2481,248,price,3,g64 g256 two_near,2,g64,g256,1
+2482,248,price,3,g64 g256 two_near,2,g64,g256,1
+2483,248,price,3,g64 g256 two_near,2,g64,g256,1
+2484,248,price,3,g64 g256 two_near,2,g64,g256,1
+2485,248,price,3,g64 g256 two_near,2,g64,g256,1
+2486,248,price,3,g64 g256 two_near,2,g64,g256,1
+2487,248,price,3,g64 g256 two_near,2,g64,g256,1
+2488,248,price,3,g64 g256 two_near,2,g64,g256,1
+2489,248,price,3,g64 g256 two_near,2,g64,g256,1
+2883,288,plus,3,g256 g64 packed,1,g256,g64,1
+2888,288,plus,3,g256 g64 packed,1,g256,g64,1
+2940,294,price,3,g64 packed two_far,1,g64,g64,1
+2940,294,combined,3,g64 packed two_far,1,g64,g64,1
+2941,294,price,3,g64 packed two_far,1,g64,g64,1
+2941,294,combined,3,g64 packed two_far,1,g64,g64,1
+2942,294,price,3,g64 packed two_far,1,g64,g64,0
+2942,294,combined,3,g64 packed two_far,1,g64,g64,0
+2943,294,price,3,g64 packed two_far,1,g64,g64,0
+2943,294,combined,3,g64 packed two_far,1,g64,g64,0
+2944,294,price,3,g64 packed two_far,1,g64,packed,0
+2944,294,combined,3,g64 packed two_far,1,g64,packed,0
+2945,294,price,3,g64 packed two_far,1,g64,two_far,0
+2945,294,combined,3,g64 packed two_far,1,g64,two_far,0
+2946,294,price,3,g64 packed two_far,1,g64,two_far,0
+2946,294,combined,3,g64 packed two_far,1,g64,two_far,0
+2947,294,price,3,g64 packed two_far,1,g64,g64,1
+2947,294,combined,3,g64 packed two_far,1,g64,g64,1
+2948,294,price,3,g64 packed two_far,1,g64,packed,0
+2948,294,combined,3,g64 packed two_far,1,g64,packed,0
+2949,294,price,3,g64 packed two_far,1,g64,packed,0
+2949,294,combined,3,g64 packed two_far,1,g64,packed,0
+2980,298,price,3,g256 packed two_far,1,g256,packed,0
+2981,298,price,3,g256 packed two_far,1,g256,packed,0
+2982,298,price,3,g256 packed two_far,1,g256,packed,0
+2983,298,price,3,g256 packed two_far,1,g256,two_far,0
+2984,298,price,3,g256 packed two_far,1,g256,packed,0
+3230,323,price,3,g64 packed two_far,1,g64,packed,0
+3231,323,price,3,g64 packed two_far,1,g64,packed,0
+3232,323,price,3,g64 packed two_far,1,g64,g64,1
+3233,323,price,3,g64 packed two_far,1,g64,g64,1
+3234,323,price,3,g64 packed two_far,1,g64,packed,0
+3235,323,price,3,g64 packed two_far,1,g64,two_far,0
+3236,323,price,3,g64 packed two_far,1,g64,two_far,0
+3237,323,price,3,g64 packed two_far,1,g64,g64,1
+3238,323,price,3,g64 packed two_far,1,g64,packed,0
+3239,323,price,3,g64 packed two_far,1,g64,packed,0
+3390,339,combined,3,g64 packed two_far,1,g64,two_far,0
+3391,339,combined,3,g64 packed two_far,1,g64,g64,1
+3392,339,combined,3,g64 packed two_far,1,g64,g64,0
+3393,339,combined,3,g64 packed two_far,1,g64,g64,0
+3394,339,combined,3,g64 packed two_far,1,g64,packed,0
+3395,339,combined,3,g64 packed two_far,1,g64,two_far,0
+3396,339,combined,3,g64 packed two_far,1,g64,two_far,0
+3397,339,combined,3,g64 packed two_far,1,g64,g64,0
+3398,339,combined,3,g64 packed two_far,1,g64,packed,0
+3399,339,combined,3,g64 packed two_far,1,g64,packed,0
+3540,354,price,0,g64,0,g64 g256,g64,0
+3540,354,combined,0,g64,0,g64 g256,g64,0
+3540,354,price,3,g64 g256 two_near,0,g64 g256,g256,1
+3540,354,combined,3,g64 g256 packed,0,g64 g256,g256,1
+3541,354,price,0,g64,0,g64 g256,g64,0
+3541,354,combined,0,g64,0,g64 g256,g64,0
+3541,354,price,3,g64 g256 two_near,0,g64 g256,g256,1
+3541,354,combined,3,g64 g256 packed,0,g64 g256,g256,1
+3542,354,price,0,g64,0,g64 g256,g64,0
+3542,354,combined,0,g64,0,g64 g256,g64,0
+3542,354,price,3,g64 g256 two_near,0,g64 g256,g256,1
+3542,354,combined,3,g64 g256 packed,0,g64 g256,g256,1
+3543,354,price,0,g64,0,g64 g256,g64,0
+3543,354,combined,0,g64,0,g64 g256,g64,0
+3543,354,price,3,g64 g256 two_near,0,g64 g256,g256,1
+3543,354,combined,3,g64 g256 packed,0,g64 g256,g256,1
+3544,354,price,0,g64,0,g64 g256,g64,0
+3544,354,combined,0,g64,0,g64 g256,g64,0
+3544,354,price,3,g64 g256 two_near,0,g64 g256,g256,1
+3544,354,combined,3,g64 g256 packed,0,g64 g256,g256,1
+3545,354,price,0,g64,0,g64 g256,g64,0
+3545,354,combined,0,g64,0,g64 g256,g64,0
+3545,354,price,3,g64 g256 two_near,0,g64 g256,g256,1
+3545,354,combined,3,g64 g256 packed,0,g64 g256,packed,1
+3546,354,price,0,g64,0,g64 g256,g64,0
+3546,354,combined,0,g64,0,g64 g256,g64,0
+3546,354,price,3,g64 g256 two_near,0,g64 g256,g256,1
+3546,354,combined,3,g64 g256 packed,0,g64 g256,g256,1
+3547,354,price,0,g64,0,g64 g256,g64,0
+3547,354,combined,0,g64,0,g64 g256,g64,0
+3547,354,price,3,g64 g256 two_near,0,g64 g256,g256,1
+3547,354,combined,3,g64 g256 packed,0,g64 g256,g256,1
+3548,354,price,0,g64,0,g64 g256,g64,0
+3548,354,combined,0,g64,0,g64 g256,g64,0
+3548,354,price,3,g64 g256 two_near,0,g64 g256,g256,1
+3548,354,combined,3,g64 g256 packed,0,g64 g256,g256,1
+3549,354,price,0,g64,0,g64 g256,g64,0
+3549,354,combined,0,g64,0,g64 g256,g64,0
+3549,354,price,3,g64 g256 two_near,0,g64 g256,g256,1
+3549,354,combined,3,g64 g256 packed,0,g64 g256,g256,1
+3620,362,price,3,g256 two_near memo_near,1,g256,g256,0
+3621,362,price,3,g256 two_near memo_near,1,g256,g256,1
+3622,362,price,3,g256 two_near memo_near,1,g256,g256,0
+3623,362,price,3,g256 two_near memo_near,1,g256,g256,0
+3624,362,price,3,g256 two_near memo_near,1,g256,g256,0
+3625,362,price,3,g256 two_near memo_near,1,g256,memo_near,0
+3626,362,price,3,g256 two_near memo_near,1,g256,g256,1
+3627,362,price,3,g256 two_near memo_near,1,g256,g256,0
+3628,362,price,3,g256 two_near memo_near,1,g256,g256,0
+3629,362,price,3,g256 two_near memo_near,1,g256,g256,0
+3840,384,price,3,g64 g256 packed,2,g64,g64,1
+3841,384,price,3,g64 g256 packed,2,g64,g64,1
+3842,384,price,3,g64 g256 packed,2,g64,g256,1
+3843,384,price,3,g64 g256 packed,2,g64,g256,1
+3844,384,price,3,g64 g256 packed,2,g64,g256,1
+3845,384,price,3,g64 g256 packed,2,g64,g256,0
+3846,384,price,3,g64 g256 packed,2,g64,g256,0
+3847,384,price,3,g64 g256 packed,2,g64,g256,1
+3848,384,price,3,g64 g256 packed,2,g64,g256,1
+3849,384,price,3,g64 g256 packed,2,g64,g256,1

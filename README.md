@@ -1,12 +1,22 @@
 # Arithmetic tensor geometry for repeated inference
 
+## V16 · A stronger price bound for a common reader
+
+A new interpolation argument lowers the certified loss coefficient on the eight-consumer direct grid to **1.581518**. It covers arbitrary integral lifts. The proposed 1.5 bound remains open.
+
+Of 8,440 price intervals, **6,189 tightened**. No certified decision changed. All 556 archived winners remain fixed. The fresh price and hardware-plus-price policies each resolve 287 of 288 prefixes. Group 354 is the remaining case. The study uses stored evidence and makes no new GPU performance claim.
+
+[Latest study](v16/README.md) · [Derivation](v16/RELAY.md) · [Stress tests](v16/STRESS.md) · [Decision replay](v16/DECISIONS.md) · [Versions](VERSIONS.md)
+
+Run `python -B v16/run.py` from a complete checkout to regenerate all 36 result files offline. Add `--baseline` with NumPy installed to repeat six checks from V15.
+
 ## V15 · Does the arithmetic price change a decision?
 
 **The last 36 archived winners are resolved. All 556 retain their original choice.** A new bound uses a site that reads every shared label. A separate proof gives the exact minimum of 2.5 for the three-bit equilateral example, allowing arbitrary cancellations.
 
 A controlled experiment on an RTX 4060 Laptop GPU found a batch-size crossover between 128 and 256 threads for the specified depth-8 mix. The exact arithmetic and Euclidean scores coincide on all 33,000 candidate rows. No distinct arithmetic speedup was demonstrated.
 
-[Latest study](v15/README.md) · [Common-reader proof](v15/TRACES.md) · [Triangle proof](v15/TRIANGLE.md) · [GPU results](v15/ENGINEERING.md) · [Archive audit](v15/ARCHIVE.md) · [Versions](VERSIONS.md)
+[V15 study](v15/README.md) · [Common-reader proof](v15/TRACES.md) · [Triangle proof](v15/TRIANGLE.md) · [GPU results](v15/ENGINEERING.md) · [Archive audit](v15/ARCHIVE.md) · [Versions](VERSIONS.md)
 
 ![Batch size effect and separate pattern estimates](v15/figures/crossover.svg)
 

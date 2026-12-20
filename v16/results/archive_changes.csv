@@ -1,0 +1,9 @@
+panel,case,method,stage,left,right,v15,sign
+confirm_large,30,price,if_three_halves,g256,two_near,?,<
+confirm_large,30,price,if_three_halves,g256,memo_near,?,<
+confirm_large,8,price,if_three_halves,packed,g64,?,>
+confirm_large,8,price,if_three_halves,g64,two_far,?,<
+confirm_large,8,price,if_three_halves,g64,memo_far,?,<
+confirm_large,8,mixed,if_three_halves,packed,g64,?,>
+confirm_large,8,mixed,if_three_halves,g64,two_far,?,<
+confirm_large,8,mixed,if_three_halves,g64,memo_far,?,<

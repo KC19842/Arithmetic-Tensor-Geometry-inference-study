@@ -1,0 +1,9 @@
+method,stage,inputs,pairs,open_pairs,reversals,first,ordered3,changed_winners
+price,v15,556,25020,56,0,556,547,0
+price,polynomial,556,25020,56,0,556,547,0
+price,v16,556,25020,56,0,556,547,0
+price,if_three_halves,556,25020,51,0,556,549,0
+mixed,v15,556,25020,116,0,556,506,0
+mixed,polynomial,556,25020,116,0,556,506,0
+mixed,v16,556,25020,116,0,556,506,0
+mixed,if_three_halves,556,25020,113,0,556,507,0
