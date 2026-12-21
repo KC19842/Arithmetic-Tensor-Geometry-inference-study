@@ -1,0 +1,7 @@
+removed_condition,obstruction
+visibility,Correct and bad words 00 and 01 have the same projected code.
+one_bad_root,With one active root at code 1 a second unit error at code 0 survives division by Q.
+valuation_headroom,A pre-lift diagonal of Q squared can be cancelled by lift -1.
+odd_multiplier_single_change,Swapping two unequal factors leaves their product unchanged.
+first_hit,Two covering preimages added unconditionally can cancel modulo two.
+premature_division,The two contributions 1/Q and -1/Q must be summed before integrality is checked.

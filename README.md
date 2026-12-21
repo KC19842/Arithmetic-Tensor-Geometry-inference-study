@@ -1,12 +1,24 @@
 # Arithmetic tensor geometry for repeated inference
 
+## V17 · How far does the hidden XOR proof extend?
+
+On the eight-reader grid, V17 reduces the loss coefficient from **1.581518 to 1.509690** for every admissible numerical error and integral lift, assuming the cited ATG results. Lower is better. For one specific hidden XOR error pattern, the stronger parity argument gives **1.3088452 at 5,000 copies** and **1.300135 in the limit**. That pattern need not describe the optimizer.
+
+The new unrestricted bound tightens **5,941 of 8,440 intervals** and resolves 128 comparison records, representing 11 distinct input and plan pairs. No certified winner changes. V17 also corrects the geometric justification for 88 V16 bounds. All earlier research files remain intact.
+
+**Open question.** Group 354 needs a coefficient below about 1.505036494 to certify its first choice. V17 shows why tuning the current three-wire estimate cannot reach that cutoff. The next question is whether the readers can use their shared information to correct errors when the error locations remain hidden. The general three-halves conjecture remains open.
+
+[Latest study](v17/README.md) · [Eight-page preprint](v17/ATG-V17.pdf) · [Unrestricted proof](v17/MARKERS.md) · [Method limitation](v17/BARRIER.md) · [Conditional bounds](v17/CONTEXTS.md) · [Review questions](v17/AUDIT.md) · [All versions](VERSIONS.md)
+
+Run `python -B -I -S v17/verify_lemma.py` for the standalone finite calculation or `python -B -S v17/run.py` for the full replay. Both checks run offline with standard Python 3.10 or newer. External review remains pending. This study reports no new GPU measurements.
+
 ## V16 · A stronger price bound for a common reader
 
 A new interpolation argument lowers the certified loss coefficient on the eight-consumer direct grid to **1.581518**. It covers arbitrary integral lifts. The proposed 1.5 bound remains open.
 
 Of 8,440 price intervals, **6,189 tightened**. No certified decision changed. All 556 archived winners remain fixed. The fresh price and hardware-plus-price policies each resolve 287 of 288 prefixes. Group 354 is the remaining case. The study uses stored evidence and makes no new GPU performance claim.
 
-[Latest study](v16/README.md) · [Derivation](v16/RELAY.md) · [Stress tests](v16/STRESS.md) · [Decision replay](v16/DECISIONS.md) · [Versions](VERSIONS.md)
+[V16 study](v16/README.md) · [Derivation](v16/RELAY.md) · [Stress tests](v16/STRESS.md) · [Decision replay](v16/DECISIONS.md) · [Versions](VERSIONS.md)
 
 Run `python -B v16/run.py` from a complete checkout to regenerate all 36 result files offline. Add `--baseline` with NumPy installed to repeat six checks from V15.
 

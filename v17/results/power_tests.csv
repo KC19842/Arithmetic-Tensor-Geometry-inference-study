@@ -1,0 +1,4 @@
+n,k,rows,checked_cells,subset_pairs_per_row,evaluations
+2,1,12,192,3,4
+3,1,18,1152,3,4
+4,2,108,27648,9,7

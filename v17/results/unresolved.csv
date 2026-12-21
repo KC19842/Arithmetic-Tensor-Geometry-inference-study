@@ -1,0 +1,17 @@
+cohort,probes,method,stage,group,cases,first,first_cases,order,order_cases,outcome,outcome_cases
+all,3,price,v17,214,5,1,5,0,0,0,4
+all,3,combined,v17,214,5,1,5,0,0,0,4
+all,3,price,v17,239,10,1,10,0,0,1,10
+all,3,price,v17,248,10,1,10,0,0,0,9
+all,3,plus,v17,288,10,1,10,0,8,1,10
+all,3,price,v17,294,10,1,10,0,0,0,3
+all,3,combined,v17,294,10,1,10,0,0,0,3
+all,3,price,v17,298,5,1,5,0,0,0,0
+all,3,price,v17,323,10,1,10,0,0,0,3
+all,3,combined,v17,339,10,1,10,0,0,0,1
+all,0,price,v17,354,10,0,0,0,0,0,0
+all,0,combined,v17,354,10,0,0,0,0,0,0
+all,3,price,v17,354,10,0,0,0,0,1,10
+all,3,combined,v17,354,10,0,0,0,0,1,10
+all,3,price,v17,362,10,1,10,0,0,0,2
+all,3,price,v17,384,10,1,10,0,0,0,8
