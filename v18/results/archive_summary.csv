@@ -1,0 +1,7 @@
+method,stage,inputs,pairs,open_pairs,reversals,first,ordered3,changed_winners
+price,v17,556,25020,51,0,556,549,0
+price,subset,556,25020,51,0,556,549,0
+price,v18,556,25020,51,0,556,549,0
+mixed,v17,556,25020,113,0,556,507,0
+mixed,subset,556,25020,113,0,556,507,0
+mixed,v18,556,25020,113,0,556,507,0

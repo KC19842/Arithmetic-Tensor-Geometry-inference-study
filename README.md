@@ -1,5 +1,21 @@
 # Arithmetic tensor geometry for repeated inference
 
+## V18 · Below three halves on the eight-reader grid
+
+**A mathematical result for review.** Under the cited ATG theorems, V18 proves a loss coefficient of **1.499815694790056** on the specified eight-reader grid, for every admissible numerical error and every integral modular lift. The general three-halves question remains open.
+
+A simpler subset construction already resolves the last first-choice comparison. The price certificate favors **g64 over g256 in group 354**. All 288 fresh groups now have certified first choices per policy. The older evaluation medians favor g256 in nine of the ten group 354 cases. This study reports no new GPU measurements or speedup.
+
+[Latest study](v18/README.md) · [Nine-page preprint](v18/ATG-V18.pdf) · [Subset construction](v18/PROOF.md) · [Grid theorem](v18/CROSSING.md) · [Decision replay](v18/REPLAY.md) · [Review questions](v18/AUDIT.md) · [All versions](VERSIONS.md)
+
+Run `python -B -I -S v18/verify_crossing.py` to check the grid inequalities or `python -B -I -S v18/run.py` for the full offline reconstruction with standard Python 3.10 or newer. External mathematical review remains pending.
+
+---
+
+## Earlier studies
+
+The sections below describe the results and open questions at publication time.
+
 ## V17 · How far does the hidden XOR proof extend?
 
 On the eight-reader grid, V17 reduces the loss coefficient from **1.581518 to 1.509690** for every admissible numerical error and integral lift, assuming the cited ATG results. Lower is better. For one specific hidden XOR error pattern, the stronger parity argument gives **1.3088452 at 5,000 copies** and **1.300135 in the limit**. That pattern need not describe the optimizer.
@@ -8,7 +24,7 @@ The new unrestricted bound tightens **5,941 of 8,440 intervals** and resolves 12
 
 **Open question.** Group 354 needs a coefficient below about 1.505036494 to certify its first choice. V17 shows why tuning the current three-wire estimate cannot reach that cutoff. The next question is whether the readers can use their shared information to correct errors when the error locations remain hidden. The general three-halves conjecture remains open.
 
-[Latest study](v17/README.md) · [Eight-page preprint](v17/ATG-V17.pdf) · [Unrestricted proof](v17/MARKERS.md) · [Method limitation](v17/BARRIER.md) · [Conditional bounds](v17/CONTEXTS.md) · [Review questions](v17/AUDIT.md) · [All versions](VERSIONS.md)
+[V17 study](v17/README.md) · [Eight-page preprint](v17/ATG-V17.pdf) · [Unrestricted proof](v17/MARKERS.md) · [Method limitation](v17/BARRIER.md) · [Conditional bounds](v17/CONTEXTS.md) · [Review questions](v17/AUDIT.md) · [All versions](VERSIONS.md)
 
 Run `python -B -I -S v17/verify_lemma.py` for the standalone finite calculation or `python -B -S v17/run.py` for the full replay. Both checks run offline with standard Python 3.10 or newer. External review remains pending. This study reports no new GPU measurements.
 

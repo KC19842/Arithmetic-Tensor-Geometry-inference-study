@@ -1,0 +1,4 @@
+sites,words,rows,exact_zeros,branch_evaluations,scaled_cells
+2,4,28,36,448,3136
+3,8,232,392,7424,51968
+4,16,1936,3600,123904,867328

@@ -1,0 +1,9 @@
+method,alphabet,grades,valid_targets,cross_cases,terms,exact_zeros,unsafe_truncation_leaks
+ternary,3,0 14,666,72,10710,162,162
+subset,3,0 14,666,468,7002,162,144
+ternary,2,0 2 14,464,32,13584,128,128
+subset,2,0 2 14,464,240,6768,128,112
+ternary,2,0 7 14,464,32,13584,128,128
+subset,2,0 7 14,464,240,6768,128,112
+ternary,2,0 6 7 14,3872,128,199712,512,512
+subset,2,0 6 7 14,3872,2112,76768,512,480

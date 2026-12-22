@@ -1,0 +1,9 @@
+perturbation,damage_control,cells,killed
+lower,0,16384,9216
+lower,1,16384,9216
+upper,0,16384,9216
+upper,1,16384,9216
+both_endpoints,0,16384,0
+both_endpoints,1,16384,0
+both_copies,0,16384,0
+both_copies,1,16384,0
